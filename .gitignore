@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editor cruft
+*.swp
+*~
+.idea/
+
+# Node (only if local preset-tooling is added later)
+node_modules/
+
+# NOTE: exported Helix Stadium preset backups (.hsp/.hsf/.hss) under backups/
+# are intentionally tracked in plain git — do not ignore them.

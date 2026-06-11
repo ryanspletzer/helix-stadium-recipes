@@ -1,0 +1,18 @@
+# markdownlint-cli2 configuration for this repo.
+# Global rule: prefer a line length of 120 over the default 80.
+default: true
+
+# MD013 line-length: 120, but don't flag long code blocks or wide preset tables.
+MD013:
+  line_length: 120
+  code_blocks: false
+  tables: false
+
+# MD024 allow same heading text under different parents
+# (preset recipes reuse section names like "Snapshots" across files/sections).
+MD024:
+  siblings_only: true
+
+# MD060 normalize tables to padded pipes (spaces inside leading/trailing pipes).
+MD060:
+  style: leading_and_trailing

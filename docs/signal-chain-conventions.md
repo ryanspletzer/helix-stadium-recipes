@@ -69,6 +69,51 @@ values + routing). Use them for clean / rhythm / lead / ambient variations of on
 a separate preset. Reserve new presets for genuinely different rigs (different amp, radically different
 chain).
 
+## Clean → distortion within one preset
+
+**Snapshots are the switch.** One preset holds clean / rhythm / lead as snapshots recalled by a footswitch;
+you don't need separate presets to move from clean to dirty. The question is *how the distortion is
+generated*. Three architectures — pick per artist:
+
+### A. One amp + drive/fuzz blocks (pedal platform) — default
+
+One Amp block set near its sweet spot; snapshots toggle overdrive/distortion/fuzz blocks in front and/or
+nudge the amp's Drive. Clean = drives off (and/or guitar volume rolled back); dirty = fuzz/OD on.
+
+- Most dynamic and touch/volume-responsive; lightest on DSP.
+- Authentic for players whose "channels" were really pedals plus the guitar-volume knob.
+- **This is the Billy Corgan method:** a Big Muff-style fuzz into a relatively clean, loud amp *is* the
+  Siamese Dream wall of sound. Bypass the fuzz (snapshot) or roll the guitar volume back and you're clean.
+- **It's the EVH method too:** one cranked Plexi, cleaned up with the guitar volume; a snapshot can drop the
+  amp Drive slightly for a tighter rhythm.
+
+### B. Two amps (clean + dirty), switched by snapshot
+
+Two Amp blocks, each with its own Cab/IR, with only one active per snapshot — the clean snapshot bypasses
+the dirty amp and vice versa. Run them in series (one always bypassed) or on the two parallel paths.
+
+- Use when the clean and dirty voicings are genuinely **different amps** — e.g. a sparkly Fender-style clean
+  the high-gain amp can't produce, plus a separate Marshall/Soldano for the heavy parts.
+- Costs more DSP (two amps + two cabs); spread them across Path 1 / Path 2. Level-match so the switch is
+  seamless.
+- A good fit for the broad Mellon Collie palette (pristine cleans **and** brutal distortion across a set).
+
+### Clarifying "amps in the loop"
+
+You do **not** place amp blocks inside an FX loop. Channel switching is done by **switching between Amp
+blocks** (option B) or **toggling drive blocks in front of one amp** (option A), driven by snapshots — not
+by loop routing. The effects-loop idea here is only about *where time-based effects sit* (post-Amp), per the
+section above.
+
+### Practical tips
+
+- Level-match snapshots (Channel Volume, or a Gain/Volume block per snapshot) so clean isn't quieter than
+  dirty — a common live problem.
+- Assign **EXP 1 → Volume** for swells and fine clean-up between the snapshot steps.
+- A light compressor flatters cleans; a tight noise gate tames high-gain — both can be snapshot-controlled.
+- The Powercab speaker model is shared across all snapshots in a preset (it's set on the cab, not in the
+  preset), so pick one speaker model that flatters both the clean and the dirty snapshots.
+
 ## Output / monitoring (Powercab 212 Plus)
 
 Every recipe declares how it is monitored, because it changes the Helix Cab block:
@@ -79,7 +124,8 @@ Every recipe declares how it is monitored, because it changes the Helix Cab bloc
   **Helix Cab/IR block is turned OFF**. Never stack a Helix cab on top of a Powercab speaker model
   ("double-cab" — it smears and comb-filters the tone).
 
-There is **no L6 LINK** between Helix Stadium and the Powercab yet — it requires the **unreleased Expand
-D10** hardware box — so the Powercab preset is **selected by hand on the unit**. Each recipe names the
-exact Powercab preset to use.
+There is **no L6 LINK** between Helix Stadium and the Powercab yet — it needs the **unreleased Expand D10**
+box (Helix → Cat6 → D10 → AES/EBU → Powercab). So the Powercab speaker model is **selected by hand on the
+cab** and is **not** stored in the Helix preset. Each recipe must name the exact speaker model to select,
+and you switch it manually when moving to a preset that needs a different one.
 See [`powercab-212-plus.md`](powercab-212-plus.md) for details and the future upgrade path.

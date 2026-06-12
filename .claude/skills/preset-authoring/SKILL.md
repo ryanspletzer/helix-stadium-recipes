@@ -40,11 +40,14 @@ Read these (they hold the facts and rules so you don't have to re-research):
    (Helix Cab block OFF — never double-cab). Name the exact Powercab preset to select by hand (no L6 LINK
    yet). Set `powercab_mode`, `powercab_preset`, and `helix_cab` in the frontmatter accordingly.
 6. **Assign expression pedals.** Map EXP 1 / EXP 2 (e.g. wah/volume, whammy, or a parameter morph).
-7. **Define snapshots.** Use snapshots for in-preset variations (clean/rhythm/lead) — list what each one
+7. **Choose the clean→distortion architecture** (see `signal-chain-conventions.md` → "Clean → distortion"):
+   default to **one amp + snapshot-toggled drive/fuzz blocks** (most dynamic; the authentic EVH and Corgan
+   method); use **two amps switched by snapshot** only when clean and dirty are genuinely different amps.
+8. **Define snapshots.** Use snapshots for in-preset variations (clean/rhythm/lead) — list what each one
    bypasses or changes, rather than making separate presets.
-8. **Write the recipe.** Copy `presets/_TEMPLATE.md` to `presets/<artist-or-name-slug>.md`, fill every
+9. **Write the recipe.** Copy `presets/_TEMPLATE.md` to `presets/<artist-or-name-slug>.md`, fill every
    section, and cite tone-research sources.
-9. **Lint.** Run markdownlint-cli2 (the `mdlinter` skill) and fix to zero issues.
+10. **Lint.** Run markdownlint-cli2 (the `mdlinter` skill) and fix to zero issues.
 
 ## Hard rules
 

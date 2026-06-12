@@ -42,11 +42,20 @@ Every recipe records its `powercab_mode`, the exact `powercab_preset` to select,
 ## L6 LINK — not available yet (needs the Expand D10)
 
 > [!IMPORTANT]
-> L6 LINK between the **Helix Stadium and Powercab is not available yet.** Per the Line 6 Knowledge Base,
-> it **requires a separate "Expand D10" hardware box that has not been released** — there is no
+> Digital control of the Powercab from the Helix Stadium is **not available yet.** It requires Line 6's
+> unreleased **Expand D10** box. The planned path is
+> **Helix Stadium → Cat6 (Ethernet) → Expand D10 → AES/EBU → Powercab 212 Plus**. There is no
 > firmware-only path and no announced release date.
 
-Until the D10 ships, **you select the Powercab preset by hand** on the unit, and a single Helix preset
-effectively stays on one Powercab speaker preset for a set. Once L6 LINK is available it will enable
-automatic speaker-model/preset recall per Helix preset and stereo pairing of two Powercabs — at which
-point the `powercab_mode` / `powercab_preset` fields in each recipe become directly actionable.
+Until the D10 ships, **you select the Powercab speaker model / preset by hand on the cab.** A Helix preset
+**cannot** recall a Powercab speaker preset, so within a set you stay on whatever speaker model you dialed
+unless you walk over and change it.
+
+**Implication for recipes — especially artist presets:** the Powercab speaker model is part of the tone but
+lives **outside** the Helix preset and is **set manually**. Every recipe must name the exact speaker model
+to select, and you switch it on the cab whenever you move to a preset that needs a different one. Group
+presets that share a speaker model so you change the cab as little as possible during a set.
+
+Once the D10 ships, L6 LINK will enable automatic speaker-model/preset recall per Helix preset and stereo
+pairing of two Powercabs — at which point the `powercab_mode` / `powercab_preset` fields in each recipe
+become directly actionable rather than a manual checklist.

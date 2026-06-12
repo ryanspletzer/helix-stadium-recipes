@@ -39,6 +39,17 @@ sound). The base Powercab 112 has only 6; the **Plus** units have all 12.
 Every recipe records its `powercab_mode`, the exact `powercab_preset` to select, and the resulting
 `helix_cab` state.
 
+### Practical default until L6 LINK: prefer FRFR + Helix cabs
+
+For a setup with **multiple presets** you switch between, **Flat (FRFR) with the Helix Cab block ON is the
+more practical default.** The reason is the no-L6-LINK reality: a **Helix cab block is stored in the preset**
+and recalls automatically when you change presets, whereas a **Powercab speaker model is not** — you'd have
+to walk over and re-dial the cab every time you change to a preset that wants a different speaker.
+
+Use a Powercab **speaker model** when you're committed to one voicing for a whole set (or for a single
+showcase tone), or once the Expand D10 / L6 LINK lands and speaker recall becomes automatic. Two-cab presets
+(parallel rigs) **must** be FRFR regardless, since the Powercab can only apply one speaker model at a time.
+
 ## L6 LINK — not available yet (needs the Expand D10)
 
 > [!IMPORTANT]

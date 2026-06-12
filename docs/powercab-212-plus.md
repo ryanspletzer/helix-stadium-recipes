@@ -8,6 +8,20 @@ Sourced from the Line 6 Powercab Plus product page and Pilot's Guide, and the Li
 A powered **2×12" coaxial** guitar speaker system (stereo-capable). It can act as a transparent
 full-range monitor **or** apply its own cabinet voicing, depending on mode.
 
+## What is an impulse response (IR)?
+
+An **impulse response** is a digital fingerprint of a *specific mic'd speaker cabinet in a room* — captured
+by sending a test signal through a real cab + microphone and reducing the result to a short audio file.
+Played back (convolved) with your guitar signal, it sounds as if you played through that exact cab + mic +
+placement. It's how modelers produce realistic "miked cab" tones.
+
+Two things follow for this rig:
+
+- The Helix's **Cab blocks are essentially dynamic IRs** (pick cab + mic + distance and it computes the
+  response); the Helix also has a separate **IR block** for loading third-party WAV IRs.
+- The **Powercab can also load IRs** (its IR mode, via Powercab Edit). So *both ends of the rig can do cab
+  modeling and IRs* — the only question is **which one** does it (never both).
+
 ## Three modes
 
 - **Flat (FRFR)** — full-range flat response; a neutral reference monitor.
@@ -28,6 +42,10 @@ sound). The base Powercab 112 has only 6; the **Plus** units have all 12.
 
 - **Input:** a combo **XLR / 1/4" TRS** jack (balanced, line level). Run the Helix output to it with a
   balanced cable.
+- **The cable doesn't limit your tone.** Cab/IR modeling is DSP done *inside* the Helix or the Powercab,
+  before the signal reaches the cable; a plain analog 1/4"/XLR cable carries it at full quality. Without the
+  Expand D10 you lose only digital *recall* (auto speaker-model switching) — **not** audio quality, and
+  **not** access to IRs or cab modeling.
 - **The cab-block coupling rule (critical):**
   - **Powercab in Speaker Modeling or IR mode → turn the Helix Cab/IR block OFF.** The Powercab supplies
     the cabinet; stacking a Helix cab on top ("double-cab") smears and comb-filters the tone.
@@ -39,16 +57,38 @@ sound). The base Powercab 112 has only 6; the **Plus** units have all 12.
 Every recipe records its `powercab_mode`, the exact `powercab_preset` to select, and the resulting
 `helix_cab` state.
 
-### Practical default until L6 LINK: prefer FRFR + Helix cabs
+## Where to do the cabinet modeling — two valid options
 
-For a setup with **multiple presets** you switch between, **Flat (FRFR) with the Helix Cab block ON is the
-more practical default.** The reason is the no-L6-LINK reality: a **Helix cab block is stored in the preset**
-and recalls automatically when you change presets, whereas a **Powercab speaker model is not** — you'd have
-to walk over and re-dial the cab every time you change to a preset that wants a different speaker.
+Both ends of the rig can model the cab; pick **one** (never both — see the double-cab rule above). This is
+**not** a quality difference — it's a recall / feel / workflow trade-off.
 
-Use a Powercab **speaker model** when you're committed to one voicing for a whole set (or for a single
-showcase tone), or once the Expand D10 / L6 LINK lands and speaker recall becomes automatic. Two-cab presets
-(parallel rigs) **must** be FRFR regardless, since the Powercab can only apply one speaker model at a time.
+### Option A — model cabs on the board (Powercab in Flat/FRFR)
+
+Helix Cab/IR block **ON**; Powercab in **Flat (FRFR)** as a transparent monitor.
+
+- **Recalls automatically** — the cab is stored in the Helix preset, so it switches with the preset. This is
+  the big win while there's no L6 LINK.
+- Full Helix cab library + mic positions + your own loaded IRs.
+- The signal you send to **FOH / recording already has the cab on it** — what you hear is what they get.
+- Trade-off: a full-range monitor voicing is slightly "hi-fi" vs. a real guitar cab moving air in the room.
+
+### Option B — model the speaker on the Powercab (Helix Cab block OFF)
+
+Helix Cab/IR block **OFF**; Powercab in **Speaker Modeling** or **IR** mode.
+
+- More of an **"amp in the room"** feel — a physical, speaker-voiced response.
+- Offloads cab DSP from the Helix.
+- Trade-offs: the speaker model is **not** stored in the Helix preset (no L6 LINK), so you set it by hand and
+  it's effectively fixed across presets; and the Helix **direct out to FOH/recording has no cab on it** —
+  you'd need a separate cab/IR on that feed, or mic the Powercab.
+
+### Recommendation
+
+For a **multi-preset** setup, and anytime you might record or run to FOH, **default to Option A** (FRFR +
+Helix cabs). Reach for **Option B** when you want maximum in-the-room feel for one committed sound and you're
+monitoring only (or you'll mic the cab). Two-cab / parallel presets **must** be FRFR regardless — the
+Powercab applies only one speaker model at a time. Each recipe in this repo states which option it assumes
+(via `powercab_mode` / `helix_cab`) and, for Option B, names the exact speaker model to select by hand.
 
 ## L6 LINK — not available yet (needs the Expand D10)
 

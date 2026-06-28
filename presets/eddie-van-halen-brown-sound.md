@@ -41,9 +41,9 @@ post-Amp+Cab** to simulate effects-loop placement and keep the slapback clean.
 
 | # | Block | Model | Key params (starting point) | Path | Notes |
 |---|-------|-------|-----------------------------|------|-------|
-| 1 | Noise Gate | `Noise Gate` | thr -58 dB, decay 30% | 1A | tame the high-gain front end |
-| 2 | Phaser | `Script Mod Phase` | speed ~ 0.4 Hz, mix 100% | 1A | pre-amp (EVH ran it in front); off by default |
-| 3 | Flanger | `Gray Flanger` | rate slow, depth med, regen mid | 1A | pre-amp; off by default (Unchained snapshot) |
+| 1 | Noise Gate | `Noise Gate` | thr -58 dB, decay 75 ms | 1A | tame the high-gain front end |
+| 2 | Phaser | `Script Mod Phase` | rate ~ 0.4, mix 100% | 1A | pre-amp (EVH ran it in front); off by default |
+| 3 | Flanger | `Gray Flanger` | Rate ~0.4 Hz, Width 50%, Manual 40%, Regeneration 95% (near max), Mix 100%, Level 0 dB, Headroom default | 1A | pre-amp; off by default (Unchained snapshot) |
 | 4 | Amp | `Brit Plexi Brt` | drive 7.5, bass 5.0, mid 6.0, treble 6.5, presence 5.0, master 9.5, ch vol 6, sag 7, bias hot | 1A | the brown sound lives in master + sag |
 | 5 | Cab / IR | `4x12 Greenback 25` | mic 57 Dyn, distance ~2", low cut 80 Hz, high cut 9 kHz | 1A | **OFF** when Powercab is in BROWN speaker mode |
 | 6 | Delay | `Transistor Tape` | time ~340 ms (1/8), feedback 15%, mix 18%, wow/flutter low | 1A | post-amp = "in the loop"; clean slap |

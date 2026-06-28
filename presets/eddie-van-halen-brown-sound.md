@@ -57,9 +57,9 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 | 2 | Flanger | `Gray Flanger` | Rate ~4.0, Width 5.0, Manual 4.0, Regen 9.5 (all 0.0–10.0), Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; first in chain; off by default (Unchained snapshot) |
 | 3 | Phaser | `Script Mod Phase` | Rate ~2.5 (0.0–10.0), Mix 100%, Level 0.0 dB (range -60.0 to +6.0) | 1A | pre-amp; after flanger; off by default |
 | 4 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel** snapshot-controlled |
-| 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Distance ~2 in, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | Helix Cab **ON** (Powercab is Flat/FRFR); see dual-cab option below |
-| 6 | Delay | `Transistor Tape` | Time ~150 ms, Feedback 15%, Mix 18%, Wow/Flutter ~3.0, Headroom 0.0 dB | 1A | post-amp = "in the loop"; clean EP-3-style slap |
-| 7 | Reverb | `Plate` | Decay ~3.5, Predelay 15 ms, Mix 12%, High Cut 6.0 kHz | 1A | EMT-140-style studio plate (see note); subtle glue, not a wash |
+| 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Position Cap Edge, Distance ~2 in, Angle 0°, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | single cab in slot 1; slot 2 empty (No Cab); Helix Cab **ON** (Powercab Flat/FRFR); see dual-cab option |
+| 6 | Delay | `Transistor Tape` | Time ~150 ms, Feedback 15%, Wow/Flutter ~3.0, Mix 18%, Headroom 0.0 dB | 1A | post-amp = "in the loop"; clean EP-3-style slap |
+| 7 | Reverb | `Dynamic Plate` | Decay ~3.5, Predelay 15 ms, Mix 12%, High Cut 6.0 kHz | 1A | EMT-140-style studio plate (see note); subtle glue, not a wash |
 
 ### A note on units (so they match the Helix UI)
 
@@ -74,8 +74,12 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
   **Hz**.
 - **Heads-up on the two Decay knobs:** the Noise Gate **Decay** displays in **ms (range 0–1000 ms)** — so the
   earlier draft's "75 ms" had the right units; it's set to ~100 ms here for a snug-but-natural close. The
-  `Plate` reverb **Decay** readout still needs confirming on the unit (the local manual describes it only
+  `Dynamic Plate` reverb **Decay** readout still needs confirming on the unit (the local manual describes it only
   qualitatively, and it is *not* the same ms scale as the gate).
+- Cab block params (confirmed on the unit): **Mic** (e.g., 57 Dynamic), **Position** (e.g., Cap Edge),
+  **Distance** in **inches** (e.g., 1.00"), **Angle** is a **0° / 45°** toggle, **Low Cut** and **High Cut** in
+  **Hz** (or **Off**), **Level** in **dB**. The block has **two cab slots** (slot 2 is **No Cab** here), with
+  **Pan** and **Delay** (ms) for blending and phase-aligning a second cab.
 - Agoura `Brit Plexi` params (confirmed on the unit): **Drive, Bass, Mid, Treble, Presence, Master** are
   **0.0–10.0**. In **Jumped**, the drive splits into **Normal Drive** + **Bright Drive** (Normal/Bright channels
   show a single **Drive**). **Level** is in **dB** (e.g., -10.0). **Sag** and **Ripple** are selectors whose
@@ -124,7 +128,7 @@ would make all three blue/green by block type).
   the nearest the palette offers; the EP-3 is **black**, so **Off** mirrors it literally but leaves no lit ring —
   use **Amber** (warm/tape feel) if you'd rather see the switch.
 - Assign each switch to the block's **Bypass** (tap-hold the Stomp → Quick Stomp Assign, or Learn Bypass).
-- `Noise Gate` and `Plate` aren't EVH pedals (practical gate; studio plate), so leave them off the Stomp
+- `Noise Gate` and `Dynamic Plate` aren't EVH pedals (practical gate; studio plate), so leave them off the Stomp
   row or label them generically — they're handled per snapshot, not as live stomps.
 - Scribble strips (Stadium XL) show the short form; non-XL Stadium shows these on the **Home → Play** screen.
 
@@ -146,15 +150,16 @@ would make all three blue/green by block type).
 - Slapback should be felt, not heard as a distinct repeat — keep **Mix** low and **Feedback** low. Research puts
   the EP-3 slapback near **~150 ms**, used for thickening rather than a prominent echo.
 - **Reverb is an EMT 140 plate, not a spring.** EVH's board had no reverb — the album ambience came from an
-  EMT 140 plate added at the console by the engineers (Templeman/Landee). The `Plate` model is the closest
+  EMT 140 plate added at the console by the engineers (Templeman/Landee). The `Dynamic Plate` model is the closest
   period-correct voicing; keep it subtle (low Mix, short Predelay) so it reads as studio glue, not effect. The
-  Helix `Plate` is a Line 6 Original voicing — there's no literal EMT capture in the catalog — but it's a plate,
+  Helix `Dynamic Plate` is a Line 6 Original voicing — there's no literal EMT capture in the catalog — but it's a plate,
   which is what matters here. For a strict live-rig sound, bypass it entirely.
 - **Dual-cab option (studio authenticity):** the VH I studio tone blended Greenback 4x12s with a brighter
   **JBL D-120F**-loaded cab. A Helix Cab block holds two cab models, so you can pair `4x12 Greenback 25` with
-  a brighter `4x12 Brit V30` (or `4x12 1960 T75`) in the **same** block to approximate that spread. (There is
-  no JBL cab in the Stadium catalog — V30/T75 is the closest bright partner.) Still one cab block, so no
-  double-cab rule violation.
+  a brighter `4x12 Brit V30` (or `4x12 1960 T75`) in the **same** block to approximate that spread. Load the
+  bright cab into the block's **second slot** (currently No Cab), then use **Pan** and the per-cab **Delay** (ms)
+  to blend the two and phase-align them. (There is no JBL cab in the Stadium catalog — V30/T75 is the closest
+  bright partner.) Still one cab block, so no double-cab rule violation.
 
 ## Powercab setup
 

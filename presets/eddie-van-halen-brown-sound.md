@@ -58,7 +58,7 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 | 3 | Phaser | `Script Mod Phase` | Rate ~2.5 (0.0–10.0), Mix 100%, Level 0.0 dB (range -60.0 to +6.0) | 1A | pre-amp; after flanger; off by default |
 | 4 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel** snapshot-controlled |
 | 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Position Cap Edge, Distance ~2 in, Angle 0°, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | single cab in slot 1; slot 2 empty (No Cab); Helix Cab **ON** (Powercab Flat/FRFR); see dual-cab option |
-| 6 | Delay | `Transistor Tape` | Time ~150 ms, Feedback 15%, Wow/Flutter ~3.0, Mix 18%, Headroom 0.0 dB | 1A | post-amp = "in the loop"; clean EP-3-style slap |
+| 6 | Delay | `Transistor Tape` | Time 150 ms, Feedback 15%, Wow/Flutter ~3.0, Mix 18%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; clean EP-3-style slap (Headroom + cleans post-amp grit) |
 | 7 | Reverb | `Dynamic Plate` | Decay ~3.5, Predelay 15 ms, Mix 12%, High Cut 6.0 kHz | 1A | EMT-140-style studio plate (see note); subtle glue, not a wash |
 
 ### A note on units (so they match the Helix UI)
@@ -72,6 +72,11 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 - **Mix** and **Feedback** are **percentages**; the `Gray Flanger`'s **Width**, **Manual**, and **Regen** read
   on the **0.0–10.0 scale** (like its Rate); **Level** and **Headroom** are in **dB**; **Low/High Cut** are in
   **Hz**.
+- `Transistor Tape` params (confirmed on the unit): **Time** (ms; tap the clock icon to toggle note values),
+  **Feedback** (%), **Wow/Flutter** on a **0–10** scale, **Mix** (%), **Level** (dB), **Headroom** (dB), and
+  **Trails** (Off/On). **Headroom** matters here: positive values clean up the grit a delay picks up **after a
+  high-gain amp**, negative adds grit — since this slap sits post-amp, it's set **+4.0 dB** to keep the repeats
+  clean (0.0 would behave like the original pedal and let some grit through).
 - **Heads-up on the two Decay knobs:** the Noise Gate **Decay** displays in **ms (range 0–1000 ms)** — so the
   earlier draft's "75 ms" had the right units; it's set to ~100 ms here for a snug-but-natural close. The
   `Dynamic Plate` reverb **Decay** readout still needs confirming on the unit (the local manual describes it only

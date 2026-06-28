@@ -111,7 +111,7 @@ The amp **Channel** is wired to snapshots so you can A/B the Super Lead's three 
 | Snapshot | What changes |
 |----------|--------------|
 | Brown Rhythm | Amp **Channel** = Jumped; Flanger OFF, Phaser OFF; delay Mix 12%; gate snug — tight chugging rhythm |
-| Phase Lead | Amp **Channel** = Bright (single Drive, not the Jumped dual-drive); `Script Mod Phase` ON; delay Mix 22%; amp Level +1 dB bump |
+| Phase Lead | Amp **Channel** = Jumped (same big tone as rhythm, just pushed): Level +2 dB, nudge Drives toward 10 for more grind; `Script Mod Phase` ON; delay Mix 22%. Optional alt: Bright channel if a solo needs more treble cut in a dense mix |
 | Unchained | Amp **Channel** = Jumped; `Gray Flanger` ON (phaser OFF); delay Mix 18% — the Unchained intro swirl |
 
 ## Controllers / expression

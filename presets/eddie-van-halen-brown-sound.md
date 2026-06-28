@@ -53,13 +53,18 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Noise Gate | `Noise Gate` | Threshold -58 dB, Decay ~100 ms (range 0–1000 ms) | 1A | tame the high-gain front end; EVH used no gate — practical add |
-| 2 | Flanger | `Gray Flanger` | Rate ~4.0, Width 5.0, Manual 4.0, Regen 9.5 (all 0.0–10.0), Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; first in chain; off by default (Unchained snapshot) |
+| 1 | Compressor | `LA Studio Comp` | gentle: Peak Reduction ~3–4, Gain to unity, Emphasis ~5, Mix 100% (starting points — confirm on unit) | 1A | sustain/bloom in front (emulates loud-room + studio compression); not a drive — always on |
+| 2 | Flanger | `Gray Flanger` | Rate ~4.0, Width 5.0, Manual 4.0, Regen 9.5 (all 0.0–10.0), Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; off by default (Unchained snapshot) |
 | 3 | Phaser | `Script Mod Phase` | Rate ~2.5 (0.0–10.0), Mix 100%, Level 0.0 dB (range -60.0 to +6.0) | 1A | pre-amp; after flanger; off by default |
 | 4 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel** snapshot-controlled |
 | 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Position Cap Edge, Distance ~2 in, Angle 0°, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | single cab in slot 1; slot 2 empty (No Cab); Helix Cab **ON** (Powercab Flat/FRFR); see dual-cab option |
 | 6 | Delay | `Transistor Tape` | Time 150 ms, Feedback 15%, Wow/Flutter ~3.0, Mix 18%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; clean EP-3-style slap (Headroom + cleans post-amp grit) |
 | 7 | Reverb | `Dynamic Plate` | Decay 3.5 sec, Predelay 15 ms, Damping 6.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 12%, Low Freq 204 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut 6.0 kHz, Level 0.0 dB, Trails Off | 1A | EMT-140-style studio plate: Motion **0** (real plate has none), low shelf flat; subtle glue, not a wash |
+
+**Noise gate:** handled by the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-58 dB, Decay
+~100 ms) rather than a dedicated `Noise Gate` chain block — that saves a block and avoids spending a footswitch
+on it. EVH ran no gate; this is a practical add for the high-gain front end, so leaving it in the always-on
+Input block (not the chain) is the tidiest home for it.
 
 ### A note on units (so they match the Helix UI)
 
@@ -77,9 +82,9 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
   **Trails** (Off/On). **Headroom** matters here: positive values clean up the grit a delay picks up **after a
   high-gain amp**, negative adds grit — since this slap sits post-amp, it's set **+4.0 dB** to keep the repeats
   clean (0.0 would behave like the original pedal and let some grit through).
-- **The two Decay knobs use different units:** the Noise Gate **Decay** is in **ms (range 0–1000 ms)** — set to
-  ~100 ms here for a snug-but-natural close — while the `Dynamic Plate` reverb **Decay** is in **seconds** (e.g.,
-  3.5 sec). The earlier draft's "2.0 s" had the right unit after all.
+- **The two Decay knobs use different units:** the **Input 1 gate's Decay** is in **ms (range 0–1000 ms)** — set
+  to ~100 ms here for a snug-but-natural close — while the `Dynamic Plate` reverb **Decay** is in **seconds**
+  (e.g., 3.5 sec). The earlier draft's "2.0 s" had the right unit after all.
 - `Dynamic Plate` params (confirmed on the unit): **Decay** (sec), **Predelay** (ms), **Damping** (kHz),
   **Motion Rate** and **Motion Range** on a **0–10** scale (plate modulation — the "dynamic" part; a real EMT
   plate has none, so both are set to **0** here), **Mix** (%), a low shelf via **Low Freq** (Hz) + **Low Gain**
@@ -146,8 +151,9 @@ would make all three blue/green by block type).
   the nearest the palette offers; the EP-3 is **black**, so **Off** mirrors it literally but leaves no lit ring —
   use **Amber** (warm/tape feel) if you'd rather see the switch.
 - Assign each switch to the block's **Bypass** (tap-hold the Stomp → Quick Stomp Assign, or Learn Bypass).
-- `Noise Gate` and `Dynamic Plate` aren't EVH pedals (practical gate; studio plate), so leave them off the Stomp
-  row or label them generically — they're handled per snapshot, not as live stomps.
+- `LA Studio Comp` (sustain bed) and `Dynamic Plate` (studio plate) aren't EVH pedals and stay **always-on** —
+  no Stomp switch. The noise gate lives in the Input block, not the chain. So only the three real pedals
+  (phaser, flanger, echo) get Stomp switches.
 - Scribble strips (Stadium XL) show the short form; non-XL Stadium shows these on the **Home → Play** screen.
 
 ## Dial-in notes
@@ -165,6 +171,11 @@ would make all three blue/green by block type).
   also unverified.)
 - Bridge humbucker, guitar volume up; back the guitar volume off to clean up — the Plexi model should clean
   up with the knob, which is core to the EVH touch.
+- **Sustain / the "loud-room" bloom:** creamy lead sustain comes from *compression*, not added gain. The front
+  `LA Studio Comp` plus a higher amp **Sag** (push it above Stock) emulate the way a cranked, loud Marshall
+  blooms and holds every note. Keep the comp gentle — a few dB of reduction; too much pumps. For the held-note
+  *feedback* trick, add a `Feedbacker` (Dynamics, Poly) on a footswitch — a model can't reproduce real
+  loud-cab feedback, so that's the closest substitute.
 - Slapback should be felt, not heard as a distinct repeat — keep **Mix** low and **Feedback** low. Research puts
   the EP-3 slapback near **~150 ms**, used for thickening rather than a prominent echo.
 - **Reverb is an EMT 140 plate, not a spring.** EVH's board had no reverb — the album ambience came from an

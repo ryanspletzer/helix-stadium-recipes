@@ -58,6 +58,12 @@ Verified facts for authoring recipes. Sourced from the official manual
 Always confirm a model exists on the unit / models page before committing it to a recipe; never invent
 model names.
 
+### Verified block parameters
+
+Use the **exact** control labels the block shows on the unit — not generic synonyms like "rate/depth/regen".
+
+- **`Gray Flanger`** (MXR M-117 model): `Rate`, `Width`, `Manual`, `Regeneration`, `Mix`, `Level`, `Headroom`.
+
 ## Output / monitoring
 
 This rig monitors through a **Powercab 212 Plus** — see [`powercab-212-plus.md`](powercab-212-plus.md) for

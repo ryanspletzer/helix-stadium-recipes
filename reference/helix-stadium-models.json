@@ -1,0 +1,2914 @@
+{
+  "AMP MODELS": [
+    {
+      "name": "US Super Black",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Fender® Super Reverb (Normal & Vibrato channels)",
+      "since": "1.2"
+    },
+    {
+      "name": "Cali 2C+",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Mesa/Boogie® Mark IIC (Normal & Lead channels, all switches)",
+      "since": "1.2"
+    },
+    {
+      "name": "Brit Jujube",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Marshall® Silver Jubilee (Rhythm, Rhythm Clip, & Lead channels)",
+      "since": "1.2"
+    },
+    {
+      "name": "Who Watt 103",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Hiwatt® DR-103 (Normal, Bright, & Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Tweedman",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Fender® Bassman® 5F6A (Normal, Bright, & Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "US 5W Tweed",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Fender Champ® 5F1 (Low & High inputs)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Princess 76",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Fender Princeton Reverb® AA1164",
+      "since": "1.0"
+    },
+    {
+      "name": "US Luxe Black",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Fender Deluxe Reverb® AB763 (Normal & Vibrato channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Double Black",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Fender Twin Reverb® AB763 (Normal & Vibrato channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Essex TB30CC",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Vox® AC-30CC (Normal and Top Boost channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Matchstick 30",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Matchless® DC30 (Channel 1, Channel 2, and Jumped)",
+      "since": "1.3"
+    },
+    {
+      "name": "Mandarin Rock 30",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Orange® Rockerverb 100 MKIII (Normal and Overdrive)",
+      "since": "1.3"
+    },
+    {
+      "name": "Brit Plexi",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Marshall® Super Lead 100 (Normal, Bright & Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit 2203MV",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Marshall JCM-800, 100W, 2203 (Low and High inputs)",
+      "since": "1.0"
+    },
+    {
+      "name": "German Xtra Blue",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Bogner® Ecstacy 101B, EL34 (Blue channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "German Xtra Red",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Bogner Ecstacy 101B, EL34 (Red channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Solid 100",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Soldano® SLO-100 (Normal & Overdrive channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "EV Panama Blue",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "EVH® 5150III 100, 6L6 (Blue channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "EV Panama Red",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "EVH 5150III 100, 6L6 (Red channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Revv 120 Purple",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Revv® Generator 120 (Purple/Gain Channel 3)",
+      "since": "1.0"
+    },
+    {
+      "name": "Revv 120 Red",
+      "subcategory": "Agoura Guitar Amp",
+      "based_on": "Revv Generator 120 (Red/High Gain Channel 4)",
+      "since": "1.0"
+    },
+    {
+      "name": "Clarity",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Soup Pro",
+      "subcategory": "Guitar",
+      "based_on": "Supro® S6616",
+      "since": "1.0"
+    },
+    {
+      "name": "Stone Age 185",
+      "subcategory": "Guitar",
+      "based_on": "Gibson® EH-185",
+      "since": "1.0"
+    },
+    {
+      "name": "Voltage Queen",
+      "subcategory": "Guitar",
+      "based_on": "Victoria Electro King",
+      "since": "1.0"
+    },
+    {
+      "name": "Fullerton Nrm",
+      "subcategory": "Guitar",
+      "based_on": "Fender Tweed Deluxe® 5C3 (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Fullerton Brt",
+      "subcategory": "Guitar",
+      "based_on": "Fender Tweed Deluxe 5C3 (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Fullerton Jump",
+      "subcategory": "Guitar",
+      "based_on": "Fender Tweed Deluxe 5C3 (Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "GrammaticoLG Nrm",
+      "subcategory": "Guitar",
+      "based_on": "Grammatico LaGrange (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "GrammaticoLG Brt",
+      "subcategory": "Guitar",
+      "based_on": "Grammatico LaGrange (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "GrammaticoLG Jmp",
+      "subcategory": "Guitar",
+      "based_on": "Grammatico LaGrange (Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Super Norm",
+      "subcategory": "Guitar",
+      "based_on": "Fender Super Reverb® (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Super Vib",
+      "subcategory": "Guitar",
+      "based_on": "Fender Super Reverb (Vibrato channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Mail Order Twin",
+      "subcategory": "Guitar",
+      "based_on": "Silvertone® 1484",
+      "since": "1.0"
+    },
+    {
+      "name": "Aristocrat",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Litigator",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Divided Duo",
+      "subcategory": "Guitar",
+      "based_on": "÷13® JRT 9/15",
+      "since": "1.0"
+    },
+    {
+      "name": "Interstate Zed",
+      "subcategory": "Guitar",
+      "based_on": "Dr Z® Route 66",
+      "since": "1.0"
+    },
+    {
+      "name": "Derailed Ingrid",
+      "subcategory": "Guitar",
+      "based_on": "Trainwreck® Circuits Express",
+      "since": "1.0"
+    },
+    {
+      "name": "Grammatico GSG",
+      "subcategory": "Guitar",
+      "based_on": "Grammatico GSG100",
+      "since": "1.0"
+    },
+    {
+      "name": "Jazz Rivet 120",
+      "subcategory": "Guitar",
+      "based_on": "Roland® JC-120 Jazz Chorus",
+      "since": "1.0"
+    },
+    {
+      "name": "Carillon",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Elmsley",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Essex A15",
+      "subcategory": "Guitar",
+      "based_on": "Vox AC-15",
+      "since": "1.0"
+    },
+    {
+      "name": "A30 Fawn Nrm",
+      "subcategory": "Guitar",
+      "based_on": "Vox AC-30 Fawn (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "A30 Fawn Brt",
+      "subcategory": "Guitar",
+      "based_on": "Vox AC-30 Fawn (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ventoux",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Mandarin 80",
+      "subcategory": "Guitar",
+      "based_on": "Orange® OR80",
+      "since": "1.0"
+    },
+    {
+      "name": "Doom",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "MOO)))N Nrm",
+      "subcategory": "Guitar",
+      "based_on": "Sunn® Model T (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "MOO)))N Brt",
+      "subcategory": "Guitar",
+      "based_on": "Sunn Model T (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "MOO)))N Jump",
+      "subcategory": "Guitar",
+      "based_on": "Sunn Model T (Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Voltage",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit J45 Nrm",
+      "subcategory": "Guitar",
+      "based_on": "Marshall JTM-45 (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit J45 Brt",
+      "subcategory": "Guitar",
+      "based_on": "Marshall JTM-45 (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit Trem Nrm",
+      "subcategory": "Guitar",
+      "based_on": "Marshall JTM-50 (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit Trem Brt",
+      "subcategory": "Guitar",
+      "based_on": "Marshall JTM-50 (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit Trem Jump",
+      "subcategory": "Guitar",
+      "based_on": "Marshall JTM-50 (Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit P75 Nrm",
+      "subcategory": "Guitar",
+      "based_on": "Park® 75 (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit P75 Brt",
+      "subcategory": "Guitar",
+      "based_on": "Park 75 (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit 2204",
+      "subcategory": "Guitar",
+      "based_on": "Marshall JCM-800, 2204, 50W",
+      "since": "1.0"
+    },
+    {
+      "name": "2204 Mod",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Placater Clean",
+      "subcategory": "Guitar",
+      "based_on": "Friedman BE-100 (clean channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Placater Dirty",
+      "subcategory": "Guitar",
+      "based_on": "Friedman BE-100 (BE/HBE channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Cartographer",
+      "subcategory": "Guitar",
+      "based_on": "Ben Adrian Cartographer",
+      "since": "1.0"
+    },
+    {
+      "name": "Kinetic",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "German Mahadeva",
+      "subcategory": "Guitar",
+      "based_on": "Bogner Shiva",
+      "since": "1.0"
+    },
+    {
+      "name": "German Ubersonic",
+      "subcategory": "Guitar",
+      "based_on": "Bogner Üerschall®",
+      "since": "1.0"
+    },
+    {
+      "name": "Elektrik",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali Texas Ch1",
+      "subcategory": "Guitar",
+      "based_on": "MESA/Boogie® Lone Star® (Clean channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali Texas Ch2",
+      "subcategory": "Guitar",
+      "based_on": "MESA/Boogie Lone Star (Drive channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali IV Rhythm 1",
+      "subcategory": "Guitar",
+      "based_on": "MESA/Boogie Mark IV (Channel I)",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali IV Rhythm 2",
+      "subcategory": "Guitar",
+      "based_on": "MESA/Boogie Mark IV (Channel II)",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali IV Lead",
+      "subcategory": "Guitar",
+      "based_on": "MESA/Boogie Mark IV (Lead channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali Rectifire",
+      "subcategory": "Guitar",
+      "based_on": "MESA/Boogie Dual Rectifier®",
+      "since": "1.0"
+    },
+    {
+      "name": "Fatality",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Archetype Clean",
+      "subcategory": "Guitar",
+      "based_on": "Paul Reed Smith® Archon® (Clean channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Archetype Lead",
+      "subcategory": "Guitar",
+      "based_on": "Paul Reed Smith Archon (Lead channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "ANGL Meteor",
+      "subcategory": "Guitar",
+      "based_on": "ENGL® Fireball 100",
+      "since": "1.0"
+    },
+    {
+      "name": "Epic",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "PV Panama",
+      "subcategory": "Guitar",
+      "based_on": "Peavey® 5150®",
+      "since": "1.0"
+    },
+    {
+      "name": "PV Vitriol Clean",
+      "subcategory": "Guitar",
+      "based_on": "Peavey Invective® (Clean channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "PV Vitriol Crunch",
+      "subcategory": "Guitar",
+      "based_on": "Peavey Invective (Crunch channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "PV Vitriol Lead",
+      "subcategory": "Guitar",
+      "based_on": "Peavey Invective (Lead channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Oblivion",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Das Benzin Mega",
+      "subcategory": "Guitar",
+      "based_on": "Diezel® VH4 (Mega channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Das Benzin Lead",
+      "subcategory": "Guitar",
+      "based_on": "Diezel VH4 (Lead channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Badonk",
+      "subcategory": "Guitar",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Who Watt 100",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Hiwatt® DR-103 (Brilliant channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Tweed Blues Nrm",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender® Bassman® (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Tweed Blues Brt",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender Bassman (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Small Tweed",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender Champ®",
+      "since": "1.0"
+    },
+    {
+      "name": "US Princess",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender Princeton Reverb®",
+      "since": "1.0"
+    },
+    {
+      "name": "US Deluxe Nrm",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender Deluxe Reverb® (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Deluxe Vib",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender Deluxe Reverb (Vibrato channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Double Nrm",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender Twin Reverb® (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "US Double Vib",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Fender Twin Reverb (Vibrato channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Essex A30",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Vox® AC-30 with Top Boost",
+      "since": "1.0"
+    },
+    {
+      "name": "Matchstick Ch1",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Matchless® DC30 (Channel 1)",
+      "since": "1.0"
+    },
+    {
+      "name": "Matchstick Ch2",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Matchless DC30 (Channel 2)",
+      "since": "1.0"
+    },
+    {
+      "name": "Matchstick Jump",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Matchless DC30 (Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Mandarin Rocker",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Orange Rockerverb 100 MkIII (dirty channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit Plexi Nrm",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Marshall® Super Lead 100 (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit Plexi Brt",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Marshall Super Lead 100 (Bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit Plexi Jump",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Marshall Super Lead 100 (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit 2203",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Marshall JCM-800, 2203, 100W",
+      "since": "1.0"
+    },
+    {
+      "name": "German Xtra Blue",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Bogner® Ecstacy 101B, EL34 (Blue channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "German Xtra Red",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Bogner® Ecstacy 101B, EL34 (Red channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Solo Lead Clean",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Soldano® SLO-100 (Clean channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Solo Lead Crunch",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Soldano SLO-100 (Crunch channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Solo Lead OD",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Soldano SLO-100 (Overdrive channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "EV Panama Blue",
+      "subcategory": "Legacy Guitar",
+      "based_on": "EVH® 5150III 100, 6L6 (Blue channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "EV Panama Red",
+      "subcategory": "Legacy Guitar",
+      "based_on": "EVH 5150III 100, 6L6 (Red channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Revv Gen Purple",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Revv® Generator 120 (Purple/Gain Ch. 3)",
+      "since": "1.0"
+    },
+    {
+      "name": "Revv Gen Red",
+      "subcategory": "Legacy Guitar",
+      "based_on": "Revv Generator 120 (Red/High Gain Ch. 4)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg SVT 50th",
+      "subcategory": "Agoura Bass Amp",
+      "based_on": "Ampeg® Heritage™ 50th Anniversary SVT® (Ch 1 Normal, Ch1 Bright, Ch2 Normal, Ch2 Bright & Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg B15NF 66",
+      "subcategory": "Agoura Bass Amp",
+      "based_on": "Ampeg B-15NF Portaflex®",
+      "since": "1.0"
+    },
+    {
+      "name": "US Drip Bass",
+      "subcategory": "Agoura Bass Amp",
+      "based_on": "Fender Bassman® Silverface (Bass, Normal, & Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Agua 751",
+      "subcategory": "Agoura Bass Amp",
+      "based_on": "Aguilar® DB751",
+      "since": "1.0"
+    },
+    {
+      "name": "Mandarin Plus 200",
+      "subcategory": "Agoura Bass Amp",
+      "based_on": "Orange® AD200 MkIII (Passive & Active inputs)",
+      "since": "1.0"
+    },
+    {
+      "name": "Brit MegaBass",
+      "subcategory": "Agoura Bass Amp",
+      "based_on": "Marshall Super Bass 1992 (Normal, Bright & Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg SVT-4 PRO",
+      "subcategory": "Bass",
+      "based_on": "Ampeg SVT-4 PRO",
+      "since": "1.0"
+    },
+    {
+      "name": "Woody Blue",
+      "subcategory": "Bass",
+      "based_on": "Acoustic® 360",
+      "since": "1.0"
+    },
+    {
+      "name": "Agua Sledge",
+      "subcategory": "Bass",
+      "based_on": "Aguilar Tone Hammer",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali Bass",
+      "subcategory": "Bass",
+      "based_on": "MESA/Boogie M9 Carbine",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali 400 Ch1",
+      "subcategory": "Bass",
+      "based_on": "MESA/Boogie Bass 400+ (channel 1)",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali 400 Ch2",
+      "subcategory": "Bass",
+      "based_on": "MESA/Boogie Bass 400+ (channel 2)",
+      "since": "1.0"
+    },
+    {
+      "name": "G Cougar 800",
+      "subcategory": "Bass",
+      "based_on": "Gallien-Krueger® GK 800RB",
+      "since": "1.0"
+    },
+    {
+      "name": "Del Sol 300",
+      "subcategory": "Bass",
+      "based_on": "Sunn® Coliseum 300",
+      "since": "1.0"
+    },
+    {
+      "name": "Busy One Ch1",
+      "subcategory": "Bass",
+      "based_on": "Pearce BC-1 preamp (Channel 1)",
+      "since": "1.0"
+    },
+    {
+      "name": "Busy One Ch2",
+      "subcategory": "Bass",
+      "based_on": "Pearce BC-1 preamp (Channel 2)",
+      "since": "1.0"
+    },
+    {
+      "name": "Busy One Jump",
+      "subcategory": "Bass",
+      "based_on": "Pearce BC-1 preamp (Jumped channels)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg SVT Nrm",
+      "subcategory": "Legacy Bass",
+      "based_on": "Ampeg® SVT® (Normal channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg SVT Brt",
+      "subcategory": "Legacy Bass",
+      "based_on": "Ampeg SVT (bright channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg B-15NF",
+      "subcategory": "Legacy Bass",
+      "based_on": "Ampeg B-15NF Portaflex®",
+      "since": "1.0"
+    },
+    {
+      "name": "US Dripman Nrm",
+      "subcategory": "Legacy Bass",
+      "based_on": "Fender Bassman® (Silverface)",
+      "since": "1.0"
+    },
+    {
+      "name": "Agua 51",
+      "subcategory": "Legacy Bass",
+      "based_on": "Aguilar® DB51",
+      "since": "1.0"
+    },
+    {
+      "name": "Mandarin Bass 200",
+      "subcategory": "Legacy Bass",
+      "based_on": "Orange® AD200 MkIII",
+      "since": "1.0"
+    },
+    {
+      "name": "Studio Tube Pre",
+      "subcategory": "Preamp > Mic",
+      "based_on": "Requisite® Y7®",
+      "since": "1.0"
+    }
+  ],
+  "CAB MODELS": [
+    {
+      "name": "Soup Pro Ellipse",
+      "subcategory": "Guitar",
+      "based_on": "1x6×9″ Supro® S6616",
+      "since": "1.0"
+    },
+    {
+      "name": "1x8 Small Tweed",
+      "subcategory": "Guitar",
+      "based_on": "1x8\" Fender® Champ",
+      "since": "1.0"
+    },
+    {
+      "name": "1x10 US Princess",
+      "subcategory": "Guitar",
+      "based_on": "1x10\" Fender Princeton Reverb®",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Fullerton",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" Fender 5C3 Tweed Deluxe",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Grammatico",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" Grammatico LaGrange",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 US Deluxe",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" Fender Deluxe Fender Oxford speaker",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Open Cast",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" Bogner® Cube cab",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Open Cream",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" Bogner Cube cab Celestion Creamback speaker",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Cali IV",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" MESA/Boogie® Mk IV combo cab",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Cali EXT",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" Mesa/Boogie Extension Cab",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Blue Bell",
+      "subcategory": "Guitar",
+      "based_on": "1x12\" Vox® AC-15 combo cab Vox - Celestion Alnico Blue speaker",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Blue Bell",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Vox AC-30 Fawn combo cab Vox - Celestion Alnico Blue speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Silver Bell",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Vox AC-30 Top Boost combo cab Vox - Celestion Silver Bell Alnico speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Match H30",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Matchless® cab Celestion G12H-30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Match G25",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Matchless cab Celestion Greenback 25 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Double C12N",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Fender Twin® combo cab Jensen C12N speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Jazz Rivet",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Roland® JC-120 Roland JC speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Mail C12Q",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Silvertone® 1484 cab",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Interstate",
+      "subcategory": "Guitar",
+      "based_on": "2×12″ Dr Z® Z-Best cab Celestion Vintage 30 and G12H-30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x12 Mandarin 30",
+      "subcategory": "Guitar",
+      "based_on": "2x12\" Orange® PPC212 cab Celestion Vintage 30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x10 Tweed P10R",
+      "subcategory": "Guitar",
+      "based_on": "4x10\" Fender Bassman® combo cab Jensen® alnico P10R speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x10 US Super",
+      "subcategory": "Guitar",
+      "based_on": "4x10\" Fender Super Reverb® combo cab CTS® alnico speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Who Watt 100",
+      "subcategory": "Guitar",
+      "based_on": "4×12″ Hiwatt® AP Fane®",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Greenback 20",
+      "subcategory": "Guitar",
+      "based_on": "4x12” Marshall® cab Celestion Greenback G12M-20 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Greenback 25",
+      "subcategory": "Guitar",
+      "based_on": "4x12” Marshall Basketweave cab Celestion Greenback G12M-25 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Greenback 30",
+      "subcategory": "Guitar",
+      "based_on": "4x12″ Marshall Basketweave cab Celestion Greenback G12H-30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 1960 T75",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Marshall 1960A, Celestion G12T-75 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Blackback 30",
+      "subcategory": "Guitar",
+      "based_on": "4x12” Park® 75 cab Celestion Blackback G12H-30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Brit V30",
+      "subcategory": "Guitar",
+      "based_on": "4x12” Marshall 1960AV cab Celestion Vintage 30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Cali V30",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" MESA/Boogie 4FB cab Celestion Vintage 30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Mandarin EM",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Orange cab Eminence® speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 MOO)))N T75",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Sunn® cab Celestion GT-75 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Cartog Guv",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Ben Adrian Cartographer cab Eminence Governor speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Cartog C90",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Ben Adrian Cartographer cab Mesa/Boogie C90 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Uber T75",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Bogner Uberkab® cab Celestion GT- 75 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 Uber V30",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Bogner Uberkab cab Celestion Vintage 30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 XXL V30",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" ENGL® XXL cab Celestion Vintage 30 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x12 SoloLead EM",
+      "subcategory": "Guitar",
+      "based_on": "4x12\" Soldano cab Eminence 12-5875 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "1x12 Epicenter",
+      "subcategory": "Bass",
+      "based_on": "1x12\" Epifani Ultralight series",
+      "since": "1.0"
+    },
+    {
+      "name": "1x15 Ampeg B-15",
+      "subcategory": "Bass",
+      "based_on": "1x15\" Ampeg® B-15 cab",
+      "since": "1.0"
+    },
+    {
+      "name": "2x15 Dripman",
+      "subcategory": "Bass",
+      "based_on": "2x15\" Fender Bassman® cab JBL® D130 speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "2x15 Brute",
+      "subcategory": "Bass",
+      "based_on": "2x15\" MESA/Boogie 2x15 EV cab Electo-Voice® EVM speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "4x10 Garden",
+      "subcategory": "Bass",
+      "based_on": "4x10\" Eden® D410XLT cab",
+      "since": "1.0"
+    },
+    {
+      "name": "4x10 Ampeg Pro",
+      "subcategory": "Bass",
+      "based_on": "4x10\" Ampeg PR-410HLF cab",
+      "since": "1.0"
+    },
+    {
+      "name": "6x10 Cali Power",
+      "subcategory": "Bass",
+      "based_on": "6×10″ MESA/Boogie PowerHouse® cab Electo-Voice EVM speakers",
+      "since": "1.0"
+    },
+    {
+      "name": "8x10 SVT AV",
+      "subcategory": "Bass",
+      "based_on": "Ampeg SVT® 810AV Heritage Edition cab",
+      "since": "1.0"
+    },
+    {
+      "name": "57 Dynamic",
+      "subcategory": "Guitar Mic",
+      "based_on": "Shure® SM57",
+      "since": "1.0"
+    },
+    {
+      "name": "421 Dynamic",
+      "subcategory": "Guitar Mic",
+      "based_on": "Sennheiser MD 421-U",
+      "since": "1.0"
+    },
+    {
+      "name": "7 Dynamic",
+      "subcategory": "Guitar Mic",
+      "based_on": "Shure SM7B",
+      "since": "1.0"
+    },
+    {
+      "name": "906 Dynamic",
+      "subcategory": "Guitar Mic",
+      "based_on": "Sennheiser e906",
+      "since": "1.0"
+    },
+    {
+      "name": "30 Dynamic",
+      "subcategory": "Guitar Mic",
+      "based_on": "Heil Sound® PR 30",
+      "since": "1.0"
+    },
+    {
+      "name": "121 Ribbon",
+      "subcategory": "Guitar Mic",
+      "based_on": "Royer® R-121",
+      "since": "1.0"
+    },
+    {
+      "name": "160 Ribbon",
+      "subcategory": "Guitar Mic",
+      "based_on": "Beyerdynamic® M 160",
+      "since": "1.0"
+    },
+    {
+      "name": "4038 Ribbon",
+      "subcategory": "Guitar Mic",
+      "based_on": "Coles 4038",
+      "since": "1.0"
+    },
+    {
+      "name": "84 Ribbon",
+      "subcategory": "Guitar Mic",
+      "based_on": "AEA R84",
+      "since": "1.0"
+    },
+    {
+      "name": "414 Cond",
+      "subcategory": "Guitar Mic",
+      "based_on": "AKG® C414XLS",
+      "since": "1.0"
+    },
+    {
+      "name": "47 Cond FET",
+      "subcategory": "Guitar Mic",
+      "based_on": "Neumann® U47 FET",
+      "since": "1.0"
+    },
+    {
+      "name": "67 Cond",
+      "subcategory": "Guitar Mic",
+      "based_on": "Neumann U67",
+      "since": "1.0"
+    },
+    {
+      "name": "57 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "Shure SM57",
+      "since": "1.0"
+    },
+    {
+      "name": "421 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "Sennheiser MD 421-U",
+      "since": "1.0"
+    },
+    {
+      "name": "7 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "Shure SM7",
+      "since": "1.0"
+    },
+    {
+      "name": "88 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "Beyerdynamic M88TG",
+      "since": "1.0"
+    },
+    {
+      "name": "52 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "Shure Beta 52A",
+      "since": "1.0"
+    },
+    {
+      "name": "112 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "AKG® D112",
+      "since": "1.0"
+    },
+    {
+      "name": "D6 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "Audix® D6",
+      "since": "1.0"
+    },
+    {
+      "name": "40 Dynamic",
+      "subcategory": "Bass Mic",
+      "based_on": "Heil Sound PR 40",
+      "since": "1.0"
+    },
+    {
+      "name": "4038 Ribbon",
+      "subcategory": "Bass Mic",
+      "based_on": "Coles 4038",
+      "since": "1.0"
+    },
+    {
+      "name": "414 Cond",
+      "subcategory": "Bass Mic",
+      "based_on": "AKG C414XLS",
+      "since": "1.0"
+    },
+    {
+      "name": "47 Cond FET",
+      "subcategory": "Bass Mic",
+      "based_on": "Neumann U47 FET",
+      "since": "1.0"
+    },
+    {
+      "name": "67 Cond",
+      "subcategory": "Bass Mic",
+      "based_on": "Neumann U67",
+      "since": "1.0"
+    }
+  ],
+  "DISTORTION MODELS": [
+    {
+      "name": "Kinky Boost",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Xotic® EP Booster",
+      "since": "1.0"
+    },
+    {
+      "name": "Deranged Master",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Dallas Rangemaster Treble Booster",
+      "since": "1.0"
+    },
+    {
+      "name": "Minotaur",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Klon® Centaur",
+      "since": "1.0"
+    },
+    {
+      "name": "Teemah!",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Paul Cochrane Timmy® Overdrive",
+      "since": "1.0"
+    },
+    {
+      "name": "Heir Apparent",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Analogman Prince of Tone",
+      "since": "1.0"
+    },
+    {
+      "name": "Tone Sovereign",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Analogman King of Tone",
+      "since": "1.0"
+    },
+    {
+      "name": "Alpaca Rogue",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Way Huge® Red Llama (modded)",
+      "since": "1.0"
+    },
+    {
+      "name": "Compulsive Drive",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Fulltone® OCD",
+      "since": "1.0"
+    },
+    {
+      "name": "Dhyana Drive",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Hermida Zendrive",
+      "since": "1.0"
+    },
+    {
+      "name": "Horizon Drive",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Horizon Precision Drive",
+      "since": "1.0"
+    },
+    {
+      "name": "Valve Driver",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Chandler Tube Driver",
+      "since": "1.0"
+    },
+    {
+      "name": "Top Secret OD",
+      "subcategory": "Mono, Stereo",
+      "based_on": "DOD® OD-250",
+      "since": "1.0"
+    },
+    {
+      "name": "Prize Drive",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Nobels® ODR-1(bc)",
+      "since": "1.0"
+    },
+    {
+      "name": "Scream 808",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Ibanez® TS808 Tube Screamer®",
+      "since": "1.0"
+    },
+    {
+      "name": "Pillars",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Earthquaker Devices® Plumes",
+      "since": "1.0"
+    },
+    {
+      "name": "Hedgehog D9",
+      "subcategory": "Mono, Stereo",
+      "based_on": "MAXON® SD9 Sonic Distortion",
+      "since": "1.0"
+    },
+    {
+      "name": "Stupor OD",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS® SD-1 Overdrive",
+      "since": "1.0"
+    },
+    {
+      "name": "Deez One Vintage",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS DS-1 Distortion (Made-in-Japan)",
+      "since": "1.0"
+    },
+    {
+      "name": "Deez One Mod",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS DS-1 Distortion (Keeley Electronics® modded)",
+      "since": "1.0"
+    },
+    {
+      "name": "Ratatoullie Dist",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Pro Co® RAT (with LM308 opamp)",
+      "since": "1.0"
+    },
+    {
+      "name": "Vermin Dist",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Pro Co RAT",
+      "since": "1.0"
+    },
+    {
+      "name": "Vital Dist",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Earthquaker Devices Life - Octave/Distortion circuit",
+      "since": "1.0"
+    },
+    {
+      "name": "Vital Boost",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Earthquaker Devices Life - Boost circuit",
+      "since": "1.0"
+    },
+    {
+      "name": "KWB",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Benadrian Kowloon Walled Bunny Distortion",
+      "since": "1.0"
+    },
+    {
+      "name": "Legendary Drive",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Carvin® VLD1 Legacy Drive (hi gain channel)",
+      "since": "1.0"
+    },
+    {
+      "name": "Swedish Chainsaw",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS HM-2 Heavy Metal Distortion (MIJ)",
+      "since": "1.0"
+    },
+    {
+      "name": "Arbitrator Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Arbiter® Fuzz Face®",
+      "since": "1.0"
+    },
+    {
+      "name": "Pocket Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Jordan Boss Tone Fuzz",
+      "since": "1.0"
+    },
+    {
+      "name": "Bighorn Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "‘73 Electro-Harmonix® Ram’s Head Big Muff Pi",
+      "since": "1.0"
+    },
+    {
+      "name": "Triangle Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Electro-Harmonix Big Muff Pi",
+      "since": "1.0"
+    },
+    {
+      "name": "Dark Dove Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Electro-Harmonix Russian Big Muff Pi",
+      "since": "1.0"
+    },
+    {
+      "name": "Ballistic Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Euthymia ICBM Fuzz",
+      "since": "1.0"
+    },
+    {
+      "name": "Industrial Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Z.Vex Fuzz Factory",
+      "since": "1.0"
+    },
+    {
+      "name": "Tycoctavia Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Tycobrahe® Octavia",
+      "since": "1.0"
+    },
+    {
+      "name": "Wringer Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Garbage’s modded BOSS FZ-2",
+      "since": "1.0"
+    },
+    {
+      "name": "Thrifter Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Xenomorph Fuzz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Subdecay Harmonic Antagonizer",
+      "since": "1.0"
+    },
+    {
+      "name": "Megaphone",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Megaphone",
+      "since": "1.0"
+    },
+    {
+      "name": "Bitcrusher",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg Scrambler",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Ampeg® Scrambler Bass Overdrive",
+      "since": "1.0"
+    },
+    {
+      "name": "ZeroAmp Bass DI",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Tech 21® SansAmp Bass Driver DI V1",
+      "since": "1.0"
+    },
+    {
+      "name": "Regal Bass DI",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Nobel Preamp Bass DI",
+      "since": "1.0"
+    },
+    {
+      "name": "Obsidian 7000",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Darkglass® Electronics Microtubes® B7K Ultra",
+      "since": "1.0"
+    },
+    {
+      "name": "Clawthorn Drive",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Wounded Paw Battering Ram",
+      "since": "1.0"
+    },
+    {
+      "name": "Tube Drive",
+      "subcategory": "Legacy",
+      "based_on": "Chandler Tube Driver",
+      "since": "1.0"
+    },
+    {
+      "name": "Screamer",
+      "subcategory": "Legacy",
+      "based_on": "Ibanez® Tube Screamer",
+      "since": "1.0"
+    },
+    {
+      "name": "Overdrive",
+      "subcategory": "Legacy",
+      "based_on": "DOD Overdrive/Preamp 250",
+      "since": "1.0"
+    },
+    {
+      "name": "Classic Dist",
+      "subcategory": "Legacy",
+      "based_on": "Pro Co RAT",
+      "since": "1.0"
+    },
+    {
+      "name": "Heavy Dist",
+      "subcategory": "Legacy",
+      "based_on": "BOSS® Metal Zone",
+      "since": "1.0"
+    },
+    {
+      "name": "Colordrive",
+      "subcategory": "Legacy",
+      "based_on": "Colorsound® Overdriver",
+      "since": "1.0"
+    },
+    {
+      "name": "Buzz Saw",
+      "subcategory": "Legacy",
+      "based_on": "Maestro® Fuzz Tone",
+      "since": "1.0"
+    },
+    {
+      "name": "Facial Fuzz",
+      "subcategory": "Legacy",
+      "based_on": "Arbiter® Fuzz Face",
+      "since": "1.0"
+    },
+    {
+      "name": "Jumbo Fuzz",
+      "subcategory": "Legacy",
+      "based_on": "Vox® Tone Bender",
+      "since": "1.0"
+    },
+    {
+      "name": "Fuzz Pi",
+      "subcategory": "Legacy",
+      "based_on": "Electro-Harmonix® Big Muff Pi",
+      "since": "1.0"
+    },
+    {
+      "name": "Jet Fuzz",
+      "subcategory": "Legacy",
+      "based_on": "Roland® Jet Phaser",
+      "since": "1.0"
+    },
+    {
+      "name": "L6 Drive",
+      "subcategory": "Legacy",
+      "based_on": "Colorsound® Overdriver (modded)",
+      "since": "1.0"
+    },
+    {
+      "name": "L6 Distortion",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Sub Oct Fuzz",
+      "subcategory": "Legacy",
+      "based_on": "PAiA Roctave Divider",
+      "since": "1.0"
+    },
+    {
+      "name": "Octave Fuzz",
+      "subcategory": "Legacy",
+      "based_on": "Tycobrahe® Octavia",
+      "since": "1.0"
+    },
+    {
+      "name": "Bronze Master",
+      "subcategory": "Legacy",
+      "based_on": "Maestro® Bass Brassmaster",
+      "since": "1.0"
+    },
+    {
+      "name": "Killer Z",
+      "subcategory": "Legacy",
+      "based_on": "BOSS Metal Zone MT-2",
+      "since": "1.0"
+    }
+  ],
+  "DELAY MODELS": [
+    {
+      "name": "Simple Delay",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Mod/Chorus Echo",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dual Delay",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Multitap 4",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Multitap 6",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ping Pong",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Sweep Echo",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ducked Delay",
+      "subcategory": "Mono, Stereo",
+      "based_on": "TC Electronic® 2290",
+      "since": "1.0"
+    },
+    {
+      "name": "Reverse Delay",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Vintage Digital",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Vintage Swell",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Pitch Echo",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Transistor Tape",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Maestro® Echoplex® EP-3",
+      "since": "1.0"
+    },
+    {
+      "name": "Cosmos Echo",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Roland ® RE-201 Space Echo®",
+      "since": "1.0"
+    },
+    {
+      "name": "Harmony Delay",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Bucket Brigade",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS® DM-2",
+      "since": "1.0"
+    },
+    {
+      "name": "Adriatic Delay",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS DM-2 w/ Adrian Mod",
+      "since": "1.0"
+    },
+    {
+      "name": "Adriatic Swell",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Elephant Man",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Electro-Harmonix® Deluxe Memory Man",
+      "since": "1.0"
+    },
+    {
+      "name": "Multi Pass",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Heliosphere",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Poly Sustain",
+      "subcategory": "Mono",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Glitch Delay",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Euclidean Delay",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "ADT",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Crisscross",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Tesselator",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ratchet",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ping Pong",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dynamic",
+      "subcategory": "Legacy",
+      "based_on": "TC Electronic® 2290",
+      "since": "1.0"
+    },
+    {
+      "name": "Stereo",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Digital",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dig w/Mod",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Reverse",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Lo Res",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Tube Echo",
+      "subcategory": "Legacy",
+      "based_on": "Maestro® Echoplex® EP-1",
+      "since": "1.0"
+    },
+    {
+      "name": "Tape Echo",
+      "subcategory": "Legacy",
+      "based_on": "Maestro Echoplex EP-3",
+      "since": "1.0"
+    },
+    {
+      "name": "Sweep Echo",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Echo Platter",
+      "subcategory": "Legacy",
+      "based_on": "Binson® EchoRec®",
+      "since": "1.0"
+    },
+    {
+      "name": "Analog Echo",
+      "subcategory": "Legacy",
+      "based_on": "BOSS® DM-2",
+      "since": "1.0"
+    },
+    {
+      "name": "Analog w/Mod",
+      "subcategory": "Legacy",
+      "based_on": "Electro-Harmonix® Deluxe Memory Man",
+      "since": "1.0"
+    },
+    {
+      "name": "Auto-Volume Echo",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Multi-Head",
+      "subcategory": "Legacy",
+      "based_on": "Roland® RE-101 Space Echo",
+      "since": "1.0"
+    },
+    {
+      "name": "Bubble Echo",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Phaze Eko",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    }
+  ],
+  "REVERB MODELS": [
+    {
+      "name": "Dynamic Hall",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dynamic Plate",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dynamic Room",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dynamic Ambience",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dynamic Bloom",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Shimmer",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Hot Springs",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Nonlinear",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Glitz",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ganymede",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Searchlights",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Plateaux",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Double Tank",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Plate",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Room",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Chamber",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Hall",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Echo",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Tile",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Cave",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ducking",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Octo",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "‘63 Spring",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Spring",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Particle Verb",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    }
+  ],
+  "MODULATION MODELS": [
+    {
+      "name": "Optical Trem",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Fender® optical tremolo circuit",
+      "since": "1.0"
+    },
+    {
+      "name": "60s Bias Trem",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Vox® AC-15 Tremolo",
+      "since": "1.0"
+    },
+    {
+      "name": "Tremolo",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS® PN-2",
+      "since": "1.0"
+    },
+    {
+      "name": "Harmonic Tremolo",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Bleat Chop Trem",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Lightfoot Labs Goatkeeper",
+      "since": "1.0"
+    },
+    {
+      "name": "Script Mod Phase",
+      "subcategory": "Mono, Stereo",
+      "based_on": "MXR® Phase 90",
+      "since": "1.0"
+    },
+    {
+      "name": "Pebble Phaser",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Electro-Harmonix® Small Stone",
+      "since": "1.0"
+    },
+    {
+      "name": "Ubiquitous Vibe",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Shin-ei Uni-Vibe®",
+      "since": "1.0"
+    },
+    {
+      "name": "FlexoVibe",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Deluxe Phaser",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Gray Flanger",
+      "subcategory": "Mono, Stereo",
+      "based_on": "MXR® 117 Flanger",
+      "since": "1.0"
+    },
+    {
+      "name": "Harmonic Flanger",
+      "subcategory": "Mono, Stereo",
+      "based_on": "A/DA Flanger",
+      "since": "1.0"
+    },
+    {
+      "name": "Courtesan Flange",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Electro-Harmonix Deluxe Electric Mistress",
+      "since": "1.0"
+    },
+    {
+      "name": "Dynamix Flanger",
+      "subcategory": "Mono, Stereo",
+      "based_on": "MicMix Dyna Flanger",
+      "since": "1.0"
+    },
+    {
+      "name": "Chorus",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "70s Chorus",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS CE-1",
+      "since": "1.0"
+    },
+    {
+      "name": "PlastiChorus",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Modded Arion SCH-Z chorus",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg Liquifier",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Ampeg® Liquifier Chorus",
+      "since": "1.0"
+    },
+    {
+      "name": "Trinity Chorus",
+      "subcategory": "Stereo",
+      "based_on": "Dytronics® Tri-Stereo Chorus",
+      "since": "1.0"
+    },
+    {
+      "name": "4-Voice Chorus",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Bubble Vibrato",
+      "subcategory": "Mono, Stereo",
+      "based_on": "BOSS VB-2 Vibrato",
+      "since": "1.0"
+    },
+    {
+      "name": "Vibe Rotary",
+      "subcategory": "Stereo",
+      "based_on": "Fender® Vibratone®",
+      "since": "1.0"
+    },
+    {
+      "name": "122 Rotary",
+      "subcategory": "Stereo",
+      "based_on": "Leslie® 122",
+      "since": "1.0"
+    },
+    {
+      "name": "145 Rotary",
+      "subcategory": "Stereo",
+      "based_on": "Leslie 145",
+      "since": "1.0"
+    },
+    {
+      "name": "Triple Rotary",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Yamaha® RA-200",
+      "since": "1.0"
+    },
+    {
+      "name": "Retro Reel",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Double Take",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Poly Detune",
+      "subcategory": "Mono",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "AM Ring Mod",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Pitch Ring Mod",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Pattern Tremolo",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Panner",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Bias Tremolo",
+      "subcategory": "Legacy",
+      "based_on": "1960 Vox® AC-15 Tremolo",
+      "since": "1.0"
+    },
+    {
+      "name": "Opto Tremolo",
+      "subcategory": "Legacy",
+      "based_on": "1964 Fender® Deluxe Reverb®",
+      "since": "1.0"
+    },
+    {
+      "name": "Script Phase",
+      "subcategory": "Legacy",
+      "based_on": "MXR® Phase 90 (script logo version)",
+      "since": "1.0"
+    },
+    {
+      "name": "Panned Phaser",
+      "subcategory": "Legacy",
+      "based_on": "Ibanez® Flying Pan",
+      "since": "1.0"
+    },
+    {
+      "name": "Barberpole",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dual Phaser",
+      "subcategory": "Legacy",
+      "based_on": "Mu-Tron® Bi-Phase",
+      "since": "1.0"
+    },
+    {
+      "name": "U-Vibe",
+      "subcategory": "Legacy",
+      "based_on": "Shin-ei Uni-Vibe®",
+      "since": "1.0"
+    },
+    {
+      "name": "Phaser",
+      "subcategory": "Legacy",
+      "based_on": "MXR Phase 90",
+      "since": "1.0"
+    },
+    {
+      "name": "Pitch Vibrato",
+      "subcategory": "Legacy",
+      "based_on": "BOSS® VB-2",
+      "since": "1.0"
+    },
+    {
+      "name": "Dimension",
+      "subcategory": "Legacy",
+      "based_on": "Roland® Dimension D",
+      "since": "1.0"
+    },
+    {
+      "name": "Analog Chorus",
+      "subcategory": "Legacy",
+      "based_on": "BOSS CE-1",
+      "since": "1.0"
+    },
+    {
+      "name": "Tri Chorus",
+      "subcategory": "Legacy",
+      "based_on": "Dytronics® Tri-Stereo Chorus",
+      "since": "1.0"
+    },
+    {
+      "name": "Analog Flanger",
+      "subcategory": "Legacy",
+      "based_on": "MXR Flanger",
+      "since": "1.0"
+    },
+    {
+      "name": "Jet Flanger",
+      "subcategory": "Legacy",
+      "based_on": "A/DA Flanger",
+      "since": "1.0"
+    },
+    {
+      "name": "AC Flanger",
+      "subcategory": "Legacy",
+      "based_on": "MXR Flanger",
+      "since": "1.0"
+    },
+    {
+      "name": "80A Flanger",
+      "subcategory": "Legacy",
+      "based_on": "A/DA Flanger",
+      "since": "1.0"
+    },
+    {
+      "name": "Frequency Shift",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Ring Modulator",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Rotary Drum",
+      "subcategory": "Legacy",
+      "based_on": "Fender® Vibratone®",
+      "since": "1.0"
+    },
+    {
+      "name": "Rotary Drum/Horn",
+      "subcategory": "Legacy",
+      "based_on": "Leslie® 145",
+      "since": "1.0"
+    },
+    {
+      "name": "Tape Eater",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Warble-Matic",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Random S&H",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    }
+  ],
+  "DYNAMICS MODELS": [
+    {
+      "name": "Deluxe Comp",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Red Squeeze",
+      "subcategory": "Mono, Stereo",
+      "based_on": "MXR® Dyna Comp",
+      "since": "1.0"
+    },
+    {
+      "name": "Kinky Comp",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Xotic® SP Compressor",
+      "since": "1.0"
+    },
+    {
+      "name": "Ampeg Opto Comp",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Ampeg® Opto Comp Compressor",
+      "since": "1.0"
+    },
+    {
+      "name": "Rochester Comp",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Ashly® CLX-52 (in conjunction w/ B. Sheehan)",
+      "since": "1.0"
+    },
+    {
+      "name": "LA Studio Comp",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Teletronix® LA-2A®",
+      "since": "1.0"
+    },
+    {
+      "name": "3-Band Comp",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Noise Gate",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Hard Gate",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Horizon Gate",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Horizon® Precision Drive - Gate Circuit",
+      "since": "1.0"
+    },
+    {
+      "name": "Autoswell",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Feedbacker",
+      "subcategory": "Mono",
+      "based_on": "Line 6 Original, Feedback Generator",
+      "since": "1.0"
+    },
+    {
+      "name": "Tube Comp",
+      "subcategory": "Legacy",
+      "based_on": "Teletronix® LA-2A®",
+      "since": "1.0"
+    },
+    {
+      "name": "Red Comp",
+      "subcategory": "Legacy",
+      "based_on": "MXR® Dyna Comp",
+      "since": "1.0"
+    },
+    {
+      "name": "Blue Comp",
+      "subcategory": "Legacy",
+      "based_on": "BOSS® CS-1",
+      "since": "1.0"
+    },
+    {
+      "name": "Blue Comp Treb",
+      "subcategory": "Legacy",
+      "based_on": "BOSS CS-1 (Treble switch on)",
+      "since": "1.0"
+    },
+    {
+      "name": "Vetta Comp",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Vetta Juice",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Boost Comp",
+      "subcategory": "Legacy",
+      "based_on": "MXR Micro Amp",
+      "since": "1.0"
+    }
+  ],
+  "EQ MODELS": [
+    {
+      "name": "Parametric",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Tilt",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "10 Band Graphic",
+      "subcategory": "Mono, Stereo",
+      "based_on": "MXR® 10-Band Graphic EQ",
+      "since": "1.0"
+    },
+    {
+      "name": "Cali Q Graphic",
+      "subcategory": "Mono, Stereo",
+      "based_on": "MESA/Boogie® Mark IV Graphic EQ",
+      "since": "1.0"
+    },
+    {
+      "name": "Acoustic Sim",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    }
+  ],
+  "PITCH/SYNTH MODELS": [
+    {
+      "name": "Pitch Wham",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Digitech Whammy®",
+      "since": "1.0"
+    },
+    {
+      "name": "Twin Harmony",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Eventide® H3000",
+      "since": "1.0"
+    },
+    {
+      "name": "Simple Pitch",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Dual Pitch",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Boctaver",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Boss® OC-2 Octaver",
+      "since": "1.0"
+    },
+    {
+      "name": "3 OSC Synth",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Poly Pitch",
+      "subcategory": "Mono",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Poly Wham",
+      "subcategory": "Mono",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Poly Capo",
+      "subcategory": "Mono",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "12 String",
+      "subcategory": "Mono",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "3 Note Generator",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "4 OSC Generator",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Bass Octaver",
+      "subcategory": "Legacy",
+      "based_on": "EBS® OctaBass",
+      "since": "1.0"
+    },
+    {
+      "name": "Smart Harmony",
+      "subcategory": "Legacy",
+      "based_on": "Eventide® H3000",
+      "since": "1.0"
+    },
+    {
+      "name": "Octi Synth",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Synth O Matic",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Attack Synth",
+      "subcategory": "Legacy",
+      "based_on": "Korg® X911 Guitar Synth",
+      "since": "1.0"
+    },
+    {
+      "name": "Synth String",
+      "subcategory": "Legacy",
+      "based_on": "Roland® GR700 Guitar Synth",
+      "since": "1.0"
+    },
+    {
+      "name": "Growler",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Buzz Wave",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Rez Synth",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Seismik Synth",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Analog Synth",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Synth Lead",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "String Theory",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Synth FX",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Saturn 5 Ring Mod",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Synth Harmony",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Double Bass",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    }
+  ],
+  "FILTER, WAH, VOLUME/PAN, & LOOPER MODELS": [
+    {
+      "name": "Mutant Filter",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Musitronics® Mu-Tron III",
+      "since": "1.0"
+    },
+    {
+      "name": "Mystery Filter",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Korg® A3",
+      "since": "1.0"
+    },
+    {
+      "name": "Autofilter",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Asheville Pattrn",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Moog® Moogerfooger® MF-105M MuRF Filter",
+      "since": "1.0"
+    },
+    {
+      "name": "Voice Box",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "V Tron",
+      "subcategory": "Legacy",
+      "based_on": "Musitronics® Mu-Tron III",
+      "since": "1.0"
+    },
+    {
+      "name": "Q Filter",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Seeker",
+      "subcategory": "Legacy",
+      "based_on": "Z Vex Seek WahO",
+      "since": "1.0"
+    },
+    {
+      "name": "Obi Wah",
+      "subcategory": "Legacy",
+      "based_on": "Oberheim® voltage-controlled S&H filter",
+      "since": "1.0"
+    },
+    {
+      "name": "Tron Up",
+      "subcategory": "Legacy",
+      "based_on": "Musitronics Mu-Tron III (up position)",
+      "since": "1.0"
+    },
+    {
+      "name": "Tron Down",
+      "subcategory": "Legacy",
+      "based_on": "Musitronics Mu-Tron III (down position)",
+      "since": "1.0"
+    },
+    {
+      "name": "Throbber",
+      "subcategory": "Legacy",
+      "based_on": "Electrix® Filter Factory",
+      "since": "1.0"
+    },
+    {
+      "name": "Slow Filter",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Spin Cycle",
+      "subcategory": "Legacy",
+      "based_on": "Craig Anderton's Wah/Anti-Wah",
+      "since": "1.0"
+    },
+    {
+      "name": "Comet Trails",
+      "subcategory": "Legacy",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "UK Wah 846",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Vox® V846",
+      "since": "1.0"
+    },
+    {
+      "name": "Teardrop 310",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Dunlop® Cry Baby® Fasel model 310",
+      "since": "1.0"
+    },
+    {
+      "name": "Fassel",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Dunlop Cry Baby Super",
+      "since": "1.0"
+    },
+    {
+      "name": "Weeper",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Arbiter® Cry Baby",
+      "since": "1.0"
+    },
+    {
+      "name": "Chrome",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Vox V847",
+      "since": "1.0"
+    },
+    {
+      "name": "Chrome Custom",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Modded Vox V847",
+      "since": "1.0"
+    },
+    {
+      "name": "Throaty",
+      "subcategory": "Mono, Stereo",
+      "based_on": "RMC® Real McCoy 1",
+      "since": "1.0"
+    },
+    {
+      "name": "Vetta Wah",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Colorful",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Colorsound® Wah-fuzz",
+      "since": "1.0"
+    },
+    {
+      "name": "Conductor",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Maestro® Boomerang",
+      "since": "1.0"
+    },
+    {
+      "name": "Teardrop Bass Q",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Modified Dunlop 105Q",
+      "since": "1.0"
+    },
+    {
+      "name": "Volume",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Gain",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Pan",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Stereo Width",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Stereo Imager",
+      "subcategory": "Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Deluxe Looper",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "1 Switch Looper",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    },
+    {
+      "name": "Shuffling Looper",
+      "subcategory": "Mono, Stereo",
+      "based_on": "Line 6 Original",
+      "since": "1.0"
+    }
+  ]
+}

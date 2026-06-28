@@ -98,6 +98,16 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 
 The amp **Channel** is wired to snapshots so you can A/B the Super Lead's three voicings without re-patching.
 
+> [!TIP]
+> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
+> snapshot-controlled automatically, but **parameter values are not** — by default they're global, so editing a
+> value in one snapshot changes it in *all* of them. Before dialing the snapshots, enable **Snapshot Control**
+> on every value that differs per snapshot — here that's the amp **Channel**, the **Drive/gain**, the amp
+> **Level**, and the delay **Mix**. Enable it by **press-and-turning** the parameter's knob, or tapping the
+> parameter → **Snapshot Ctrl** toggle ON. A snapshot-controlled value shows **white / in brackets** `[ ]`. Keep
+> **Discard Edits OFF** (white snapshot-camera outline) and **Save the preset once** when finished; you don't
+> save snapshots individually.
+
 | Snapshot | What changes |
 |----------|--------------|
 | Brown Rhythm | Amp **Channel** = Jumped; Flanger OFF, Phaser OFF; delay Mix 12%; gate snug — tight chugging rhythm |

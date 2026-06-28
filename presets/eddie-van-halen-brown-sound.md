@@ -59,7 +59,7 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 | 4 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel** snapshot-controlled |
 | 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Position Cap Edge, Distance ~2 in, Angle 0°, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | single cab in slot 1; slot 2 empty (No Cab); Helix Cab **ON** (Powercab Flat/FRFR); see dual-cab option |
 | 6 | Delay | `Transistor Tape` | Time 150 ms, Feedback 15%, Wow/Flutter ~3.0, Mix 18%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; clean EP-3-style slap (Headroom + cleans post-amp grit) |
-| 7 | Reverb | `Dynamic Plate` | Decay 3.5 sec, Predelay 15 ms, Damping 6.0 kHz, Motion Rate 1.8, Motion Range 5.8, Mix 12%, Low Freq 204 Hz, Low Gain +2.0 dB, Low Cut 213 Hz, High Cut 6.0 kHz, Level 0.0 dB, Trails Off | 1A | EMT-140-style studio plate; Motion adds movement a real plate lacks — keep low for authenticity; subtle glue |
+| 7 | Reverb | `Dynamic Plate` | Decay 3.5 sec, Predelay 15 ms, Damping 6.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 12%, Low Freq 204 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut 6.0 kHz, Level 0.0 dB, Trails Off | 1A | EMT-140-style studio plate: Motion **0** (real plate has none), low shelf flat; subtle glue, not a wash |
 
 ### A note on units (so they match the Helix UI)
 
@@ -82,8 +82,8 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
   3.5 sec). The earlier draft's "2.0 s" had the right unit after all.
 - `Dynamic Plate` params (confirmed on the unit): **Decay** (sec), **Predelay** (ms), **Damping** (kHz),
   **Motion Rate** and **Motion Range** on a **0–10** scale (plate modulation — the "dynamic" part; a real EMT
-  plate has none, so keep these low for authenticity), **Mix** (%), a low shelf via **Low Freq** (Hz) + **Low
-  Gain** (dB), **Low Cut** and **High Cut** (Hz/kHz), **Level** (dB), and **Trails** (Off/On).
+  plate has none, so both are set to **0** here), **Mix** (%), a low shelf via **Low Freq** (Hz) + **Low Gain**
+  (dB, left **flat at 0.0**), **Low Cut** and **High Cut** (Hz/kHz), **Level** (dB), and **Trails** (Off/On).
 - Cab block params (confirmed on the unit): **Mic** (e.g., 57 Dynamic), **Position** (e.g., Cap Edge),
   **Distance** in **inches** (e.g., 1.00"), **Angle** is a **0° / 45°** toggle, **Low Cut** and **High Cut** in
   **Hz** (or **Off**), **Level** in **dB**. The block has **two cab slots** (slot 2 is **No Cab** here), with

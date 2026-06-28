@@ -7,7 +7,7 @@ songs:
 genre: hard rock
 amp: Brit Plexi
 cab: 4x12 Greenback 25 (Helix Cab block ON; Powercab in Flat/FRFR)
-based_on: Variac'd Marshall Super Lead 100 "Plexi" (dimed), MXR Phase 90 (script), MXR M-117 Flanger, Echoplex EP-3
+based_on: Variac'd Marshall Super Lead 100 "Plexi" (dimed), MXR Phase 90 (script), MXR M-117 Flanger, Echoplex EP-3, EMT 140 plate (studio reverb)
 dsp_paths: 1
 snapshots:
   - Brown Rhythm
@@ -53,13 +53,13 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Noise Gate | `Noise Gate` | Threshold -58 dB, Decay ~3.0 (0–10) | 1A | tame the high-gain front end; EVH used no gate — practical add |
+| 1 | Noise Gate | `Noise Gate` | Threshold -58 dB, Decay ~100 ms (range 0–1000 ms) | 1A | tame the high-gain front end; EVH used no gate — practical add |
 | 2 | Flanger | `Gray Flanger` | Rate ~0.45 Hz, Width 50%, Manual 40%, Regen 95%, Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; first in chain; off by default (Unchained snapshot) |
 | 3 | Phaser | `Script Mod Phase` | Speed ~0.4 Hz, Mix 100%, Headroom 0.0 dB | 1A | pre-amp; after flanger; off by default |
 | 4 | Amp | `Brit Plexi` | Channel **Jumped**; Drive 8.0, Bass 6.0, Mid 6.0, Treble 7.0, Presence 6.0, Master 9.0, Sag 8.0, Bias 6.0, Level 5.0 | 1A | the brown sound lives in Master + Sag; **Channel** is snapshot-controlled |
 | 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Distance ~2 in, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | Helix Cab **ON** (Powercab is Flat/FRFR); see dual-cab option below |
 | 6 | Delay | `Transistor Tape` | Time ~150 ms, Feedback 15%, Mix 18%, Wow/Flutter ~3.0, Headroom 0.0 dB | 1A | post-amp = "in the loop"; clean EP-3-style slap |
-| 7 | Reverb | `Hot Springs` | Decay ~4.0 (0–10), Predelay 0 ms, Mix 12%, Tone ~5.0 | 1A | light spring; glue, not a wash |
+| 7 | Reverb | `Plate` | Decay ~3.5, Predelay 15 ms, Mix 12%, High Cut 6.0 kHz | 1A | EMT-140-style studio plate (see note); subtle glue, not a wash |
 
 ### A note on units (so they match the Helix UI)
 
@@ -68,10 +68,10 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
   stays tempo-independent.
 - **Mix**, **Width**, **Manual**, **Regen**, **Feedback** are **percentages**; **Level** and **Headroom** are
   in **dB**; **Low/High Cut** are in **Hz**.
-- **Heads-up — two values are NOT time units on the Helix:** the Noise Gate **Decay** and the spring-reverb
-  **Decay** display on a **0–10 scale**, not in ms/seconds. The earlier draft's "decay 75 ms" (gate) and
-  "decay 2.0 s" (reverb) would not match what the unit shows. (The local manual describes these qualitatively;
-  the 0–10 scale is from the Helix UI convention — confirm the exact readout on your unit.)
+- **Heads-up on the two Decay knobs:** the Noise Gate **Decay** displays in **ms (range 0–1000 ms)** — so the
+  earlier draft's "75 ms" had the right units; it's set to ~100 ms here for a snug-but-natural close. The
+  `Plate` reverb **Decay** readout still needs confirming on the unit (the local manual describes it only
+  qualitatively, and it is *not* the same ms scale as the gate).
 - Amp knobs (Drive, Bass, Mid, Treble, Presence, Master, Sag, Bias, Level) are the familiar **0.0–10.0**
   scale. The Agoura model also exposes **Hype**, **Bias X**, **Hum**, **Ripple**, and **Z PrePost** if you want to
   fine-tune feel — all 0–10.
@@ -95,6 +95,33 @@ The amp **Channel** is wired to snapshots so you can A/B the Super Lead's three 
 | Snapshots | Amp **Channel** (Jumped/Bright), plus the per-snapshot block bypasses above |
 | FX Loop slot | Not used (all-internal rig; no ISP Decimator II present) |
 
+## Footswitch labels (Stomp mode)
+
+Label the Stomp switches with the **real pedals** EVH used, so the live layout reads like his board. Set these
+in the macOS **Helix Stadium Edit** app: right-click the switch in **Command Center → Stomp A/B → Label/Color**
+(or tap-hold the switch → **Label/Color**). Labels and LED colors store **per preset**. Only Stomp A/B
+switches can be custom-labeled.
+
+LED ring colors are set to **mirror each real pedal's enclosure** (overriding the Helix **Auto** default, which
+would make all three blue/green by block type).
+
+| Assign to | Block | Label (real pedal) | Scribble / short | LED color (mirrors pedal) |
+|-----------|-------|--------------------|------------------|---------------------------|
+| Stomp 1 | `Script Mod Phase` | MXR Phase 90 | PHASE 90 | **Amber** — the Phase 90's orange box |
+| Stomp 2 | `Gray Flanger` | MXR Flanger (M-117) | FLANGER | **White** — closest to the M-117's gray/silver |
+| Stomp 3 | `Transistor Tape` | Echoplex EP-3 | ECHOPLEX | **Off** (mirrors its black chassis) — or **Amber** if you want a visible indicator |
+
+- Color names are from the standard Helix LED palette (White, Red, Dark Red, Amber, Yellow, Green, Turquoise,
+  Blue, Dark Blue, Purple, Pink, Off). The local manual confirms the **Label/Color** picker and the **Auto**/**Off**
+  options but doesn't list the swatches — pick the closest on the unit.
+- Exact matches don't all exist: the Phase 90's **orange → Amber** is spot-on; the M-117's **gray → White** is
+  the nearest the palette offers; the EP-3 is **black**, so **Off** mirrors it literally but leaves no lit ring —
+  use **Amber** (warm/tape feel) if you'd rather see the switch.
+- Assign each switch to the block's **Bypass** (tap-hold the Stomp → Quick Stomp Assign, or Learn Bypass).
+- `Noise Gate` and `Plate` aren't EVH pedals (practical gate; studio plate), so leave them off the Stomp
+  row or label them generically — they're handled per snapshot, not as live stomps.
+- Scribble strips (Stadium XL) show the short form; non-XL Stadium shows these on the **Home → Play** screen.
+
 ## Dial-in notes
 
 - **The documented EVH approach is to dime everything.** Period interviews and tech accounts have the Super
@@ -106,6 +133,11 @@ The amp **Channel** is wired to snapshots so you can A/B the Super Lead's three 
   up with the knob, which is core to the EVH touch.
 - Slapback should be felt, not heard as a distinct repeat — keep **Mix** low and **Feedback** low. Research puts
   the EP-3 slapback near **~150 ms**, used for thickening rather than a prominent echo.
+- **Reverb is an EMT 140 plate, not a spring.** EVH's board had no reverb — the album ambience came from an
+  EMT 140 plate added at the console by the engineers (Templeman/Landee). The `Plate` model is the closest
+  period-correct voicing; keep it subtle (low Mix, short Predelay) so it reads as studio glue, not effect. The
+  Helix `Plate` is a Line 6 Original voicing — there's no literal EMT capture in the catalog — but it's a plate,
+  which is what matters here. For a strict live-rig sound, bypass it entirely.
 - **Dual-cab option (studio authenticity):** the VH I studio tone blended Greenback 4x12s with a brighter
   **JBL D-120F**-loaded cab. A Helix Cab block holds two cab models, so you can pair `4x12 Greenback 25` with
   a brighter `4x12 Brit V30` (or `4x12 1960 T75`) in the **same** block to approximate that spread. (There is

@@ -17,7 +17,10 @@ Helix Stadium app. Optimise for "a human can recreate this exactly," not for pro
 
 Read these (they hold the facts and rules so you don't have to re-research):
 
-- `docs/platform-reference.md` — routing, blocks, snapshots, model catalog, expression pedals.
+- `docs/platform-reference.md` — routing, blocks, snapshots, expression pedals.
+- `reference/helix-stadium-models.md` — the **full verified model allowlist** (every amp/cab/effect,
+  with the real gear each is "Based on"). Use the *Based on* column to translate an artist's amp/pedal
+  into the right Helix model. Only names from this list are valid.
 - `docs/signal-chain-conventions.md` — canonical effect ordering and effects-loop simulation.
 - `docs/powercab-212-plus.md` — FRFR vs speaker-model/IR and the Helix Cab-block coupling rule.
 - `presets/_TEMPLATE.md` — the exact recipe format to copy.
@@ -30,8 +33,9 @@ Read these (they hold the facts and rules so you don't have to re-research):
    gear and signal chain — it keeps bulky web pages out of the main thread and returns a tight summary.
    Skip it for generic requests ("a warm jazz clean") you can design from first principles.
 3. **Pick verified models.** Choose amp / cab / effect models that **actually exist on Helix Stadium**.
-   Never invent a model name — confirm against `docs/platform-reference.md`, and if unsure, check
-   <https://line6.com/helix-stadium-models/>. Prefer the Agoura Stadium-exclusive amps where they fit.
+   Never invent a model name — every model you use must appear in `reference/helix-stadium-models.md`
+   (the local allowlist). Match real gear to a model via that file's *Based on* column. Prefer the
+   Agoura Stadium-exclusive amps where they fit.
 4. **Order the chain** per `signal-chain-conventions.md`: pre-amp effects (wah, comp, gate, drive, EQ)
    before the Amp; time-based effects (mod, delay, reverb) after Amp+Cab to **simulate effects-loop
    placement** entirely inside the unit. The rig is all-internal — only reserve a `Send/Return`/`FX Loop`
@@ -47,7 +51,26 @@ Read these (they hold the facts and rules so you don't have to re-research):
    bypasses or changes, rather than making separate presets.
 9. **Write the recipe.** Copy `presets/_TEMPLATE.md` to `presets/<artist-or-name-slug>.md`, fill every
    section, and cite tone-research sources.
-10. **Lint.** Run markdownlint-cli2 (the `mdlinter` skill) and fix to zero issues.
+10. **Validate, then lint.** Run `python3 tools/check-preset.py presets/<file>.md` and fix every ERROR
+    (unknown model names, Powercab double-cab); review the warnings. Then run markdownlint-cli2 (the
+    `mdlinter` skill) and fix to zero issues.
+
+## Pre-finalize checklist
+
+Before calling a recipe done, confirm all of these — these are the mistakes that recur:
+
+- [ ] **Every model name is in the allowlist.** `tools/check-preset.py` passes with 0 errors.
+- [ ] **Exact parameter labels**, not generic synonyms — the block's real controls (e.g. flanger is
+      `Rate`/`Width`/`Manual`/`Regeneration`, not "rate/depth/regen"). Verify against the manual mirror
+      (`reference/helix-stadium-manual/effect-blocks.md`) or the unit; record confirmed sets in
+      `docs/platform-reference.md`.
+- [ ] **No double-cab.** Powercab speaker-model/IR → Helix Cab block OFF; FRFR → Cab ON. Frontmatter
+      `powercab_mode` and `helix_cab` agree.
+- [ ] **Chain order** follows the effects-loop simulation: pre-amp effects before Amp; time-based after
+      Amp+Cab.
+- [ ] **Concrete values** everywhere (knob positions / numbers), no "crank it."
+- [ ] **Powercab preset named** for hand-selection (no L6 LINK yet).
+- [ ] **Sources cited** for artist tones; `status` set honestly (`draft` until dialed on the unit).
 
 ## Hard rules
 

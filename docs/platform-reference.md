@@ -49,6 +49,12 @@ Verified facts for authoring recipes. Sourced from the official manual
 
 ### Useful verified model names (for recipes)
 
+> [!TIP]
+> The **complete** model allowlist (every amp/cab/effect, with the real gear each is "Based on") is
+> generated locally at [`../reference/helix-stadium-models.md`](../reference/helix-stadium-models.md)
+> by `tools/fetch-line6-models.py`. `tools/check-preset.py` validates recipes against it. The short
+> table below is just a quick-reference for the most-used names.
+
 | Need | Model name (as shown on the models page) |
 |------|------------------------------------------|
 | Plexi / Super Lead amp | `Brit Plexi Nrm`, `Brit Plexi Brt` (Agoura + legacy) |
@@ -62,8 +68,8 @@ Verified facts for authoring recipes. Sourced from the official manual
 | Plate reverb | `Dynamic Plate` |
 | Noise gate | `Noise Gate` |
 
-Always confirm a model exists on the unit / models page before committing it to a recipe; never invent
-model names.
+Always confirm a model exists in the allowlist (`reference/helix-stadium-models.md`) before committing
+it to a recipe; never invent model names. Run `tools/check-preset.py` to verify automatically.
 
 ### Verified block parameters
 

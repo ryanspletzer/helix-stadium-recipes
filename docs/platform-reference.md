@@ -4,6 +4,13 @@ Verified facts for authoring recipes. Sourced from the official manual
 (<https://manuals.line6.com/en/helix-stadium/live>) and models list
 (<https://line6.com/helix-stadium-models/>); see `## Provenance` for what's confirmed vs. approximate.
 
+> [!TIP]
+> The full official manual is mirrored locally as Markdown under
+> [`../reference/helix-stadium-manual/`](../reference/helix-stadium-manual/README.md) — **read it
+> first** before guessing any platform fact. Refresh it (e.g. after a firmware revision) with
+> `python3 tools/fetch-line6-manual.py`. Parameter meanings (`Headroom`, `Regeneration`, etc.) are
+> defined in `effect-blocks.md`; exact per-model knob sets are confirmed on the unit.
+
 ## Preset format
 
 - Presets are a **proprietary, non-text** format: **`.hsp`** (preset), **`.hss`** (setlist),

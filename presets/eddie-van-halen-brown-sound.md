@@ -53,7 +53,7 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Compressor | `LA Studio Comp` | gentle: Peak Reduction ~3–4, Gain to unity, Emphasis ~5, Mix 100% (starting points — confirm on unit) | 1A | sustain/bloom in front (emulates loud-room + studio compression); not a drive — always on |
+| 1 | Compressor | `LA Studio Comp` | Type Compress, Peak Reduction 4.0, Gain ~6.0 (makeup to unity — by ear), Emphasis 3.0, Mix 70% (parallel), Level 0.0 dB, Sidechain Off | 1A | sustain/bloom in front; Mix 70% = parallel comp, keeps pick attack while adding sustain; not a drive — always on |
 | 2 | Flanger | `Gray Flanger` | Rate ~4.0, Width 5.0, Manual 4.0, Regen 9.5 (all 0.0–10.0), Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; off by default (Unchained snapshot) |
 | 3 | Phaser | `Script Mod Phase` | Rate ~2.5 (0.0–10.0), Mix 100%, Level 0.0 dB (range -60.0 to +6.0) | 1A | pre-amp; after flanger; off by default |
 | 4 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel** snapshot-controlled |
@@ -77,6 +77,10 @@ Input block (not the chain) is the tidiest home for it.
 - **Mix** and **Feedback** are **percentages**; the `Gray Flanger`'s **Width**, **Manual**, and **Regen** read
   on the **0.0–10.0 scale** (like its Rate); **Level** and **Headroom** are in **dB**; **Low/High Cut** are in
   **Hz**.
+- `LA Studio Comp` params (confirmed on the unit): **Peak Reduction** (0–10, compression amount), **Gain**
+  (0–10, makeup), **Emphasis** (0–10, sidechain high-freq tilt), **Mix** (%), **Level** (dB), a **Type**
+  Compress/Limit toggle, and **Sidechain** (Off or an input). **Mix < 100%** is parallel compression — it
+  blends the dry signal back in to keep pick attack while the compressed layer adds sustain.
 - `Transistor Tape` params (confirmed on the unit): **Time** (ms; tap the clock icon to toggle note values),
   **Feedback** (%), **Wow/Flutter** on a **0–10** scale, **Mix** (%), **Level** (dB), **Headroom** (dB), and
   **Trails** (Off/On). **Headroom** matters here: positive values clean up the grit a delay picks up **after a

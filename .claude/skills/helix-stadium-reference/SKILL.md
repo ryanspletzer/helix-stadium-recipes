@@ -22,7 +22,9 @@ Use these verified facts when working on presets. For full detail and sources, s
 
 ## Models
 
-- **127 amps** (incl. 22+6 **Agoura** Stadium-exclusive; rest legacy). **68 cabs**.
+- **~139 amps listed** (135 distinct; some appear as both **Agoura** new-method and **Legacy/HX** old-method
+  under one name) and **70 cabs** at firmware 1.3 — see `reference/helix-stadium-models.md` for exact,
+  regenerable counts; don't hard-code.
 - **User WAV IR loader: yes**, via the desktop app — third-party cab IRs work.
 - Effects cover dynamics, EQ, drive, modulation, delay, reverb, pitch, filter, wah, volume, looper.
 - Verified names you can use directly: `Brit Plexi Brt`/`Brit Plexi Nrm`, `4x12 Greenback 25`,

@@ -37,9 +37,17 @@ Verified facts for authoring recipes. Sourced from the official manual
 
 ## Model catalog
 
-- **Amp models: 127** — includes **Agoura** Stadium-exclusive amps (22 guitar + 6 bass) plus legacy
-  guitar/bass amps. "Agoura" is Line 6's new sub-component behavioral modeling methodology.
-- **Cab models: 68** — 41 guitar, 8 bass, 11 guitar+mic, 8 bass+mic.
+Counts below are as scraped from the models page (firmware 1.3) into
+[`../reference/helix-stadium-models.md`](../reference/helix-stadium-models.md) — the authoritative,
+regenerable source. Don't hand-maintain these numbers; rerun `tools/fetch-line6-models.py`.
+
+- **Amp models: 139 listed** (135 distinct names) — 115 guitar + 23 bass + 1 mic preamp. Four amps
+  (EV Panama Red/Blue, German Xtra Red/Blue) appear **twice**: once via **Agoura** (Line 6's newer
+  high-fidelity modeling) and once via **Legacy/HX** (the previous-generation method), under the same
+  name. So a name alone can be ambiguous between the two engines — note which list when it matters.
+  Line 6 deliberately keeps the Agoura/HX boundary fuzzy, so any exact "Agoura count" is soft (~21
+  Agoura guitar + 6 Agoura bass). Growth: 134 at launch (1.0), +3 in 1.2, +2 in 1.3.
+- **Cab models: 70 listed.**
 - **User IR loader: yes.** Helix Stadium imports user **WAV** IRs via the desktop app
   (processed internally as 2048-sample, 48 kHz, 32-bit float, mono). IRs compatible with Helix/HX/POD Go
   also work — so third-party cab IRs are usable.
@@ -85,6 +93,10 @@ modes and the critical Helix-Cab-block coupling rule.
 ## Provenance
 
 - **Confirmed in the manual/models page:** `.hsp`/`.hss`/`.hsf`; dual DSP; 4 paths; 12 blocks/path; split
-  types; 8 snapshots; 12 footswitches; 4 EXP inputs; 127 amps; 68 cabs; WAV IR loader; the model names above.
+  types; 8 snapshots; 12 footswitches; 4 EXP inputs; WAV IR loader; the model names above.
+- **Model counts** are machine-scraped into `reference/helix-stadium-models.json` (139 amps listed / 135
+  distinct, 70 cabs at firmware 1.3) — regenerate rather than hand-edit. An earlier draft of this doc said
+  "127 amps / 68 cabs"; those were loose scaffold figures and matched neither the launch count (134 amps)
+  nor the current page.
 - **Note:** the manual shows a minor internal discrepancy on the favorite extension (`.hsf` on the export
-  page vs. `.hls` in an import context). Effect per-category totals are approximate and not re-verified.
+  page vs. `.hls` in an import context). Effect per-category totals: see the scraped catalog.

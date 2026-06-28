@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mirror a Line 6 online manual to local Markdown.
+"""Mirror a Line 6 online manual to local Markdown (incrementally).
 
 Line 6's manual site (manuals.line6.com) exposes two undocumented but stable
 endpoints under any manual's base URL:
@@ -7,21 +7,24 @@ endpoints under any manual's base URL:
   <base>/__pagetree.json   -> recursive table of contents (title + path)
   <path>.md                -> the Markdown source of a single page
 
-This script walks the page tree and saves every page's `.md` locally, so the
-manual can be read offline / by tools without re-fetching. Re-run it to refresh
-when Line 6 publishes a new firmware revision (the version is in each page's
-YAML frontmatter).
+This script walks the page tree and saves every page's `.md` locally. It is
+*incremental*: a page is only re-written when its content actually changed, so
+re-running produces a clean git diff showing exactly what Line 6 updated. It
+ends with a summary (firmware version, and which pages were added / changed /
+removed) so a wrapper agent can relay just the delta.
 
 Usage:
     python3 tools/fetch-line6-manual.py
     python3 tools/fetch-line6-manual.py --base https://manuals.line6.com/en/helix-stadium/live --out reference/helix-stadium-manual
 
-Stdlib only — no pip install required.
+Exit code 0 on success (whether or not anything changed); 1 if any page failed
+to fetch. Stdlib only — no pip install required.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -32,6 +35,7 @@ from urllib.parse import urlsplit
 DEFAULT_BASE = "https://manuals.line6.com/en/helix-stadium/live"
 DEFAULT_OUT = "reference/helix-stadium-manual"
 UA = "Mozilla/5.0 (manual-mirror; +https://manuals.line6.com)"
+VERSION_RE = re.compile(rb'^version:\s*"?([^"\n]+?)"?\s*$', re.MULTILINE)
 
 
 def fetch(url: str, *, retries: int = 3, delay: float = 1.0) -> bytes:
@@ -58,6 +62,15 @@ def walk_tree(nodes: list[dict]) -> list[tuple[str, str]]:
     return out
 
 
+def slug_of(path: str) -> str:
+    return urlsplit(path).path.rstrip("/").rsplit("/", 1)[-1]
+
+
+def version_of(data: bytes) -> str | None:
+    m = VERSION_RE.search(data)
+    return m.group(1).decode("utf-8", "replace").strip() if m else None
+
+
 def render_index(base: str, pages: list[tuple[str, str]], nodes: list[dict]) -> str:
     """Build a README that mirrors the manual's hierarchy as a nested list."""
     lines = [
@@ -66,23 +79,29 @@ def render_index(base: str, pages: list[tuple[str, str]], nodes: list[dict]) -> 
         f"Source: <{base}>  ",
         f"Fetched by `tools/fetch-line6-manual.py` ({len(pages)} pages).",
         "",
+        "Files are stored flat (slugs are unique); this list preserves the manual's hierarchy.",
         "Re-run the fetcher to refresh; the firmware revision is in each page's frontmatter.",
         "",
         "## Contents",
         "",
     ]
 
-    def slug(path: str) -> str:
-        return urlsplit(path).path.rstrip("/").rsplit("/", 1)[-1]
-
     def emit(children: list[dict], depth: int) -> None:
         for node in children:
-            lines.append(f"{'  ' * depth}- [{node['title']}]({slug(node['path'])}.md)")
+            lines.append(f"{'  ' * depth}- [{node['title']}]({slug_of(node['path'])}.md)")
             emit(node.get("children", []), depth + 1)
 
     emit(nodes, 0)
     lines.append("")
     return "\n".join(lines)
+
+
+def write_if_changed(path: Path, data: bytes) -> bool:
+    """Write only when content differs. Returns True if the file was written."""
+    if path.exists() and path.read_bytes() == data:
+        return False
+    path.write_bytes(data)
+    return True
 
 
 def main() -> int:
@@ -97,29 +116,68 @@ def main() -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
+    old_version = next(
+        (version_of(f.read_bytes()) for f in sorted(out.glob("*.md")) if f.name != "README.md"),
+        None,
+    )
+
     print(f"Fetching page tree from {base}/__pagetree.json")
     nodes = json.loads(fetch(f"{base}/__pagetree.json"))
     pages = walk_tree(nodes)
-    print(f"  {len(pages)} pages")
+    print(f"  {len(pages)} pages in tree")
 
-    failures: list[str] = []
+    added: list[str] = []
+    changed: list[str] = []
+    failed: list[str] = []
+    new_version: str | None = None
+    keep = {"README.md"}
+
     for i, (title, path) in enumerate(pages, 1):
-        slug = urlsplit(path).path.rstrip("/").rsplit("/", 1)[-1]
-        url = f"{origin}{path}.md"
+        slug = slug_of(path)
+        dest = out / f"{slug}.md"
+        keep.add(dest.name)
         try:
-            data = fetch(url)
+            data = fetch(f"{origin}{path}.md")
         except RuntimeError as exc:
             print(f"  [{i}/{len(pages)}] FAIL {slug}: {exc}", file=sys.stderr)
-            failures.append(slug)
+            failed.append(slug)
             continue
-        (out / f"{slug}.md").write_bytes(data)
-        print(f"  [{i}/{len(pages)}] {slug}.md  ({len(data)} bytes)  {title}")
+        if new_version is None:
+            new_version = version_of(data)
+        existed = dest.exists()
+        if write_if_changed(dest, data):
+            (added if not existed else changed).append(f"{slug}.md")
+            print(f"  [{i}/{len(pages)}] {'ADD ' if not existed else 'CHG '}{slug}.md")
         time.sleep(args.delay)
 
-    (out / "README.md").write_text(render_index(base, pages, nodes))
-    print(f"Wrote {len(pages) - len(failures)} pages + README.md to {out}/")
-    if failures:
-        print(f"WARNING: {len(failures)} page(s) failed: {', '.join(failures)}", file=sys.stderr)
+    # Pages removed upstream: local .md files no longer present in the tree.
+    removed = sorted(p.name for p in out.glob("*.md") if p.name not in keep)
+    for name in removed:
+        (out / name).unlink()
+
+    write_if_changed(out / "README.md", render_index(base, pages, nodes).encode("utf-8"))
+
+    # --- Summary (kept terse so a wrapper agent can relay it verbatim) ---
+    if old_version == new_version:
+        version_line = f"{new_version or 'unknown'} (unchanged)"
+    else:
+        version_line = f"{old_version or 'none'} -> {new_version or 'unknown'}"
+    print("\n=== Manual refresh summary ===")
+    print(f"Version:  {version_line}")
+    print(
+        f"Pages:    {len(pages)} total | {len(added)} added | "
+        f"{len(changed)} changed | {len(removed)} removed | {len(failed)} failed"
+    )
+    if added:
+        print(f"Added:    {', '.join(added)}")
+    if changed:
+        print(f"Changed:  {', '.join(changed)}")
+    if removed:
+        print(f"Removed:  {', '.join(removed)}")
+    if not (added or changed or removed):
+        print("No content changes since last fetch.")
+    if failed:
+        print(f"FAILED:   {', '.join(failed)}", file=sys.stderr)
         return 1
     return 0
 

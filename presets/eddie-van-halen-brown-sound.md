@@ -54,27 +54,33 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Noise Gate | `Noise Gate` | Threshold -58 dB, Decay ~100 ms (range 0–1000 ms) | 1A | tame the high-gain front end; EVH used no gate — practical add |
-| 2 | Flanger | `Gray Flanger` | Rate ~0.45 Hz, Width 50%, Manual 40%, Regen 95%, Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; first in chain; off by default (Unchained snapshot) |
-| 3 | Phaser | `Script Mod Phase` | Speed ~0.4 Hz, Mix 100%, Headroom 0.0 dB | 1A | pre-amp; after flanger; off by default |
-| 4 | Amp | `Brit Plexi` | Channel **Jumped**; Drive 8.0, Bass 6.0, Mid 6.0, Treble 7.0, Presence 6.0, Master 9.0, Sag 8.0, Bias 6.0, Level 5.0 | 1A | the brown sound lives in Master + Sag; **Channel** is snapshot-controlled |
+| 2 | Flanger | `Gray Flanger` | Rate ~4.0, Width 5.0, Manual 4.0, Regen 9.5 (all 0.0–10.0), Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; first in chain; off by default (Unchained snapshot) |
+| 3 | Phaser | `Script Mod Phase` | Rate ~2.5 (0.0–10.0), Mix 100%, Level 0.0 dB (range -60.0 to +6.0) | 1A | pre-amp; after flanger; off by default |
+| 4 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel** snapshot-controlled |
 | 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Distance ~2 in, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | Helix Cab **ON** (Powercab is Flat/FRFR); see dual-cab option below |
 | 6 | Delay | `Transistor Tape` | Time ~150 ms, Feedback 15%, Mix 18%, Wow/Flutter ~3.0, Headroom 0.0 dB | 1A | post-amp = "in the loop"; clean EP-3-style slap |
 | 7 | Reverb | `Plate` | Decay ~3.5, Predelay 15 ms, Mix 12%, High Cut 6.0 kHz | 1A | EMT-140-style studio plate (see note); subtle glue, not a wash |
 
 ### A note on units (so they match the Helix UI)
 
-- **Rate / Speed** (flanger, phaser) and **Time** (delay) show in **Hz** and **ms** respectively; press the
-  knob to toggle to note values. The flanger Rate is intentionally left in **Hz** so the Unchained sweep
-  stays tempo-independent.
-- **Mix**, **Width**, **Manual**, **Regen**, **Feedback** are **percentages**; **Level** and **Headroom** are
-  in **dB**; **Low/High Cut** are in **Hz**.
+- **Time** (delay) shows in **ms** (press the knob to toggle to note values).
+- The vintage one-knob mod models read their sweep knob on a **0.0–10.0 scale**, not Hz: both the `Gray Flanger`
+  **Rate** and the `Script Mod Phase` **Rate** mirror the original pedal's knob rather than exposing a
+  frequency. (The generic manual table lists Rate/Speed as Hz-or-note, but per-model behavior wins.)
+- `Script Mod Phase` exposes only **Rate** (0–10), **Mix** (%), and **Level** (dB, range -60.0 to +6.0) — no
+  Headroom param.
+- **Mix** and **Feedback** are **percentages**; the `Gray Flanger`'s **Width**, **Manual**, and **Regen** read
+  on the **0.0–10.0 scale** (like its Rate); **Level** and **Headroom** are in **dB**; **Low/High Cut** are in
+  **Hz**.
 - **Heads-up on the two Decay knobs:** the Noise Gate **Decay** displays in **ms (range 0–1000 ms)** — so the
   earlier draft's "75 ms" had the right units; it's set to ~100 ms here for a snug-but-natural close. The
   `Plate` reverb **Decay** readout still needs confirming on the unit (the local manual describes it only
   qualitatively, and it is *not* the same ms scale as the gate).
-- Amp knobs (Drive, Bass, Mid, Treble, Presence, Master, Sag, Bias, Level) are the familiar **0.0–10.0**
-  scale. The Agoura model also exposes **Hype**, **Bias X**, **Hum**, **Ripple**, and **Z PrePost** if you want to
-  fine-tune feel — all 0–10.
+- Agoura `Brit Plexi` params (confirmed on the unit): **Drive, Bass, Mid, Treble, Presence, Master** are
+  **0.0–10.0**. In **Jumped**, the drive splits into **Normal Drive** + **Bright Drive** (Normal/Bright channels
+  show a single **Drive**). **Level** is in **dB** (e.g., -10.0). **Sag** and **Ripple** are selectors whose
+  default value reads **Stock** (not a plain 0–10 slider). **Z PrePost** is 0–10; **Hype** is **Off** or a value.
+  This model exposes **no Bias / Bias X / Hum** param.
 
 ## Snapshots
 
@@ -83,7 +89,7 @@ The amp **Channel** is wired to snapshots so you can A/B the Super Lead's three 
 | Snapshot | What changes |
 |----------|--------------|
 | Brown Rhythm | Amp **Channel** = Jumped; Flanger OFF, Phaser OFF; delay Mix 12%; gate snug — tight chugging rhythm |
-| Phase Lead | Amp **Channel** = Bright; `Script Mod Phase` ON; delay Mix 22%; amp Level +1 for a small bump |
+| Phase Lead | Amp **Channel** = Bright (single Drive, not the Jumped dual-drive); `Script Mod Phase` ON; delay Mix 22%; amp Level +1 dB bump |
 | Unchained | Amp **Channel** = Jumped; `Gray Flanger` ON (phaser OFF); delay Mix 18% — the Unchained intro swirl |
 
 ## Controllers / expression
@@ -124,11 +130,17 @@ would make all three blue/green by block type).
 
 ## Dial-in notes
 
-- **The documented EVH approach is to dime everything.** Period interviews and tech accounts have the Super
-  Lead's Volume I, Volume II, Bass, Mid, Treble, and Presence all near max; the **Variac** (≈89–90 V) is what
-  "browned" it — starving the power supply for early breakup and sag at lower volume, *not* extreme preamp
-  gain. Emulate that with **high Master + high Sag** on the model rather than maxing Drive. The values above
-  are a tamer starting point; push them toward dimed and lean on Sag/Bias for the feel.
+- **Crank the volumes, dial the EQ — don't nail everything to 10.** The Super Lead is a non-master amp, so the
+  authentic move is **cranked channel volumes** (Normal/Bright Drive ~9.5) plus a **dimed Master** (10.0) for
+  power-tube sag; **Level** (dB) trims the hot output to unity. The EQ is set **mid-forward** (Mid 7.5, Bass/
+  Treble ~6.5, Presence 5.5) because the brown sound is midrange-rich, not scooped or bright.
+- **"Everything on 10" is the legend, not the target.** It's the most-repeated claim and EVH said it, but he was
+  a documented misdirector (the Variac "melt the tubes" story was deliberate misinformation), the exact EQ was
+  never verified, and a digital model has **no Variac** — so literal all-10 (especially Treble + Presence) turns
+  ice-picky without the power-supply sag that tamed it on the real rig. Use all-10 as a reference point to push
+  toward, then back off by ear. **Sag/Ripple** stay at **Stock** and this model has no Bias, so the droop comes
+  from the dimed power stage. (A separate secondhand account claims Presence/Mid near 0 with only Bass high —
+  also unverified.)
 - Bridge humbucker, guitar volume up; back the guitar volume off to clean up — the Plexi model should clean
   up with the knob, which is core to the EVH touch.
 - Slapback should be felt, not heard as a distinct repeat — keep **Mix** low and **Feedback** low. Research puts

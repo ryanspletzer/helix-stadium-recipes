@@ -6,11 +6,12 @@ songs:
   - Today
   - Mayonaise
   - Soma
+  - Quiet
   - "Siamese Dream (1993)"
 genre: alt rock
 amp: Brit 2203MV
-cab: 4x12 1960 T75 (FRFR) — or OFF with a Powercab GREEN speaker model
-based_on: Op-Amp Big Muff into a near-clean KT88 JCM800 (low input, master cranked); Boss CE-1 cleans
+cab: 4x12 1960 T75 (Helix Cab block ON; Powercab in Flat/FRFR)
+based_on: Op-Amp Big Muff Pi into a near-clean KT88-tubed JCM800 2203 (low input, Master cranked); MXR Distortion+ stacked for leads; MSA pedal-steel "Secret Weapon" fuzz; MXR Phase 90/100; EHX Electric Mistress; Mu-Tron Bi-Phase
 dsp_paths: 1
 snapshots:
   - Today Clean
@@ -29,64 +30,136 @@ tags:
 
 # Corgan Siamese Dream
 
-The signature Pumpkins tone. The amp runs nearly clean (low input, master cranked) and **the Big Muff makes
-all the distortion** — bypass it and you get the chimey, chorus-y clean of "Today" / "Mayonaise". This is the
-purest example of the single-amp + fuzz architecture: clean↔dirt is simply the fuzz on or off.
+The signature Pumpkins tone and the purest single-amp + fuzz patch in this repo. The JCM800 runs **nearly
+clean** — guitar in the **low-gain input, Master cranked, Preamp at its sweet spot** — and the **Op-Amp Big
+Muff makes essentially all the distortion**. Bypass the Muff and you get the chimey clean of "Today" /
+"Mayonaise"; kick it in and you get the wall. Clean↔dirt is just the fuzz on or off.
 
 > [!NOTE]
-> `status: draft` — verified model names, starting-point values. Corgan's **Op-Amp** Big Muff isn't modeled;
-> `Triangle Fuzz` is the closest real Big Muff (set sustain/tone ~1 o'clock, level high to push the amp).
-> MXR Distortion+ (his lead-stack pedal) and the MXR Phase 100 aren't modeled — `Script Mod Phase` (Phase 90)
-> with the speed near minimum gets the "Siamese lead" swirl Corgan described.
+> `status: draft` — verified model names, starting-point values. Honest substitution: Corgan's **Op-Amp** Big
+> Muff (scooped mids, heavy sustain) has no Helix model, so `Triangle Fuzz` is the closest real Big Muff. But
+> two pedals long assumed un-modeled actually have near-twins on the Stadium, and are now included:
+> **`Top Secret OD` (DOD OD-250) ≈ his MXR Distortion+** (Corgan: *"I used this to play leads… we'd run that
+> through a Big Muff"* — so Distortion+ goes **into** the Muff), and **`Pocket Fuzz` (Jordan Boss Tone) ≈ the
+> "Secret Weapon"** MSA pedal-steel fuzz Butch Vig used on the "Cherub Rock" solo. Fuzz/mod param labels not
+> yet confirmed on the unit are flagged "confirm on unit."
+
+## The architecture (one near-clean amp, fuzz does the work)
+
+The magic is **amp Drive low, Master high** — a loud, clean-ish power-amp push that the fuzz slams into. The
+KT88 power tubes add grip and power-stage saturation **without** extra preamp clipping. Corgan stacked gain in
+*series* — Distortion+ → Big Muff → cranked power tubes — rather than using one high-gain channel. If the
+dirty tone is fizzy or thin, **lower the amp Drive further, not the fuzz.**
 
 ## Signal chain
 
-Keep the amp clean and let the fuzz do the work. Modulation in front (as he ran it); minimal delay/reverb —
-this record is dry by design. See `../docs/signal-chain-conventions.md`.
+Deliberate deviation from the house order (`../docs/signal-chain-conventions.md`): Corgan's documented chain
+ran the drives and **modulation in front of the amp** (Distortion+ → Muff → Phase 90 → Electric Mistress →
+amp), so those are pre-amp here. The **Mu-Tron Bi-Phase and reverb sit post-Amp+Cab** — on the record the
+Bi-Phase was a studio-side insert ("we run everything through it"), so post-amp is the faithful spot.
+Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 
-| # | Block | Model | Key params (starting point) | Path | Notes |
-|---|-------|-------|-----------------------------|------|-------|
-| 1 | Noise Gate | `Noise Gate` | thr -54 dB, decay 30% | 1A | essential with the Muff |
-| 2 | Chorus | `70s Chorus` | rate slow, depth med, mix 40% | 1A | Boss CE-1; ON for clean snapshot |
-| 3 | Phaser | `Script Mod Phase` | speed near min, off by default | 1A | "Siamese lead" swirl; pre-amp |
-| 4 | Flanger | `Courtesan Flange` | rate slow, off by default | 1A | EHX Electric Mistress; pre-amp |
-| 5 | Fuzz | `Triangle Fuzz` | sustain 1 o'clock, tone 1 o'clock, level 3 o'clock | 1A | the wall; off by default |
-| 6 | Amp | `Brit 2203MV` | drive 2.5, bass 5, mid 4.5, treble 6, presence 5, master 9 | 1A | near-clean platform; master high |
-| 7 | Cab / IR | `4x12 1960 T75` | mic 57 Dyn, distance 2", low cut 85 Hz, high cut 10 kHz | 1A | **OFF** if Powercab in speaker mode |
-| 8 | Reverb | `Dynamic Plate` | decay 1.6 s, mix 8%, tone med | 1A | subtle; this tone is mostly dry |
+| # | Block | Model | Key params (Helix units) | Path | Notes |
+|---|-------|-------|--------------------------|------|-------|
+| 1 | Drive | `Top Secret OD` | Gain ~2.5, Tone ~6.0, Level high to push the Muff (confirm labels on unit) | 1A | DOD 250 ≈ MXR Distortion+; **off** by default; lead boost **into** the fuzz |
+| 2 | Fuzz | `Triangle Fuzz` | Sustain ~6.7 (2 o'clock), Tone ~5.0 (noon), Level 3 o'clock to push amp (0.0–10.0 — confirm on unit) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
+| 3 | Fuzz | `Pocket Fuzz` | Volume/Attack high, narrow/bright (confirm labels on unit) | 1A | "Secret Weapon" MSA fuzz; **off** by default; Cherub Rock solo color |
+| 4 | Phaser | `Script Mod Phase` | Rate ~0.5 (near min), Mix 100%, Level 0.0 dB | 1A | MXR Phase 90; "subtle movement / artificial doubling" on leads; off by default |
+| 5 | Flanger | `Courtesan Flange` | Rate ~2.5, Width ~5.0, Manual ~4.0, Regen ~6.0 (0.0–10.0), Mix ~70%, Level 0.0 dB — confirm on unit | 1A | EHX Electric Mistress; the Cherub Rock-style sweep (tape flange stand-in); off by default |
+| 6 | Amp | `Brit 2203MV` | Drive 2.5, Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity; Sag/Ripple Stock | 1A | near-clean platform, **Master high / Drive low** |
+| 7 | Cab / IR | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB | 1A | the "Mars" 1960A 4x12; **OFF** if Powercab in speaker mode |
+| 8 | Modulation | `Dual Phaser` | Rate ~1.5 (slow), Depth ~5.0, Mix ~40% (0.0–10.0 — confirm on unit) | 1A | Mu-Tron Bi-Phase; post-amp studio swirl ("Soma"); off by default |
+| 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Mix ~8%, Level 0.0 dB, Trails Off | 1A | subtle room/plate glue — this record is dry by design |
+
+**Noise gate:** the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-54 dB, Decay ~120 ms) —
+essential with a high-sustain fuzz. (Gate **Decay is ms, range 0–1000 ms**, not a 0–10 scale.) Kept in the
+Input block to save a chain slot and a footswitch.
+
+### A note on units (so they match the Helix UI)
+
+- Big Muff models expose **Sustain / Tone / Level** mirroring the pedal's three knobs (read as 0.0–10.0 here —
+  confirm scale on the unit). Clock-to-knob: noon ≈ 5.0, 2 o'clock ≈ 6.7, 3 o'clock ≈ 7.5. On **"Quiet"** the
+  real Tone knob is **fully off** for a darker wall — drop `Triangle Fuzz` Tone toward 0.0 for that.
+- The one-knob mod models read their sweep on **0.0–10.0**, not Hz: `Script Mod Phase` exposes **Rate** (0–10),
+  **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom. `Courtesan Flange` and `Dual Phaser` likewise
+  read Rate/Depth/Width on 0.0–10.0; **Mix** is %. Confirm exact label sets on the unit.
+- **Reverb Decay** is in **seconds** (the gate's Decay is ms) — different scales, same word.
+- `Top Secret OD` / `Pocket Fuzz` param labels (Gain/Tone/Level vs Volume/Attack) aren't yet confirmed on the
+  unit — set by ear and record what you land on.
 
 ## Snapshots
 
+> [!TIP]
+> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
+> snapshot-controlled automatically, but **parameter values are not** — a value edited in one snapshot changes
+> in all of them by default. Before dialing, enable **Snapshot Control** on the values that differ per snapshot
+> (here: the amp **Level**, the reverb **Mix**, and the `Triangle Fuzz` **Tone** if you want the "Quiet"
+> tone-off variant on its own snapshot). Enable by **press-and-turning** the knob, or tap the parameter →
+> **Snapshot Ctrl** ON; a controlled value shows **white / in brackets** `[ ]`. Keep **Discard Edits OFF** and
+> **Save the preset once** when done.
+
 | Snapshot | What changes |
 |----------|--------------|
-| Today Clean | Fuzz OFF, `70s Chorus` ON — the wide chimey clean intro of "Today" / "Mayonaise" |
-| Wall Rhythm | `Triangle Fuzz` ON (sustain ~1 o'clock), chorus OFF, dry — the layered wall of fuzz |
-| Siamese Lead | Fuzz ON + `Script Mod Phase` ON (speed min), reverb +, amp master +0.5 for level |
+| Today Clean | All fuzz/drive OFF — near-clean amp; optional `Courtesan Flange` low for the wide chimey "Today" / "Mayonaise" intro; dry |
+| Wall Rhythm | `Triangle Fuzz` ON (Tone ~noon), everything else OFF, dry — the layered wall of fuzz |
+| Siamese Lead | `Top Secret OD` ON **into** `Triangle Fuzz` ON + `Script Mod Phase` ON (Rate min); `Pocket Fuzz` / `Dual Phaser` optional; reverb Mix up, amp Level +0.5 dB |
 
 ## Controllers / expression
 
 | Controller | Assignment |
 |------------|------------|
 | EXP 1 | Volume (post-chain) for swells and clean-up |
-| EXP 2 | Unassigned — reserve (or a `Pitch Wham` for divebombs) |
+| EXP 2 | Unassigned — reserve (e.g. a `Pitch Wham` for divebombs) |
+| Snapshots | Block bypasses + amp Level + reverb Mix per the table above |
 | FX Loop slot | Not used (all-internal rig) |
+
+## Footswitch labels (Stomp mode)
+
+Set in **Helix Stadium Edit**: tap-hold a switch → **Label/Color**. Labels and LED colors store **per
+preset**; colors **mirror each real pedal's enclosure** (overriding the Helix **Auto** default).
+
+| Assign to | Block | Label (real pedal) | Scribble / short | LED color (mirrors pedal) |
+|-----------|-------|--------------------|------------------|---------------------------|
+| Stomp 1 | `Top Secret OD` | MXR Distortion+ | DIST+ | **Yellow** — the Distortion+'s yellow box |
+| Stomp 2 | `Triangle Fuzz` | EHX Big Muff Pi | BIG MUFF | **Red** — the Muff's black/red script |
+| Stomp 3 | `Script Mod Phase` | MXR Phase 90 | PHASE 90 | **Amber** — the Phase 90's orange box |
+| Stomp 4 | `Courtesan Flange` | EHX Electric Mistress | MISTRESS | **White** — its chrome face |
+| Stomp 5 (opt) | `Pocket Fuzz` | MSA "Secret Weapon" | SECRET | **Pink** — distinct marker for the oddball box |
+| Stomp 6 (opt) | `Dual Phaser` | Mu-Tron Bi-Phase | BI-PHASE | **Purple** — Mu-Tron purple |
+
+- Palette (standard Helix): White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark Blue, Purple,
+  Pink, Off.
+- Assign each switch to the block's **Bypass**. `Dynamic Plate` stays always-on (no Stomp); the gate lives in
+  the Input block.
 
 ## Dial-in notes
 
-- The magic is amp **Drive low, Master high** — a loud, clean-ish power-amp push that the fuzz slams into.
-  If the dirty tone sounds fizzy/thin, lower the amp Drive further, not the fuzz.
-- Lace-Sensor-style brightness suits this; a Strat neck/middle position flatters the clean snapshot.
-- Layering is the studio secret — for a recorded wall, double/quad-track rather than adding gain.
+- **Lower the amp Drive, not the fuzz, to fix fizz.** The amp is a clean-ish loud platform; all the saturation
+  is the Muff. Master high (9.0) for power-tube grip, Drive low (~2.5).
+- **The Op-Amp Muff is mid-scooped** — don't fight that with a mid-forward amp EQ; a slight scoop (Mid ~4.5) is
+  correct here, the opposite of the Gish patch's mid-forward crunch.
+- **Layering is the studio secret, not gain.** The album is 4–6 (sometimes 40+) overdubs per part, each EQ'd to
+  a different frequency window. One live guitar can't literally be that, so lean on the Muff's sustain and
+  scoop to *imply* the wall; for a recorded wall, double/quad-track rather than adding gain.
+- **"Cherub Rock" sweep is tape flanging**, not a pedal — Butch Vig manipulated two synced reels by hand. The
+  `Courtesan Flange` (slow, deep) is the closest live approximation; keep Mix moderate so it reads as movement,
+  not a jet.
+- **Phase 90 for leads:** *Rate all the way down* gives the "subtle movement / artificial doubling" Corgan
+  described — not classic '70s swoosh.
+- Lace-Sensor-style brightness (the '57-reissue "Bat Strat", Red bridge pickup for heavy parts) suits this; a
+  neck/middle position flatters the clean snapshot. "Soma" is in Eb, "Mayonaise" in open D5 — tune to taste.
 
 ## Powercab setup
 
-- **Mode:** Flat (FRFR), Helix Cab block **ON** (`4x12 1960 T75`) — recommended so the cab recalls with the
-  preset (no L6 LINK).
-- **Speaker-model alternative:** Powercab **GREEN** (Greenback) with the Helix Cab block **OFF**; select it by
-  hand on the cab.
+- **Mode:** **Flat (FRFR)**, Helix Cab block **ON** (`4x12 1960 T75`) — the cab recalls with the preset.
+- **Speaker-model alternative:** Powercab **GREEN** (Greenback) with the Helix Cab block **OFF** — select by
+  hand on the cab (never double-cab).
 
 ## References / sources
 
-- Guitar World — "The guitar that changed Billy Corgan's life" (EC Strat / Lace Sensors).
-- Loudersound — Corgan's guide to the classic Pumpkins sound (Big Muff into low-gain JCM800; Phase 100 lead tip).
-- guitar.com — Butch Vig on the Siamese Dream distortion; Reverb / Vieuphoria — Mu-Tron Bi-Phase.
+- [Billy Corgan's guide to the classic Pumpkins guitar sound — Loudersound](https://www.loudersound.com/features/billy-corgans-guide-to-getting-the-classic-pumpkins-guitar-sound)
+- [Butch Vig reveals the "Secret Weapon" box used on Siamese Dream — Guitar.com](https://guitar.com/news/music-news/butch-vig-siamese-dream-butch-vig/)
+- [PastFX revives Corgan's "Secret Weapon" (Boss-Tone-variant circuit) — GuitarPedalX](https://www.guitarpedalx.com/news/gpx-blog/pastfx-revives-and-improves-billy-corgans-siamese-dreams-secret-weapon---in-the-guise-of-the-added-features-compact-distortiion-pedal)
+- [The guitar that changed Billy Corgan's life: the Bat Strat — Guitar World](https://www.guitarworld.com/artists/guitarists/the-guitar-that-changed-billy-corgans-life)
+- [Recording the Smashing Pumpkins — MusicRadar](https://www.musicradar.com/news/recording-the-smashing-pumpkins)
+- [Behind the Guitar Sounds of Gish & Siamese Dream — Glittercop](http://glittercop.blogspot.com/2009/10/body-and-soul-behind-guitar-sounds-of.html)

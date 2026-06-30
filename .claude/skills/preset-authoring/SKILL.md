@@ -34,8 +34,15 @@ Read these (they hold the facts and rules so you don't have to re-research):
    Skip it for generic requests ("a warm jazz clean") you can design from first principles.
 3. **Pick verified models.** Choose amp / cab / effect models that **actually exist on Helix Stadium**.
    Never invent a model name — every model you use must appear in `reference/helix-stadium-models.md`
-   (the local allowlist). Match real gear to a model via that file's *Based on* column. Prefer the
-   Agoura Stadium-exclusive amps where they fit.
+   (the local allowlist). Match real gear to a model via that file's *Based on* column.
+   **Prefer Agoura (and current Mono/Stereo) models over Legacy/HX captures of the same gear.** When two
+   rows map to the same real amp/pedal, take the Agoura/current row, not the `Legacy` one — the Agoura
+   amps are the newer Stadium-exclusive captures and often bundle multiple channels into one model
+   (selectable via **Channel** / snapshots). Examples: Fender Bassman 5F6A → `US Tweedman` (not
+   `Tweed Blues Brt`); Fender Twin Reverb → `US Double Black` (not `US Double Vib`); Vox AC-30 Top Boost →
+   `Essex TB30CC` (not `Essex A30`); Marshall Super Lead → `Brit Plexi` (not `Brit Plexi Brt`). Use a
+   Legacy model **only** when no Agoura/current equivalent exists (e.g. the Mu-Tron Bi-Phase is
+   `Dual Phaser` (Legacy) only).
 4. **Order the chain** per `signal-chain-conventions.md`: pre-amp effects (wah, comp, gate, drive, EQ)
    before the Amp; time-based effects (mod, delay, reverb) after Amp+Cab to **simulate effects-loop
    placement** entirely inside the unit. The rig is all-internal — only reserve a `Send/Return`/`FX Loop`

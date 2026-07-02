@@ -70,7 +70,7 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 | 6 | Amp | `Brit 2203MV` | **Jack Low**, Drive ~3.0 (2.5–4.0), Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity by ear (range -40.0 to +10.0 dB), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | near-clean platform — **Low input + Master high / Drive low**; the low jack keeps the preamp clean so the fuzz does the distortion |
 | 7 | Cab / IR | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB | 1A | the "Mars" 1960A 4x12; **OFF** if Powercab in speaker mode |
 | 8 | Modulation | `Dual Phaser` | Speed ~0.4 Hz (slow), Depth ~60%, Feedback ~35%, LFO Shape Sine, Mix ~50%, Level 0.0 dB (confirmed) | 1A | Mu-Tron Bi-Phase (Legacy — no Agoura twin); post-amp studio swirl ("Soma"); off by default |
-| 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Damping ~8.0 kHz, Motion Rate 0.0 (static plate), Mix ~8%, Low Freq 200 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut ~7.0 kHz, Level 0.0 dB, Trails Off | 1A | subtle plate glue — this record is dry by design; keep Mix low and the tail static/smooth so it sits behind the fuzz |
+| 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Damping ~8.0 kHz, Motion Rate 0.0, Motion Range 0.0 (static plate), Mix ~8%, Low Freq 200 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut ~7.0 kHz, Level 0.0 dB, Trails Off | 1A | subtle plate glue — this record is dry by design; keep Mix low and the tail static/smooth so it sits behind the fuzz |
 
 **Noise gate:** the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-54 dB, Decay ~120 ms) —
 essential with a high-sustain fuzz. (Gate **Decay is ms, range 0–1000 ms**, not a 0–10 scale.) Kept in the
@@ -94,8 +94,9 @@ Input block to save a chain slot and a footswitch.
   Legacy model in the chain — the Bi-Phase has no Agoura/current equivalent.
 - `Dynamic Plate` params (confirmed on unit): **Decay** in **seconds** (0.0–45.0 / Infinite) — the gate's
   Decay is ms, same word, different scale — **Predelay** (0–100 ms), **Damping** (500 Hz–20.0 kHz),
-  **Motion Rate** (0.0–10.0 — the plate-modulation "dynamic" part; keep **0.0** for a static EMT-style plate),
-  **Mix** (%), a low shelf via **Low Freq** (20–500 Hz) + **Low Gain** (-15.0 to +3.0 dB), **Low Cut**
+  **Motion Rate** and **Motion Range** (both 0.0–10.0 — the plate-modulation "dynamic" part; keep both **0.0**
+  for a static EMT-style plate), **Mix** (%), a low shelf via **Low Freq** (20–500 Hz) + **Low Gain**
+  (-15.0 to +3.0 dB), **Low Cut**
   (Off / 20 Hz–1.0 kHz), **High Cut** (1.0 kHz–20.0 kHz / Off), **Level** (dB, -60.0 to +6.0), and **Trails**
   (Off/On).
 - `Top Secret OD` (confirmed on unit): **two** knobs only — **Gain** and **Level** (0.0–10.0), **no Tone** —

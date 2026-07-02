@@ -65,7 +65,7 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 | 2 | Fuzz | `Triangle Fuzz` | Sustain ~7.0 (6.5–7.5), Tone ~5.0 (toward 0.0 for the "Quiet" wall), Level ~7.0 — set by ear to drive the near-clean amp (all 0.0–10.0) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
 | 3 | Fuzz | `Pocket Fuzz` | Drive ~7.0 (6.5–8.0), Level ~7.0 — set by ear to cut over the wall (both 0.0–10.0, **no Tone**) | 1A | Jordan Boss Tone ≈ "Secret Weapon" MSA fuzz; **off** by default; narrow/bright Cherub Rock solo color — voicing fixed, so tame shrillness downstream |
 | 4 | Phaser | `Script Mod Phase` | Rate ~0.5 (near min), Mix 100%, Level 0.0 dB | 1A | MXR Phase 90; "subtle movement / artificial doubling" on leads; off by default |
-| 5 | Flanger | `Courtesan Flange` | Rate ~2.5, Width ~5.0, Manual ~4.0, Regen ~6.0 (0.0–10.0), Mix ~70%, Level 0.0 dB — confirm on unit | 1A | EHX Electric Mistress; the Cherub Rock-style sweep (tape flange stand-in); off by default |
+| 5 | Flanger | `Courtesan Flange` | Rate ~2.0 (slow), Range ~6.5 (deep), Color ~5.0, Freeze LFO Off, Mix ~50%, Level 0.0 dB, Headroom 0.0 dB (confirmed) | 1A | EHX Electric Mistress; slow/deep Cherub Rock-style tape-flange stand-in; off by default — **Freeze LFO On** = static "Filter Matrix" cocked-flange color |
 | 6 | Amp | `Brit 2203MV` | Drive 2.5, Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity; Sag/Ripple Stock | 1A | near-clean platform, **Master high / Drive low** |
 | 7 | Cab / IR | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB | 1A | the "Mars" 1960A 4x12; **OFF** if Powercab in speaker mode |
 | 8 | Modulation | `Dual Phaser` | Rate ~1.5 (slow), Depth ~5.0, Mix ~40% (0.0–10.0 — confirm on unit) | 1A | Mu-Tron Bi-Phase; post-amp studio swirl ("Soma"); off by default |
@@ -81,8 +81,13 @@ Input block to save a chain slot and a footswitch.
   control — lower is darker/thicker, higher is brighter/more cut, with the mid-scoop notch near the middle. For
   the darker **"Quiet"** wall, drop Tone toward **0.0**.
 - The one-knob mod models read their sweep on **0.0–10.0**, not Hz: `Script Mod Phase` exposes **Rate** (0–10),
-  **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom. `Courtesan Flange` and `Dual Phaser` likewise
-  read Rate/Depth/Width on 0.0–10.0; **Mix** is %. Confirm exact label sets on the unit.
+  **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom.
+- `Courtesan Flange` (EHX Electric Mistress) params (confirmed on unit): **Rate**, **Range**, and **Color** —
+  all **0.0–10.0**, mirroring the Mistress's three knobs (**Color** = Filter-Matrix intensity / metallic
+  character) — plus a **Freeze LFO** toggle (Off/On; On holds the sweep for a static cocked-flange), **Mix**
+  (0–100%), **Level** (dB, -60.0 to +6.0), and **Headroom** (dB). Deepest flange sits near **Mix ~50%** (both
+  signals present for the comb filter); pushed toward 100% it thins toward vibrato.
+- `Dual Phaser` (Mu-Tron Bi-Phase) label set still to confirm; read its sweep controls on 0.0–10.0, Mix in %.
 - **Reverb Decay** is in **seconds** (the gate's Decay is ms) — different scales, same word.
 - `Top Secret OD` (confirmed on unit): **two** knobs only — **Gain** and **Level** (0.0–10.0), **no Tone** —
   matching the real DOD 250 / MXR Distortion+. Its voicing is fixed, so brightness is shaped downstream.

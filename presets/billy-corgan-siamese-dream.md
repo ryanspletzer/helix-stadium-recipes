@@ -61,7 +61,7 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Drive | `Top Secret OD` | Gain ~2.5, Tone ~6.0, Level high to push the Muff (confirm labels on unit) | 1A | DOD 250 ≈ MXR Distortion+; **off** by default; lead boost **into** the fuzz |
+| 1 | Drive | `Top Secret OD` | Gain ~3.0 (range 2.5–4.0), Level high ~8 (two knobs only — **no Tone**; 0.0–10.0. Param set confirmed on unit) | 1A | DOD 250 ≈ MXR Distortion+; **off** by default; lead boost **into** the fuzz. Set **Level by the volume-jump you want over Wall Rhythm** (high — ~8 is a good start), not a fixed number. **Gain** low-moderate: the Muff already supplies the sustain, so this mostly adds mid-hump + level; go ~2.5 for a cleaner push, ~4.0 if the lead wants its own grit. No tone knob, so shape brightness **downstream** (Muff Tone / amp Treble / cab High Cut) |
 | 2 | Fuzz | `Triangle Fuzz` | Sustain ~6.7 (2 o'clock), Tone ~5.0 (noon), Level 3 o'clock to push amp (0.0–10.0 — confirm on unit) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
 | 3 | Fuzz | `Pocket Fuzz` | Volume/Attack high, narrow/bright (confirm labels on unit) | 1A | "Secret Weapon" MSA fuzz; **off** by default; Cherub Rock solo color |
 | 4 | Phaser | `Script Mod Phase` | Rate ~0.5 (near min), Mix 100%, Level 0.0 dB | 1A | MXR Phase 90; "subtle movement / artificial doubling" on leads; off by default |
@@ -84,8 +84,9 @@ Input block to save a chain slot and a footswitch.
   **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom. `Courtesan Flange` and `Dual Phaser` likewise
   read Rate/Depth/Width on 0.0–10.0; **Mix** is %. Confirm exact label sets on the unit.
 - **Reverb Decay** is in **seconds** (the gate's Decay is ms) — different scales, same word.
-- `Top Secret OD` / `Pocket Fuzz` param labels (Gain/Tone/Level vs Volume/Attack) aren't yet confirmed on the
-  unit — set by ear and record what you land on.
+- `Top Secret OD` (confirmed on unit): **two** knobs only — **Gain** and **Level** (0.0–10.0), **no Tone** —
+  matching the real DOD 250 / MXR Distortion+. Its voicing is fixed, so brightness is shaped downstream.
+  `Pocket Fuzz` labels (Volume/Attack?) aren't yet confirmed — set by ear and record what you land on.
 
 ## Snapshots
 

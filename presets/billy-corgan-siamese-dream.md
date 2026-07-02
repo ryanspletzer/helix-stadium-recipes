@@ -63,7 +63,7 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Drive | `Top Secret OD` | Gain ~3.0 (range 2.5–4.0), Level high ~8 (two knobs only — **no Tone**; 0.0–10.0. Param set confirmed on unit) | 1A | DOD 250 ≈ MXR Distortion+; **off** by default; lead boost **into** the fuzz. Set **Level by the volume-jump you want over Wall Rhythm** (high — ~8 is a good start), not a fixed number. **Gain** low-moderate: the Muff already supplies the sustain, so this mostly adds mid-hump + level; go ~2.5 for a cleaner push, ~4.0 if the lead wants its own grit. No tone knob, so shape brightness **downstream** (Muff Tone / amp Treble / cab High Cut) |
 | 2 | Fuzz | `Triangle Fuzz` | Sustain ~7.0 (6.5–7.5), Tone ~5.0 (toward 0.0 for the "Quiet" wall), Level ~7.0 — set by ear to drive the near-clean amp (all 0.0–10.0) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
-| 3 | Fuzz | `Pocket Fuzz` | Volume/Attack high, narrow/bright (confirm labels on unit) | 1A | "Secret Weapon" MSA fuzz; **off** by default; Cherub Rock solo color |
+| 3 | Fuzz | `Pocket Fuzz` | Drive ~7.0 (6.5–8.0), Level ~7.0 — set by ear to cut over the wall (both 0.0–10.0, **no Tone**) | 1A | Jordan Boss Tone ≈ "Secret Weapon" MSA fuzz; **off** by default; narrow/bright Cherub Rock solo color — voicing fixed, so tame shrillness downstream |
 | 4 | Phaser | `Script Mod Phase` | Rate ~0.5 (near min), Mix 100%, Level 0.0 dB | 1A | MXR Phase 90; "subtle movement / artificial doubling" on leads; off by default |
 | 5 | Flanger | `Courtesan Flange` | Rate ~2.5, Width ~5.0, Manual ~4.0, Regen ~6.0 (0.0–10.0), Mix ~70%, Level 0.0 dB — confirm on unit | 1A | EHX Electric Mistress; the Cherub Rock-style sweep (tape flange stand-in); off by default |
 | 6 | Amp | `Brit 2203MV` | Drive 2.5, Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity; Sag/Ripple Stock | 1A | near-clean platform, **Master high / Drive low** |
@@ -86,7 +86,8 @@ Input block to save a chain slot and a footswitch.
 - **Reverb Decay** is in **seconds** (the gate's Decay is ms) — different scales, same word.
 - `Top Secret OD` (confirmed on unit): **two** knobs only — **Gain** and **Level** (0.0–10.0), **no Tone** —
   matching the real DOD 250 / MXR Distortion+. Its voicing is fixed, so brightness is shaped downstream.
-  `Pocket Fuzz` labels (Volume/Attack?) aren't yet confirmed — set by ear and record what you land on.
+- `Pocket Fuzz` (confirmed on unit): **two** knobs — **Drive** and **Level** (0.0–10.0), no tone control, so
+  its narrow/bright voicing is fixed and shaped downstream.
 
 ## Snapshots
 

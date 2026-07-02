@@ -53,13 +53,14 @@ which also matches EVH's studio "slave" rig, where the Echoplex processed the al
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Compressor | `LA Studio Comp` | Type Compress, Peak Reduction 4.0, Gain ~6.0 (makeup to unity — by ear), Emphasis 3.0, Mix 70% (parallel), Level 0.0 dB, Sidechain Off | 1A | sustain/bloom in front; Mix 70% = parallel comp, keeps pick attack while adding sustain; not a drive — always on |
+| 1 | Compressor | `LA Studio Comp` | Type Compress, Peak Reduction 4.0 (→ ~5.0 on Phase Lead), Gain ~6.0 (makeup to unity — by ear), Emphasis 3.0, Mix 70% (parallel), Level 0.0 dB, Sidechain Off | 1A | sustain/bloom in front; Mix 70% = parallel comp, keeps pick attack while adding sustain; not a drive — always on; **Peak Reduction snapshot-controlled** (more sustain for solos) |
 | 2 | Flanger | `Gray Flanger` | Rate ~4.0, Width 5.0, Manual 4.0, Regen 9.5 (all 0.0–10.0), Mix 100%, Level 0.0 dB, Headroom 0.0 dB | 1A | pre-amp; off by default (Unchained snapshot) |
 | 3 | Phaser | `Script Mod Phase` | Rate ~2.5 (0.0–10.0), Mix 100%, Level 0.0 dB (range -60.0 to +6.0) | 1A | pre-amp; after flanger; off by default |
-| 4 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel** snapshot-controlled |
-| 5 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Position Cap Edge, Distance ~2 in, Angle 0°, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | single cab in slot 1; slot 2 empty (No Cab); Helix Cab **ON** (Powercab Flat/FRFR); see dual-cab option |
-| 6 | Delay | `Transistor Tape` | Time 150 ms, Feedback 15%, Wow/Flutter ~3.0, Mix 18%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; clean EP-3-style slap (Headroom + cleans post-amp grit) |
-| 7 | Reverb | `Dynamic Plate` | Decay 3.5 sec, Predelay 15 ms, Damping 6.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 12%, Low Freq 204 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut 6.0 kHz, Level 0.0 dB, Trails Off | 1A | EMT-140-style studio plate: Motion **0** (real plate has none), low shelf flat; subtle glue, not a wash |
+| 4 | Overdrive / boost | `Minotaur` | Gain 4.0, Tone 5.3, Level 6.0 (all 0.0–10.0 — confirmed on unit; only three knobs, no Mix) | 1A | **solo boost** — a non-EVH practical add (like the comp/gate); pushes the dimed Plexi into thicker saturation + sustain for leads; **ON only in Phase Lead** snapshot; low Gain / mid-forward Tone / Level up = a mids-and-level push, not a distortion. Raise **Level toward 7–8** if you want the pedal itself to push the amp harder |
+| 5 | Amp | `Brit Plexi` | Channel **Jumped**; Normal Drive 9.5, Bright Drive 9.5, Bass 6.5, Mid 7.5, Treble 6.5, Presence 5.5, Master 10.0, Level ~-12.0 dB (trim to unity; +4–5 dB on Phase Lead), Sag Stock (push above Stock for lead bloom), Ripple Stock, Z PrePost default, Hype Off | 1A | volumes cranked, mid-forward EQ; Master dimed for power-tube sag; all-on-10 is the legend (see note); **Channel + Level snapshot-controlled** |
+| 6 | Cab / IR | `4x12 Greenback 25` | Mic 57 Dynamic, Position Cap Edge, Distance ~2 in, Angle 0°, Low Cut 80 Hz, High Cut 9.0 kHz, Level 0.0 dB | 1A | single cab in slot 1; slot 2 empty (No Cab); Helix Cab **ON** (Powercab Flat/FRFR); see dual-cab option |
+| 7 | Delay | `Transistor Tape` | Time 150 ms, Feedback 15%, Wow/Flutter ~3.0, Mix 18% (→ ~25% on Phase Lead), Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; clean EP-3-style slap (Headroom + cleans post-amp grit) |
+| 8 | Reverb | `Dynamic Plate` | Decay 3.5 sec, Predelay 15 ms, Damping 6.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 12%, Low Freq 204 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut 6.0 kHz, Level 0.0 dB, Trails Off | 1A | EMT-140-style studio plate: Motion **0** (real plate has none), low shelf flat; subtle glue, not a wash |
 
 **Noise gate:** handled by the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-58 dB, Decay
 ~100 ms) rather than a dedicated `Noise Gate` chain block — that saves a block and avoids spending a footswitch
@@ -81,6 +82,11 @@ Input block (not the chain) is the tidiest home for it.
   (0–10, makeup), **Emphasis** (0–10, sidechain high-freq tilt), **Mix** (%), **Level** (dB), a **Type**
   Compress/Limit toggle, and **Sidechain** (Off or an input). **Mix < 100%** is parallel compression — it
   blends the dry signal back in to keep pick attack while the compressed layer adds sustain.
+- `Minotaur` (Klon Centaur) params (confirmed on the unit): exactly three knobs — **Gain**, **Tone**, and
+  **Level** — all on the **0.0–10.0** scale. There is **no Mix** and no separate dB output; **Level** is the
+  0–10 output knob. Used here as a clean-ish boost: **low Gain, mid-forward Tone, Level up** so it lifts
+  mids/level and pushes the amp rather than adding its own distortion. **Gain** carries the teal
+  snapshot-control marker on the unit, so it can differ per snapshot if wanted.
 - `Transistor Tape` params (confirmed on the unit): **Time** (ms; tap the clock icon to toggle note values),
   **Feedback** (%), **Wow/Flutter** on a **0–10** scale, **Mix** (%), **Level** (dB), **Headroom** (dB), and
   **Trails** (Off/On). **Headroom** matters here: positive values clean up the grit a delay picks up **after a
@@ -112,23 +118,24 @@ The amp **Channel** is wired to snapshots so you can A/B the Super Lead's three 
 > snapshot-controlled automatically, but **parameter values are not** — by default they're global, so editing a
 > value in one snapshot changes it in *all* of them. Before dialing the snapshots, enable **Snapshot Control**
 > on every value that differs per snapshot — here that's the amp **Channel**, the **Drive/gain**, the amp
-> **Level**, and the delay **Mix**. Enable it by **press-and-turning** the parameter's knob, or tapping the
+> **Level**, the comp **Peak Reduction**, and the delay **Mix** (block on/off — including the `Minotaur`
+> boost — is snapshot-controlled automatically). Enable it by **press-and-turning** the parameter's knob, or tapping the
 > parameter → **Snapshot Ctrl** toggle ON. A snapshot-controlled value shows **white / in brackets** `[ ]`. Keep
 > **Discard Edits OFF** (white snapshot-camera outline) and **Save the preset once** when finished; you don't
 > save snapshots individually.
 
 | Snapshot | What changes |
 |----------|--------------|
-| Brown Rhythm | Amp **Channel** = Jumped; Flanger OFF, Phaser OFF; delay Mix 12%; gate snug — tight chugging rhythm |
-| Phase Lead | Amp **Channel** = Jumped (same big tone as rhythm, just pushed): Level +2 dB, nudge Drives toward 10 for more grind; `Script Mod Phase` ON; delay Mix 22%. Optional alt: Bright channel if a solo needs more treble cut in a dense mix |
-| Unchained | Amp **Channel** = Jumped; `Gray Flanger` ON (phaser OFF); delay Mix 18% — the Unchained intro swirl |
+| Brown Rhythm | Amp **Channel** = Jumped; `Minotaur` boost **OFF**, Flanger OFF, Phaser OFF; amp Level base (trim), comp Peak Reduction 4.0; delay Mix 12%; gate snug — tight chugging rhythm |
+| Phase Lead | **The solo "ride."** Amp **Channel** = Jumped; `Minotaur` boost **ON** (the oomph); amp **Level +4–5 dB** (the loudness ride — sits on top of the band); comp **Peak Reduction ~5.0** + push amp **Sag above Stock** (sustain); `Script Mod Phase` ON; delay Mix ~25%. Optional alt: Bright channel if a solo needs more treble cut in a dense mix |
+| Unchained | Amp **Channel** = Jumped; `Minotaur` boost **OFF**; `Gray Flanger` ON (phaser OFF); delay Mix 18% — the Unchained intro swirl |
 
 ## Controllers / expression
 
 | Controller | Assignment |
 |------------|------------|
 | EXP 1 | Volume (post-chain) for swells and overall level |
-| EXP 2 | Unassigned — reserve for a delay-mix or amp-gain morph if wanted |
+| EXP 2 | Unassigned — good home for a **continuous solo-volume morph** (`Minotaur` Level or amp Level) if you want to ride the lead boost by foot instead of by snapshot |
 | Snapshots | Amp **Channel** (Jumped/Bright), plus the per-snapshot block bypasses above |
 | FX Loop slot | Not used (all-internal rig; no ISP Decimator II present) |
 
@@ -147,6 +154,7 @@ would make all three blue/green by block type).
 | Stomp 1 | `Script Mod Phase` | MXR Phase 90 | PHASE 90 | **Amber** — the Phase 90's orange box |
 | Stomp 2 | `Gray Flanger` | MXR Flanger (M-117) | FLANGER | **White** — closest to the M-117's gray/silver |
 | Stomp 3 | `Transistor Tape` | Echoplex EP-3 | ECHOPLEX | **Off** (mirrors its black chassis) — or **Amber** if you want a visible indicator |
+| Stomp 4 | `Minotaur` | Solo Boost (Klon) | SOLO / BOOST | **Yellow** — mirrors the Klon Centaur's gold enclosure (use **Amber** if Yellow reads too green) |
 
 - Color names are from the standard Helix LED palette (White, Red, Dark Red, Amber, Yellow, Green, Turquoise,
   Blue, Dark Blue, Purple, Pink, Off). The local manual confirms the **Label/Color** picker and the **Auto**/**Off**
@@ -156,8 +164,10 @@ would make all three blue/green by block type).
   use **Amber** (warm/tape feel) if you'd rather see the switch.
 - Assign each switch to the block's **Bypass** (tap-hold the Stomp → Quick Stomp Assign, or Learn Bypass).
 - `LA Studio Comp` (sustain bed) and `Dynamic Plate` (studio plate) aren't EVH pedals and stay **always-on** —
-  no Stomp switch. The noise gate lives in the Input block, not the chain. So only the three real pedals
-  (phaser, flanger, echo) get Stomp switches.
+  no Stomp switch. The noise gate lives in the Input block, not the chain. The `Minotaur` is *also* not an EVH
+  pedal, but unlike those it **does** get a Stomp (Stomp 4) because it's a footswitchable solo boost — handy if
+  you want to kick the lead boost without changing snapshots. So four Stomp switches: the three real EVH pedals
+  plus the solo boost.
 - Scribble strips (Stadium XL) show the short form; non-XL Stadium shows these on the **Home → Play** screen.
 
 ## Dial-in notes
@@ -175,11 +185,26 @@ would make all three blue/green by block type).
   also unverified.)
 - Bridge humbucker, guitar volume up; back the guitar volume off to clean up — the Plexi model should clean
   up with the knob, which is core to the EVH touch.
-- **Sustain / the "loud-room" bloom:** creamy lead sustain comes from *compression*, not added gain. The front
-  `LA Studio Comp` plus a higher amp **Sag** (push it above Stock) emulate the way a cranked, loud Marshall
-  blooms and holds every note. Keep the comp gentle — a few dB of reduction; too much pumps. For the held-note
-  *feedback* trick, add a `Feedbacker` (Dynamics, Poly) on a footswitch — a model can't reproduce real
-  loud-cab feedback, so that's the closest substitute.
+- **The solo "ride" — two separate levers (this is the important one).** A lead that *kicks up and rides over
+  the band* is really two things, and on this rig they live in different places:
+  1. **Oomph — saturation, sustain, thickness:** the front `Minotaur` boost (Gain 4.0, Tone 5.3, Level 6.0)
+     pushes the dimed Plexi into thicker, more saturated, more sustaining territory. This is what makes the
+     solo *fat*. Push its **Level toward 7–8** for more front-end drive.
+  2. **Loudness — sitting on top of the mix:** a **dimed non-master Plexi is already clipping flat-out**, so
+     pushing the front harder makes it *thicker but not louder*. The actual volume lift has to come **after the
+     amp** — bump the amp **Level +4–5 dB** in the Phase Lead snapshot (it's snapshot-controlled). This is what
+     makes the solo *step forward*. Don't try to get "louder" by adding amp Drive — that just adds mush at the
+     same volume.
+  Stack a little more **comp Peak Reduction (~5.0)** and **Sag above Stock** on top for sustain that hangs.
+- **Boost swap:** `Minotaur` (Klon) is the fat, smooth default. For a tighter low end and a harder mid-bump,
+  swap in `Scream 808` (TS808) — both are in the catalog. Keep Gain low and Level up either way; the goal is
+  to push the amp, not to hear the pedal distort. (The `Scream 808`'s own knobs — Drive/Tone/Level — differ
+  from the Minotaur's; confirm on the unit if you swap.)
+- **Sustain / the "loud-room" bloom:** the held-note bloom comes from *compression + Sag*, not added gain — the
+  front `LA Studio Comp` plus a higher amp **Sag** emulate how a cranked, loud Marshall holds every note. Keep
+  the comp gentle (a few dB of reduction; too much pumps). For the held-note *feedback* trick, add a
+  `Feedbacker` (Dynamics, Poly) on a footswitch — a model can't reproduce real loud-cab feedback, so that's the
+  closest substitute.
 - Slapback should be felt, not heard as a distinct repeat — keep **Mix** low and **Feedback** low. Research puts
   the EP-3 slapback near **~150 ms**, used for thickening rather than a prominent echo.
 - **Reverb is an EMT 140 plate, not a spring.** EVH's board had no reverb — the album ambience came from an

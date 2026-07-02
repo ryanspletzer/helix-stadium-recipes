@@ -62,7 +62,7 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Drive | `Top Secret OD` | Gain ~3.0 (range 2.5–4.0), Level high ~8 (two knobs only — **no Tone**; 0.0–10.0. Param set confirmed on unit) | 1A | DOD 250 ≈ MXR Distortion+; **off** by default; lead boost **into** the fuzz. Set **Level by the volume-jump you want over Wall Rhythm** (high — ~8 is a good start), not a fixed number. **Gain** low-moderate: the Muff already supplies the sustain, so this mostly adds mid-hump + level; go ~2.5 for a cleaner push, ~4.0 if the lead wants its own grit. No tone knob, so shape brightness **downstream** (Muff Tone / amp Treble / cab High Cut) |
-| 2 | Fuzz | `Triangle Fuzz` | Sustain ~6.7 (2 o'clock), Tone ~5.0 (noon), Level 3 o'clock to push amp (0.0–10.0 — confirm on unit) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
+| 2 | Fuzz | `Triangle Fuzz` | Sustain ~7.0 (6.5–7.5), Tone ~5.0 (toward 0.0 for the "Quiet" wall), Level ~7.0 — set by ear to drive the near-clean amp (all 0.0–10.0) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
 | 3 | Fuzz | `Pocket Fuzz` | Volume/Attack high, narrow/bright (confirm labels on unit) | 1A | "Secret Weapon" MSA fuzz; **off** by default; Cherub Rock solo color |
 | 4 | Phaser | `Script Mod Phase` | Rate ~0.5 (near min), Mix 100%, Level 0.0 dB | 1A | MXR Phase 90; "subtle movement / artificial doubling" on leads; off by default |
 | 5 | Flanger | `Courtesan Flange` | Rate ~2.5, Width ~5.0, Manual ~4.0, Regen ~6.0 (0.0–10.0), Mix ~70%, Level 0.0 dB — confirm on unit | 1A | EHX Electric Mistress; the Cherub Rock-style sweep (tape flange stand-in); off by default |
@@ -77,9 +77,9 @@ Input block to save a chain slot and a footswitch.
 
 ### A note on units (so they match the Helix UI)
 
-- Big Muff models expose **Sustain / Tone / Level** mirroring the pedal's three knobs (read as 0.0–10.0 here —
-  confirm scale on the unit). Clock-to-knob: noon ≈ 5.0, 2 o'clock ≈ 6.7, 3 o'clock ≈ 7.5. On **"Quiet"** the
-  real Tone knob is **fully off** for a darker wall — drop `Triangle Fuzz` Tone toward 0.0 for that.
+- `Triangle Fuzz` (Big Muff) exposes **Sustain / Tone / Level**, all **0.0–10.0** (confirmed). Tone is a scoop
+  control — lower is darker/thicker, higher is brighter/more cut, with the mid-scoop notch near the middle. For
+  the darker **"Quiet"** wall, drop Tone toward **0.0**.
 - The one-knob mod models read their sweep on **0.0–10.0**, not Hz: `Script Mod Phase` exposes **Rate** (0–10),
   **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom. `Courtesan Flange` and `Dual Phaser` likewise
   read Rate/Depth/Width on 0.0–10.0; **Mix** is %. Confirm exact label sets on the unit.
@@ -102,7 +102,7 @@ Input block to save a chain slot and a footswitch.
 | Snapshot | What changes |
 |----------|--------------|
 | Today Clean | All fuzz/drive OFF — near-clean amp; optional `Courtesan Flange` low for the wide chimey "Today" / "Mayonaise" intro; dry |
-| Wall Rhythm | `Triangle Fuzz` ON (Tone ~noon), everything else OFF, dry — the layered wall of fuzz |
+| Wall Rhythm | `Triangle Fuzz` ON (Tone ~5.0), everything else OFF, dry — the layered wall of fuzz |
 | Siamese Lead | `Top Secret OD` ON **into** `Triangle Fuzz` ON + `Script Mod Phase` ON (Rate min); `Pocket Fuzz` / `Dual Phaser` optional; reverb Mix up, amp Level +0.5 dB |
 
 ## Controllers / expression

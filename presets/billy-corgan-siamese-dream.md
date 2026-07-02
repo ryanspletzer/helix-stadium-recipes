@@ -69,7 +69,7 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 | 5 | Flanger | `Courtesan Flange` | Rate ~2.0 (slow), Range ~6.5 (deep), Color ~5.0, Freeze LFO Off, Mix ~50%, Level 0.0 dB, Headroom 0.0 dB (confirmed) | 1A | EHX Electric Mistress; slow/deep Cherub Rock-style tape-flange stand-in; off by default — **Freeze LFO On** = static "Filter Matrix" cocked-flange color |
 | 6 | Amp | `Brit 2203MV` | **Jack Low**, Drive ~3.0 (2.5–4.0), Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity by ear (range -40.0 to +10.0 dB), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | near-clean platform — **Low input + Master high / Drive low**; the low jack keeps the preamp clean so the fuzz does the distortion |
 | 7 | Cab / IR | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB | 1A | the "Mars" 1960A 4x12; **OFF** if Powercab in speaker mode |
-| 8 | Modulation | `Dual Phaser` | Rate ~1.5 (slow), Depth ~5.0, Mix ~40% (0.0–10.0 — confirm on unit) | 1A | Mu-Tron Bi-Phase; post-amp studio swirl ("Soma"); off by default |
+| 8 | Modulation | `Dual Phaser` | Speed ~0.4 Hz (slow), Depth ~60%, Feedback ~35%, LFO Shape Sine, Mix ~50%, Level 0.0 dB (confirmed) | 1A | Mu-Tron Bi-Phase (Legacy — no Agoura twin); post-amp studio swirl ("Soma"); off by default |
 | 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Mix ~8%, Level 0.0 dB, Trails Off | 1A | subtle room/plate glue — this record is dry by design |
 
 **Noise gate:** the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-54 dB, Decay ~120 ms) —
@@ -88,7 +88,10 @@ Input block to save a chain slot and a footswitch.
   character) — plus a **Freeze LFO** toggle (Off/On; On holds the sweep for a static cocked-flange), **Mix**
   (0–100%), **Level** (dB, -60.0 to +6.0), and **Headroom** (dB). Deepest flange sits near **Mix ~50%** (both
   signals present for the comb filter); pushed toward 100% it thins toward vibrato.
-- `Dual Phaser` (Mu-Tron Bi-Phase) label set still to confirm; read its sweep controls on 0.0–10.0, Mix in %.
+- `Dual Phaser` (Mu-Tron Bi-Phase, **Legacy**) params (confirmed on unit): **Speed** in **Hz (0.0–15.0)** —
+  not a 0–10 knob — **Depth**, **Feedback**, and **Mix** all in **% (0–100)**, an **LFO Shape** toggle
+  (**Sine** / Square; Sine is the smooth studio sweep), and **Level** (dB, -60.0 to +6.0). This is the one
+  Legacy model in the chain — the Bi-Phase has no Agoura/current equivalent.
 - **Reverb Decay** is in **seconds** (the gate's Decay is ms) — different scales, same word.
 - `Top Secret OD` (confirmed on unit): **two** knobs only — **Gain** and **Level** (0.0–10.0), **no Tone** —
   matching the real DOD 250 / MXR Distortion+. Its voicing is fixed, so brightness is shaped downstream.

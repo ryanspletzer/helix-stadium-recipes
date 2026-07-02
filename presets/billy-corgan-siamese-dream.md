@@ -31,9 +31,10 @@ tags:
 # Corgan Siamese Dream
 
 The signature Pumpkins tone and the purest single-amp + fuzz patch in this repo. The JCM800 runs **nearly
-clean** — guitar in the **low-gain input, Master cranked, Preamp at its sweet spot** — and the **Op-Amp Big
-Muff makes essentially all the distortion**. Bypass the Muff and you get the chimey clean of "Today" /
-"Mayonaise"; kick it in and you get the wall. Clean↔dirt is just the fuzz on or off.
+clean** — amp **Jack set to Low** (the padded low-gain input), Master cranked, Drive at its sweet spot —
+and the **Op-Amp Big Muff makes essentially all the distortion**.
+Bypass the Muff and you get the chimey clean of "Today" / "Mayonaise"; kick it in and you get the wall.
+Clean↔dirt is just the fuzz on or off.
 
 > [!NOTE]
 > `status: draft` — verified model names, starting-point values. Honest substitution: Corgan's **Op-Amp** Big
@@ -66,7 +67,7 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 | 3 | Fuzz | `Pocket Fuzz` | Drive ~7.0 (6.5–8.0), Level ~7.0 — set by ear to cut over the wall (both 0.0–10.0, **no Tone**) | 1A | Jordan Boss Tone ≈ "Secret Weapon" MSA fuzz; **off** by default; narrow/bright Cherub Rock solo color — voicing fixed, so tame shrillness downstream |
 | 4 | Phaser | `Script Mod Phase` | Rate ~0.5 (near min), Mix 100%, Level 0.0 dB | 1A | MXR Phase 90; "subtle movement / artificial doubling" on leads; off by default |
 | 5 | Flanger | `Courtesan Flange` | Rate ~2.0 (slow), Range ~6.5 (deep), Color ~5.0, Freeze LFO Off, Mix ~50%, Level 0.0 dB, Headroom 0.0 dB (confirmed) | 1A | EHX Electric Mistress; slow/deep Cherub Rock-style tape-flange stand-in; off by default — **Freeze LFO On** = static "Filter Matrix" cocked-flange color |
-| 6 | Amp | `Brit 2203MV` | Drive 2.5, Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity; Sag/Ripple Stock | 1A | near-clean platform, **Master high / Drive low** |
+| 6 | Amp | `Brit 2203MV` | **Jack Low**, Drive ~3.0 (2.5–4.0), Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity by ear (range -40.0 to +10.0 dB), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | near-clean platform — **Low input + Master high / Drive low**; the low jack keeps the preamp clean so the fuzz does the distortion |
 | 7 | Cab / IR | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB | 1A | the "Mars" 1960A 4x12; **OFF** if Powercab in speaker mode |
 | 8 | Modulation | `Dual Phaser` | Rate ~1.5 (slow), Depth ~5.0, Mix ~40% (0.0–10.0 — confirm on unit) | 1A | Mu-Tron Bi-Phase; post-amp studio swirl ("Soma"); off by default |
 | 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Mix ~8%, Level 0.0 dB, Trails Off | 1A | subtle room/plate glue — this record is dry by design |
@@ -93,6 +94,10 @@ Input block to save a chain slot and a footswitch.
   matching the real DOD 250 / MXR Distortion+. Its voicing is fixed, so brightness is shaped downstream.
 - `Pocket Fuzz` (confirmed on unit): **two** knobs — **Drive** and **Level** (0.0–10.0), no tone control, so
   its narrow/bright voicing is fixed and shaped downstream.
+- `Brit 2203MV` (JCM800 2203) params (confirmed on unit): a **Jack** input selector (**Low** / High — Low is
+  the padded low-gain input, used here to keep the preamp clean); **Drive / Bass / Mid / Treble / Presence /
+  Master** all **0.0–10.0**; **Level** (dB, range **-40.0 to +10.0**); **Sag** (reads **Stock** at midpoint,
+  ±10.0 **dB**) and **Ripple** (Stock at midpoint, ±10.0); plus **Z PrePost** and **Hype**. No Bias param.
 
 ## Snapshots
 
@@ -142,7 +147,8 @@ preset**; colors **mirror each real pedal's enclosure** (overriding the Helix **
 ## Dial-in notes
 
 - **Lower the amp Drive, not the fuzz, to fix fizz.** The amp is a clean-ish loud platform; all the saturation
-  is the Muff. Master high (9.0) for power-tube grip, Drive low (~2.5).
+  is the Muff. Set the **Jack to Low** — the padded low input is what lets the Master run cranked (9.0, for
+  power-tube grip) while the preamp stays clean; keep Drive low (~2.5–3.0).
 - **The Op-Amp Muff is mid-scooped** — don't fight that with a mid-forward amp EQ; a slight scoop (Mid ~4.5) is
   correct here, the opposite of the Gish patch's mid-forward crunch.
 - **Layering is the studio secret, not gain.** The album is 4–6 (sometimes 40+) overdubs per part, each EQ'd to

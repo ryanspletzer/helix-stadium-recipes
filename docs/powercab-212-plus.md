@@ -57,6 +57,26 @@ sound). The base Powercab 112 has only 6; the **Plus** units have all 12.
 Every recipe records its `powercab_mode`, the exact `powercab_preset` to select, and the resulting
 `helix_cab` state.
 
+## Reading the front-panel Signal LEDs (green / yellow / red)
+
+The **Signal LEDs** show the overall level as it's processed through the system.
+They are **separate** from the MODE button's LED ring (which shows the selected Speaker Mode) and from the
+VOLUME knob.
+The **212 Plus has two** Signal LEDs; the 112 / 112 Plus has one.
+
+- **Green** — an input signal is present (healthy level).
+- **Yellow** — approaching the upper limit.
+  This is **the sweet spot, not a warning**: per the Pilot's Guide, at yellow the Powercab speaker system has
+  "the most realistic non-linear natural breakup characteristics."
+  Aim to ride yellow on peaks.
+- **Red** — **clipping.** Too hot; back it off.
+
+**Fixing red:** the Pilot's Guide says to turn down **the source device** (your Helix output / preset level),
+not the Powercab VOLUME knob.
+For this repo's deliberately hot-output presets — the EVH solo boost's amp **Level +4–5 dB**, or a cranked
+fuzz/boost **Level** — trim the amp block **Level (dB)** on the offending snapshot if it drives the LED red.
+Occasional red flicker on the loudest transients is usually fine; steady red means trim the source.
+
 ## Where to do the cabinet modeling — two valid options
 
 Both ends of the rig can model the cab; pick **one** (never both — see the double-cab rule above). This is

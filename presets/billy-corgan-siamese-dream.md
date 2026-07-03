@@ -31,9 +31,10 @@ tags:
 # Corgan Siamese Dream
 
 The signature Pumpkins tone and the purest single-amp + fuzz patch in this repo. The JCM800 runs **nearly
-clean** — guitar in the **low-gain input, Master cranked, Preamp at its sweet spot** — and the **Op-Amp Big
-Muff makes essentially all the distortion**. Bypass the Muff and you get the chimey clean of "Today" /
-"Mayonaise"; kick it in and you get the wall. Clean↔dirt is just the fuzz on or off.
+clean** — amp **Jack set to Low** (the padded low-gain input), Master cranked, Drive at its sweet spot —
+and the **Op-Amp Big Muff makes essentially all the distortion**.
+Bypass the Muff and you get the chimey clean of "Today" / "Mayonaise"; kick it in and you get the wall.
+Clean↔dirt is just the fuzz on or off.
 
 > [!NOTE]
 > `status: draft` — verified model names, starting-point values. Honest substitution: Corgan's **Op-Amp** Big
@@ -61,15 +62,15 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Drive | `Top Secret OD` | Gain ~2.5, Tone ~6.0, Level high to push the Muff (confirm labels on unit) | 1A | DOD 250 ≈ MXR Distortion+; **off** by default; lead boost **into** the fuzz |
-| 2 | Fuzz | `Triangle Fuzz` | Sustain ~6.7 (2 o'clock), Tone ~5.0 (noon), Level 3 o'clock to push amp (0.0–10.0 — confirm on unit) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
-| 3 | Fuzz | `Pocket Fuzz` | Volume/Attack high, narrow/bright (confirm labels on unit) | 1A | "Secret Weapon" MSA fuzz; **off** by default; Cherub Rock solo color |
+| 1 | Drive | `Top Secret OD` | Gain ~3.0 (range 2.5–4.0), Level high ~8 (two knobs only — **no Tone**; 0.0–10.0. Param set confirmed on unit) | 1A | DOD 250 ≈ MXR Distortion+; **off** by default; lead boost **into** the fuzz. Set **Level by the volume-jump you want over Wall Rhythm** (high — ~8 is a good start), not a fixed number. **Gain** low-moderate: the Muff already supplies the sustain, so this mostly adds mid-hump + level; go ~2.5 for a cleaner push, ~4.0 if the lead wants its own grit. No tone knob, so shape brightness **downstream** (Muff Tone / amp Treble / cab High Cut) |
+| 2 | Fuzz | `Triangle Fuzz` | Sustain ~7.0 (6.5–7.5), Tone ~5.0 (toward 0.0 for the "Quiet" wall), Level ~7.0 — set by ear to drive the near-clean amp (all 0.0–10.0) | 1A | Op-Amp Big Muff stand-in — **the wall**; off by default |
+| 3 | Fuzz | `Pocket Fuzz` | Drive ~7.0 (6.5–8.0), Level ~7.0 — set by ear to cut over the wall (both 0.0–10.0, **no Tone**) | 1A | Jordan Boss Tone ≈ "Secret Weapon" MSA fuzz; **off** by default; narrow/bright Cherub Rock solo color — voicing fixed, so tame shrillness downstream |
 | 4 | Phaser | `Script Mod Phase` | Rate ~0.5 (near min), Mix 100%, Level 0.0 dB | 1A | MXR Phase 90; "subtle movement / artificial doubling" on leads; off by default |
-| 5 | Flanger | `Courtesan Flange` | Rate ~2.5, Width ~5.0, Manual ~4.0, Regen ~6.0 (0.0–10.0), Mix ~70%, Level 0.0 dB — confirm on unit | 1A | EHX Electric Mistress; the Cherub Rock-style sweep (tape flange stand-in); off by default |
-| 6 | Amp | `Brit 2203MV` | Drive 2.5, Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity; Sag/Ripple Stock | 1A | near-clean platform, **Master high / Drive low** |
+| 5 | Flanger | `Courtesan Flange` | Rate ~2.0 (slow), Range ~6.5 (deep), Color ~5.0, Freeze LFO Off, Mix ~50%, Level 0.0 dB, Headroom 0.0 dB (confirmed) | 1A | EHX Electric Mistress; slow/deep Cherub Rock-style tape-flange stand-in; off by default — **Freeze LFO On** = static "Filter Matrix" cocked-flange color |
+| 6 | Amp | `Brit 2203MV` | **Jack Low**, Drive ~3.0 (2.5–4.0), Bass 5.0, Mid 4.5, Treble 6.0, Presence 5.0, Master 9.0, Level to unity by ear (range -40.0 to +10.0 dB), Sag Stock, Ripple Stock, Z PrePost default, Hype Off | 1A | near-clean platform — **Low input + Master high / Drive low**; the low jack keeps the preamp clean so the fuzz does the distortion |
 | 7 | Cab / IR | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB | 1A | the "Mars" 1960A 4x12; **OFF** if Powercab in speaker mode |
-| 8 | Modulation | `Dual Phaser` | Rate ~1.5 (slow), Depth ~5.0, Mix ~40% (0.0–10.0 — confirm on unit) | 1A | Mu-Tron Bi-Phase; post-amp studio swirl ("Soma"); off by default |
-| 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Mix ~8%, Level 0.0 dB, Trails Off | 1A | subtle room/plate glue — this record is dry by design |
+| 8 | Modulation | `Dual Phaser` | Speed ~0.4 Hz (slow), Depth ~60%, Feedback ~35%, LFO Shape Sine, Mix ~50%, Level 0.0 dB (confirmed) | 1A | Mu-Tron Bi-Phase (Legacy — no Agoura twin); post-amp studio swirl ("Soma"); off by default |
+| 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Damping ~8.0 kHz, Motion Rate 0.0, Motion Range 0.0 (static plate), Mix ~8%, Low Freq 200 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut ~7.0 kHz, Level 0.0 dB, Trails Off | 1A | subtle plate glue — this record is dry by design; keep Mix low and the tail static/smooth so it sits behind the fuzz |
 
 **Noise gate:** the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-54 dB, Decay ~120 ms) —
 essential with a high-sustain fuzz. (Gate **Decay is ms, range 0–1000 ms**, not a 0–10 scale.) Kept in the
@@ -77,15 +78,35 @@ Input block to save a chain slot and a footswitch.
 
 ### A note on units (so they match the Helix UI)
 
-- Big Muff models expose **Sustain / Tone / Level** mirroring the pedal's three knobs (read as 0.0–10.0 here —
-  confirm scale on the unit). Clock-to-knob: noon ≈ 5.0, 2 o'clock ≈ 6.7, 3 o'clock ≈ 7.5. On **"Quiet"** the
-  real Tone knob is **fully off** for a darker wall — drop `Triangle Fuzz` Tone toward 0.0 for that.
+- `Triangle Fuzz` (Big Muff) exposes **Sustain / Tone / Level**, all **0.0–10.0** (confirmed). Tone is a scoop
+  control — lower is darker/thicker, higher is brighter/more cut, with the mid-scoop notch near the middle. For
+  the darker **"Quiet"** wall, drop Tone toward **0.0**.
 - The one-knob mod models read their sweep on **0.0–10.0**, not Hz: `Script Mod Phase` exposes **Rate** (0–10),
-  **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom. `Courtesan Flange` and `Dual Phaser` likewise
-  read Rate/Depth/Width on 0.0–10.0; **Mix** is %. Confirm exact label sets on the unit.
-- **Reverb Decay** is in **seconds** (the gate's Decay is ms) — different scales, same word.
-- `Top Secret OD` / `Pocket Fuzz` param labels (Gain/Tone/Level vs Volume/Attack) aren't yet confirmed on the
-  unit — set by ear and record what you land on.
+  **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom.
+- `Courtesan Flange` (EHX Electric Mistress) params (confirmed on unit): **Rate**, **Range**, and **Color** —
+  all **0.0–10.0**, mirroring the Mistress's three knobs (**Color** = Filter-Matrix intensity / metallic
+  character) — plus a **Freeze LFO** toggle (Off/On; On holds the sweep for a static cocked-flange), **Mix**
+  (0–100%), **Level** (dB, -60.0 to +6.0), and **Headroom** (dB). Deepest flange sits near **Mix ~50%** (both
+  signals present for the comb filter); pushed toward 100% it thins toward vibrato.
+- `Dual Phaser` (Mu-Tron Bi-Phase, **Legacy**) params (confirmed on unit): **Speed** in **Hz (0.0–15.0)** —
+  not a 0–10 knob — **Depth**, **Feedback**, and **Mix** all in **% (0–100)**, an **LFO Shape** toggle
+  (**Sine** / Square; Sine is the smooth studio sweep), and **Level** (dB, -60.0 to +6.0). This is the one
+  Legacy model in the chain — the Bi-Phase has no Agoura/current equivalent.
+- `Dynamic Plate` params (confirmed on unit): **Decay** in **seconds** (0.0–45.0 / Infinite) — the gate's
+  Decay is ms, same word, different scale — **Predelay** (0–100 ms), **Damping** (500 Hz–20.0 kHz),
+  **Motion Rate** and **Motion Range** (both 0.0–10.0 — the plate-modulation "dynamic" part; keep both **0.0**
+  for a static EMT-style plate), **Mix** (%), a low shelf via **Low Freq** (20–500 Hz) + **Low Gain**
+  (-15.0 to +3.0 dB), **Low Cut**
+  (Off / 20 Hz–1.0 kHz), **High Cut** (1.0 kHz–20.0 kHz / Off), **Level** (dB, -60.0 to +6.0), and **Trails**
+  (Off/On).
+- `Top Secret OD` (confirmed on unit): **two** knobs only — **Gain** and **Level** (0.0–10.0), **no Tone** —
+  matching the real DOD 250 / MXR Distortion+. Its voicing is fixed, so brightness is shaped downstream.
+- `Pocket Fuzz` (confirmed on unit): **two** knobs — **Drive** and **Level** (0.0–10.0), no tone control, so
+  its narrow/bright voicing is fixed and shaped downstream.
+- `Brit 2203MV` (JCM800 2203) params (confirmed on unit): a **Jack** input selector (**Low** / High — Low is
+  the padded low-gain input, used here to keep the preamp clean); **Drive / Bass / Mid / Treble / Presence /
+  Master** all **0.0–10.0**; **Level** (dB, range **-40.0 to +10.0**); **Sag** (reads **Stock** at midpoint,
+  ±10.0 **dB**) and **Ripple** (Stock at midpoint, ±10.0); plus **Z PrePost** and **Hype**. No Bias param.
 
 ## Snapshots
 
@@ -101,7 +122,7 @@ Input block to save a chain slot and a footswitch.
 | Snapshot | What changes |
 |----------|--------------|
 | Today Clean | All fuzz/drive OFF — near-clean amp; optional `Courtesan Flange` low for the wide chimey "Today" / "Mayonaise" intro; dry |
-| Wall Rhythm | `Triangle Fuzz` ON (Tone ~noon), everything else OFF, dry — the layered wall of fuzz |
+| Wall Rhythm | `Triangle Fuzz` ON (Tone ~5.0), everything else OFF, dry — the layered wall of fuzz |
 | Siamese Lead | `Top Secret OD` ON **into** `Triangle Fuzz` ON + `Script Mod Phase` ON (Rate min); `Pocket Fuzz` / `Dual Phaser` optional; reverb Mix up, amp Level +0.5 dB |
 
 ## Controllers / expression
@@ -135,7 +156,8 @@ preset**; colors **mirror each real pedal's enclosure** (overriding the Helix **
 ## Dial-in notes
 
 - **Lower the amp Drive, not the fuzz, to fix fizz.** The amp is a clean-ish loud platform; all the saturation
-  is the Muff. Master high (9.0) for power-tube grip, Drive low (~2.5).
+  is the Muff. Set the **Jack to Low** — the padded low input is what lets the Master run cranked (9.0, for
+  power-tube grip) while the preamp stays clean; keep Drive low (~2.5–3.0).
 - **The Op-Amp Muff is mid-scooped** — don't fight that with a mid-forward amp EQ; a slight scoop (Mid ~4.5) is
   correct here, the opposite of the Gish patch's mid-forward crunch.
 - **Layering is the studio secret, not gain.** The album is 4–6 (sometimes 40+) overdubs per part, each EQ'd to

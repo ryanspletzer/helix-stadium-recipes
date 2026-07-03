@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Recipes must use only real, catalogued Helix Stadium model names and
+      # obey the Powercab cab-block coupling. Stdlib-only, no deps to install.
+      - name: Validate preset recipes
+        run: python3 tools/check-preset.py
+
+      # Config in .markdownlint-cli2.yaml / .markdownlint.yaml; the vendored
+      # manual mirror under reference/ is excluded there.
+      - name: Lint Markdown
+        run: npx --yes markdownlint-cli2@0.22.1 "**/*.md"

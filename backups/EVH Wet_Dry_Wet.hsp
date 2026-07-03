@@ -1,0 +1,2092 @@
+rpshnosj{
+  "meta": {
+    "color": "auto",
+    "device_id": 2490368,
+    "device_version": 318899516,
+    "name": "EVH Wet/Dry/Wet"
+  },
+  "preset": {
+    "cursor": {
+      "flow": 0,
+      "path": 0,
+      "position": 1
+    },
+    "flow": [
+      {
+        "@enabled": {
+          "value": true
+        },
+        "b00": {
+          "@enabled": {
+            "value": true
+          },
+          "endpoint": "b13",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            }
+          },
+          "path": 0,
+          "position": 0,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_InputInst1_2",
+              "params": {
+                "Pad": {
+                  "1": {
+                    "value": 1
+                  },
+                  "2": {
+                    "value": 1
+                  }
+                },
+                "StereoLink": {
+                  "value": false
+                },
+                "Trim": {
+                  "1": {
+                    "value": 0.0
+                  },
+                  "2": {
+                    "value": 0.0
+                  }
+                },
+                "decay": {
+                  "1": {
+                    "value": 0.009999999776482582
+                  },
+                  "2": {
+                    "value": 0.009999999776482582
+                  }
+                },
+                "noiseGate": {
+                  "1": {
+                    "value": true
+                  },
+                  "2": {
+                    "value": true
+                  }
+                },
+                "threshold": {
+                  "1": {
+                    "value": -45.0
+                  },
+                  "2": {
+                    "value": -45.0
+                  }
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "input"
+        },
+        "b01": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 1,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_PitchSimplePitchMono",
+              "params": {
+                "Cents1": {
+                  "value": 0.0
+                },
+                "Interval1": {
+                  "value": -1
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "LevelVoice1": {
+                  "value": 1.0
+                },
+                "Mix": {
+                  "value": 1.0
+                },
+                "Time1": {
+                  "value": 0.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b02": {
+          "@enabled": {
+            "controller": {
+              "behavior": "latching",
+              "bypassed": false,
+              "curve": "linear",
+              "delay": null,
+              "goid": null,
+              "max": null,
+              "midisource": 0,
+              "min": null,
+              "source": 16844032,
+              "threshold": null,
+              "type": "targetbypass"
+            },
+            "snapshots": [
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 2,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_WahColorfulMono",
+              "params": {
+                "FcHigh": {
+                  "value": 2101.0
+                },
+                "FcLow": {
+                  "value": 280.0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "Mix": {
+                  "value": 1.0
+                },
+                "Pedal": {
+                  "controller": {
+                    "behavior": "continuous",
+                    "bypassed": true,
+                    "curve": "linear",
+                    "delay": null,
+                    "goid": null,
+                    "max": 1.0,
+                    "midisource": 0,
+                    "min": 0.0,
+                    "source": 16908545,
+                    "threshold": null,
+                    "type": "param"
+                  },
+                  "snapshots": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "value": 0.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b03": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "ControlSource": {
+                "value": 0
+              },
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 3,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HX2_CompressorDeluxeCompMono",
+              "params": {
+                "Attack": {
+                  "value": 0.038
+                },
+                "Knee": {
+                  "value": 6.0
+                },
+                "Level": {
+                  "value": 7.0
+                },
+                "Mix": {
+                  "value": 1.0
+                },
+                "Ratio": {
+                  "snapshots": [
+                    2,
+                    3,
+                    2,
+                    2,
+                    2,
+                    2,
+                    2,
+                    2
+                  ],
+                  "value": 2
+                },
+                "Release": {
+                  "value": 0.2
+                },
+                "Threshold": {
+                  "snapshots": [
+                    -37.322,
+                    -38.9895,
+                    -37.322,
+                    -37.322,
+                    -37.322,
+                    -37.322,
+                    -37.322,
+                    -37.322
+                  ],
+                  "value": -37.322
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b04": {
+          "@enabled": {
+            "controller": {
+              "behavior": "latching",
+              "bypassed": false,
+              "curve": "linear",
+              "delay": null,
+              "goid": null,
+              "max": null,
+              "midisource": 0,
+              "min": null,
+              "source": 16843017,
+              "threshold": null,
+              "type": "targetbypass"
+            },
+            "snapshots": [
+              true,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 4,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_PhaserScriptModPhaseMono",
+              "params": {
+                "Level": {
+                  "value": 0.0
+                },
+                "Mix": {
+                  "value": 0.34
+                },
+                "Rate": {
+                  "value": 0.1
+                },
+                "SyncSelect1": {
+                  "value": 6
+                },
+                "TempoSync1": {
+                  "value": false
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b05": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "Trails": {
+                "value": false
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 5,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_DelayTransistorTapeMono",
+              "params": {
+                "DryThru": {
+                  "value": false
+                },
+                "Feedback": {
+                  "value": 0.0
+                },
+                "Headroom": {
+                  "value": 0.0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "Mix": {
+                  "value": 0.11
+                },
+                "SyncSelect1": {
+                  "value": 9
+                },
+                "TempoSync1": {
+                  "value": false
+                },
+                "Time": {
+                  "value": 0.218
+                },
+                "WowFlutter": {
+                  "value": 0.36
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b06": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 6,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_DistScream808Mono",
+              "params": {
+                "Gain": {
+                  "snapshots": [
+                    0.25,
+                    0.15,
+                    0.25,
+                    0.25,
+                    0.25,
+                    0.25,
+                    0.25,
+                    0.25
+                  ],
+                  "value": 0.25
+                },
+                "Level": {
+                  "snapshots": [
+                    0.9,
+                    0.9,
+                    0.9,
+                    0.9,
+                    0.9,
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "value": 0.9
+                },
+                "Tone": {
+                  "snapshots": [
+                    0.76,
+                    0.75,
+                    0.76,
+                    0.76,
+                    0.76,
+                    0.76,
+                    0.76,
+                    0.76
+                  ],
+                  "value": 0.76
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b07": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 7,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_AmpPVPanama",
+              "params": {
+                "Bass": {
+                  "value": 0.55
+                },
+                "Bias": {
+                  "value": 0.39
+                },
+                "BiasX": {
+                  "value": 0.5
+                },
+                "ChVol": {
+                  "snapshots": [
+                    0.8,
+                    0.8,
+                    0.85,
+                    0.85,
+                    0.8,
+                    0.8,
+                    0.8,
+                    0.8
+                  ],
+                  "value": 0.8
+                },
+                "Drive": {
+                  "snapshots": [
+                    0.3,
+                    0.45,
+                    0.53,
+                    0.53,
+                    0.53,
+                    0.53,
+                    0.53,
+                    0.53
+                  ],
+                  "value": 0.3
+                },
+                "Hum": {
+                  "value": 0.5
+                },
+                "Master": {
+                  "snapshots": [
+                    0.43,
+                    0.46,
+                    0.5,
+                    0.5,
+                    0.46,
+                    0.46,
+                    0.46,
+                    0.46
+                  ],
+                  "value": 0.43
+                },
+                "Mid": {
+                  "value": 0.15
+                },
+                "Presence": {
+                  "value": 0.65
+                },
+                "Resonance": {
+                  "value": 0.49
+                },
+                "Ripple": {
+                  "value": 0.5
+                },
+                "Sag": {
+                  "value": 0.4
+                },
+                "Treble": {
+                  "value": 0.6
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "amp"
+        },
+        "b08": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "branch": "b15",
+          "endpoint": "b27",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "bypass": {
+                "value": false
+              }
+            }
+          },
+          "path": 0,
+          "position": 8,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_AppDSPSplitY",
+              "params": {
+                "BalanceA": {
+                  "value": 0.5
+                },
+                "BalanceB": {
+                  "value": 0.5
+                },
+                "enable": {
+                  "value": true
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "split"
+        },
+        "b09": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "dual": {
+                "value": true
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 9,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_CabMicIr_4x12CaliV30WithPan",
+              "params": {
+                "Angle": {
+                  "value": 0.0
+                },
+                "Delay": {
+                  "value": 0.0
+                },
+                "Distance": {
+                  "value": 1.0
+                },
+                "HighCut": {
+                  "value": 8300.0
+                },
+                "IrData": {
+                  "value": 0
+                },
+                "Level": {
+                  "snapshots": [
+                    0.0,
+                    0.0,
+                    -6.5,
+                    -6.5,
+                    -6.5,
+                    -6.5,
+                    -6.5,
+                    -6.5
+                  ],
+                  "value": 0.0
+                },
+                "LowCut": {
+                  "value": 98.0
+                },
+                "Mic": {
+                  "value": 10
+                },
+                "Pan": {
+                  "value": 0.5
+                },
+                "Position": {
+                  "value": 0.23
+                }
+              },
+              "version": 0
+            },
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_CabMicIr_NoCab",
+              "params": null,
+              "version": 0
+            }
+          ],
+          "type": "cab"
+        },
+        "b13": {
+          "@enabled": {
+            "value": true
+          },
+          "endpoint": "b00",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            }
+          },
+          "path": 0,
+          "position": 13,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_OutputMatrix",
+              "params": {
+                "gain": {
+                  "value": 0.0
+                },
+                "pan": {
+                  "value": 0.5
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "output"
+        },
+        "b15": {
+          "@enabled": {
+            "controller": {
+              "behavior": "latching",
+              "bypassed": false,
+              "curve": "linear",
+              "delay": null,
+              "goid": null,
+              "max": null,
+              "midisource": 0,
+              "min": null,
+              "source": 16843018,
+              "threshold": null,
+              "type": "targetbypass"
+            },
+            "snapshots": [
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 1,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_VolPanGainMono",
+              "params": {
+                "Gain": {
+                  "value": 2.5
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b16": {
+          "@enabled": {
+            "controller": {
+              "behavior": "latching",
+              "bypassed": false,
+              "curve": "linear",
+              "delay": null,
+              "goid": null,
+              "max": null,
+              "midisource": 0,
+              "min": null,
+              "source": 16843016,
+              "threshold": null,
+              "type": "targetbypass"
+            },
+            "snapshots": [
+              false,
+              true,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 2,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_Chorus70sChorusStereo",
+              "params": {
+                "ChorusIntensity": {
+                  "snapshots": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.05,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "value": 0.0
+                },
+                "Headroom": {
+                  "value": 12.0
+                },
+                "Level": {
+                  "snapshots": [
+                    1.4,
+                    1.0,
+                    3.0,
+                    1.0,
+                    6.0,
+                    6.0,
+                    6.0,
+                    6.0
+                  ],
+                  "value": 1.4
+                },
+                "Mix": {
+                  "value": 0.5
+                },
+                "Mode": {
+                  "value": false
+                },
+                "Spread": {
+                  "snapshots": [
+                    0.99,
+                    0.99,
+                    0.99,
+                    0.8,
+                    0.99,
+                    0.99,
+                    0.99,
+                    0.99
+                  ],
+                  "value": 0.99
+                },
+                "Stereo": {
+                  "snapshots": [
+                    true,
+                    true,
+                    true,
+                    false,
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "value": true
+                },
+                "SyncSelect1": {
+                  "value": 6
+                },
+                "SyncSelect2": {
+                  "value": 6
+                },
+                "TempoSync1": {
+                  "value": false
+                },
+                "TempoSync2": {
+                  "value": false
+                },
+                "VibratoDepth": {
+                  "value": 1.0
+                },
+                "VibratoRate": {
+                  "value": 0.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b17": {
+          "@enabled": {
+            "controller": {
+              "behavior": "latching",
+              "bypassed": false,
+              "curve": "linear",
+              "delay": null,
+              "goid": null,
+              "max": null,
+              "midisource": 0,
+              "min": null,
+              "source": 16843015,
+              "threshold": null,
+              "type": "targetbypass"
+            },
+            "snapshots": [
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 3,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_M13ACFlanger",
+              "params": {
+                "Level": {
+                  "value": 0.0
+                },
+                "Manual": {
+                  "value": 1.0
+                },
+                "Regen": {
+                  "value": 1.0
+                },
+                "Speed": {
+                  "value": 0.5
+                },
+                "SyncSelect1": {
+                  "value": 6
+                },
+                "TempoSync1": {
+                  "value": false
+                },
+                "Width": {
+                  "value": 0.78
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b18": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "dual": {
+                "value": true
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 4,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_CabMicIr_4x12CaliV30WithPan",
+              "params": {
+                "Angle": {
+                  "value": 0.0
+                },
+                "Delay": {
+                  "value": 0.0
+                },
+                "Distance": {
+                  "value": 1.0
+                },
+                "HighCut": {
+                  "value": 8300.0
+                },
+                "IrData": {
+                  "value": 0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "LowCut": {
+                  "value": 98.0
+                },
+                "Mic": {
+                  "value": 10
+                },
+                "Pan": {
+                  "value": 0.5
+                },
+                "Position": {
+                  "value": 0.23
+                }
+              },
+              "version": 0
+            },
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_CabMicIr_NoCab",
+              "params": null,
+              "version": 0
+            }
+          ],
+          "type": "cab"
+        },
+        "b27": {
+          "@enabled": {
+            "value": true
+          },
+          "endpoint": "b08",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            }
+          },
+          "path": 1,
+          "position": 13,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_OutputPath2A_B",
+              "params": {
+                "gain": {
+                  "value": 0.0
+                },
+                "pan": {
+                  "value": 0.5
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "output"
+        }
+      },
+      {
+        "@enabled": {
+          "value": true
+        },
+        "b00": {
+          "@enabled": {
+            "value": true
+          },
+          "endpoint": "b13",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            }
+          },
+          "path": 0,
+          "position": 0,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_InputNone",
+              "params": {
+                "Trim": {
+                  "value": 0.0
+                },
+                "decay": {
+                  "value": 0.5
+                },
+                "noiseGate": {
+                  "value": false
+                },
+                "threshold": {
+                  "value": -48.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "input"
+        },
+        "b01": {
+          "@enabled": {
+            "snapshots": [
+              false,
+              false,
+              true,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 1,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_PitchSimplePitchMono",
+              "params": {
+                "Cents1": {
+                  "value": 9.0
+                },
+                "Interval1": {
+                  "value": 0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "LevelVoice1": {
+                  "value": 1.0
+                },
+                "Mix": {
+                  "value": 0.5
+                },
+                "Time1": {
+                  "value": 0.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b02": {
+          "@enabled": {
+            "snapshots": [
+              false,
+              true,
+              true,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "Trails": {
+                "value": true
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 2,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "VIC_ReverbRotatingMono",
+              "params": {
+                "BassBoost": {
+                  "value": 0.0
+                },
+                "BassFreq": {
+                  "value": 100.0
+                },
+                "Damping": {
+                  "value": 3720.0
+                },
+                "Decay": {
+                  "snapshots": [
+                    3.5,
+                    4.0,
+                    4.0,
+                    4.0,
+                    4.0,
+                    4.0,
+                    4.0,
+                    4.0
+                  ],
+                  "value": 3.5
+                },
+                "Diffusion": {
+                  "value": 0.7
+                },
+                "HighCut": {
+                  "value": 12000.0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "LowCut": {
+                  "value": 90.0
+                },
+                "Mix": {
+                  "snapshots": [
+                    0.45,
+                    0.17,
+                    0.17,
+                    0.17,
+                    0.17,
+                    0.17,
+                    0.17,
+                    0.17
+                  ],
+                  "value": 0.45
+                },
+                "Motion": {
+                  "value": 0.29
+                },
+                "Predelay": {
+                  "snapshots": [
+                    0.15,
+                    0.05,
+                    0.05,
+                    0.05,
+                    0.05,
+                    0.05,
+                    0.05,
+                    0.05
+                  ],
+                  "value": 0.15
+                },
+                "RoomSize": {
+                  "value": 0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b03": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "Trails": {
+                "value": true
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 0,
+          "position": 3,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_DelaySimpleDelayMono",
+              "params": {
+                "Feedback": {
+                  "value": 0.2
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "Mix": {
+                  "snapshots": [
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22
+                  ],
+                  "value": 0.22
+                },
+                "SyncSelect1": {
+                  "value": 6
+                },
+                "TempoSync1": {
+                  "value": false
+                },
+                "Time": {
+                  "value": 0.375
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b13": {
+          "@enabled": {
+            "value": true
+          },
+          "endpoint": "b00",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            }
+          },
+          "path": 0,
+          "position": 13,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_OutputMatrix",
+              "params": {
+                "gain": {
+                  "value": 0.0
+                },
+                "pan": {
+                  "value": 0.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "output"
+        },
+        "b14": {
+          "@enabled": {
+            "value": true
+          },
+          "endpoint": "b27",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            }
+          },
+          "path": 1,
+          "position": 0,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_InputNone",
+              "params": {
+                "Trim": {
+                  "value": 0.0
+                },
+                "decay": {
+                  "value": 0.5
+                },
+                "noiseGate": {
+                  "value": false
+                },
+                "threshold": {
+                  "value": -48.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "input"
+        },
+        "b15": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "Trails": {
+                "value": false
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 1,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_DelaySimpleDelayMono",
+              "params": {
+                "Feedback": {
+                  "value": 0.0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "Mix": {
+                  "value": 1.0
+                },
+                "SyncSelect1": {
+                  "value": 6
+                },
+                "TempoSync1": {
+                  "value": false
+                },
+                "Time": {
+                  "value": 0.05
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b16": {
+          "@enabled": {
+            "snapshots": [
+              false,
+              false,
+              true,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 2,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_PitchSimplePitchMono",
+              "params": {
+                "Cents1": {
+                  "value": -9.0
+                },
+                "Interval1": {
+                  "value": 0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "LevelVoice1": {
+                  "value": 1.0
+                },
+                "Mix": {
+                  "value": 0.5
+                },
+                "Time1": {
+                  "value": 0.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b17": {
+          "@enabled": {
+            "snapshots": [
+              true,
+              true,
+              true,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": true
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "Trails": {
+                "value": true
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 3,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "VIC_DynPlateMono",
+              "params": {
+                "BassBoost": {
+                  "value": 0.0
+                },
+                "BassFreq": {
+                  "value": 100.0
+                },
+                "Damping": {
+                  "value": 3720.0
+                },
+                "Decay": {
+                  "snapshots": [
+                    3.0,
+                    2.1,
+                    2.1,
+                    2.1,
+                    2.1,
+                    2.1,
+                    2.1,
+                    2.1
+                  ],
+                  "value": 3.0
+                },
+                "HighCut": {
+                  "value": 12000.0
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "LowCut": {
+                  "value": 90.0
+                },
+                "MatrFreq": {
+                  "value": 0.33
+                },
+                "Mix": {
+                  "snapshots": [
+                    0.5,
+                    0.16,
+                    0.16,
+                    0.16,
+                    0.16,
+                    0.16,
+                    0.16,
+                    0.16
+                  ],
+                  "value": 0.5
+                },
+                "PreDelay": {
+                  "snapshots": [
+                    0.1,
+                    0.00899994,
+                    0.00899994,
+                    0.00899994,
+                    0.00899994,
+                    0.00899994,
+                    0.00899994,
+                    0.00899994
+                  ],
+                  "value": 0.1
+                },
+                "VarDelayAmpl": {
+                  "value": 0.6
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b18": {
+          "@enabled": {
+            "snapshots": [
+              false,
+              false,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "value": false
+          },
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            },
+            "params": {
+              "EvtIdx": {
+                "value": -1
+              },
+              "Trails": {
+                "value": true
+              },
+              "bypass": {
+                "value": false
+              },
+              "upper": {
+                "value": true
+              }
+            }
+          },
+          "path": 1,
+          "position": 4,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "HD2_DelaySimpleDelayMono",
+              "params": {
+                "Feedback": {
+                  "value": 0.2
+                },
+                "Level": {
+                  "value": 0.0
+                },
+                "Mix": {
+                  "snapshots": [
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22,
+                    0.22
+                  ],
+                  "value": 0.22
+                },
+                "SyncSelect1": {
+                  "value": 6
+                },
+                "TempoSync1": {
+                  "value": false
+                },
+                "Time": {
+                  "value": 0.5
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "fx"
+        },
+        "b27": {
+          "@enabled": {
+            "value": true
+          },
+          "endpoint": "b14",
+          "favorite": 0,
+          "harness": {
+            "@enabled": {
+              "value": true
+            }
+          },
+          "path": 1,
+          "position": 13,
+          "slot": [
+            {
+              "@enabled": {
+                "value": true
+              },
+              "model": "P35_OutputMatrix",
+              "params": {
+                "gain": {
+                  "value": 0.0
+                },
+                "pan": {
+                  "value": 1.0
+                }
+              },
+              "version": 0
+            }
+          ],
+          "type": "output"
+        }
+      }
+    ],
+    "params": {
+      "activesnapshot": 0,
+      "inst1Z": "1M",
+      "inst2Z": "1M",
+      "tempo": 120.0
+    },
+    "snapshots": [
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "70's",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      },
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "80's",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      },
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "90's",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      },
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "20xx",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      },
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "SNAPSHOT 5",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      },
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "SNAPSHOT 6",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      },
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "SNAPSHOT 7",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      },
+      {
+        "color": "auto",
+        "expsw": 1,
+        "name": "SNAPSHOT 8",
+        "source": 0,
+        "tempo": 120.0,
+        "valid": true
+      }
+    ],
+    "sources": {
+      "16843015": {
+        "bypass": true,
+        "fs_color": "purple",
+        "fs_label": "Unchained"
+      },
+      "16843016": {
+        "bypass": true,
+        "fs_color": "blue",
+        "fs_label": "Chorus"
+      },
+      "16843017": {
+        "bypass": false,
+        "fs_color": "ltorange",
+        "fs_label": "Phaser"
+      },
+      "16843018": {
+        "bypass": true,
+        "fs_color": "red",
+        "fs_label": "Boost"
+      },
+      "16844032": {
+        "bypass": false
+      },
+      "16908545": {
+        "bypass": false
+      }
+    }
+  }
+}

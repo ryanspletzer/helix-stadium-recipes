@@ -60,8 +60,20 @@ def parse_frontmatter(text: str) -> dict[str, str]:
     for line in m.group(1).splitlines():
         km = re.match(r"^([a-z_]+):\s*(.*)$", line)
         if km:
-            fm[km.group(1)] = km.group(2).strip().strip('"')
+            fm[km.group(1)] = scalar_value(km.group(2))
     return fm
+
+
+def scalar_value(raw: str) -> str:
+    """Strip an inline YAML comment and surrounding quotes from a scalar,
+    e.g. 'frfr     # frfr | speaker-model | ir' -> 'frfr'. A '#' inside a
+    double-quoted value is kept."""
+    raw = raw.strip()
+    if raw.startswith('"'):
+        end = raw.find('"', 1)
+        if end != -1:
+            return raw[1:end]
+    return re.sub(r"(^|\s)#.*$", "", raw).strip()
 
 
 def model_from_frontmatter(value: str) -> str:
@@ -126,7 +138,8 @@ def check(path: Path, names: set[str]) -> tuple[list[str], list[str]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("files", nargs="*", help="preset files (default: all presets/*.md except _TEMPLATE.md)")
+    ap.add_argument("files", nargs="*",
+                    help="preset files (default: all presets/*.md; _TEMPLATE.md is always skipped)")
     ap.add_argument("--catalog", default=CATALOG, help="model allowlist JSON (default: %(default)s)")
     args = ap.parse_args()
 
@@ -137,7 +150,8 @@ def main() -> int:
     names = load_catalog(catalog_path)
 
     if args.files:
-        files = [Path(f) for f in args.files]
+        # Skip the template even under a shell glob (its frontmatter is placeholders).
+        files = [p for p in map(Path, args.files) if p.name != "_TEMPLATE.md"]
     else:
         files = sorted(p for p in Path("presets").glob("*.md") if p.name != "_TEMPLATE.md")
 

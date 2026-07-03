@@ -19,8 +19,12 @@ ones with correct effect ordering and effects-loop placement.
 1. Ask Claude (or yourself) for a tone — e.g. _"an Eddie Van Halen brown-sound lead with the delay in the
    loop"_ or _"a Billy Corgan_ Siamese Dream _rhythm wall"_.
 2. Claude writes a recipe into `presets/` following the repo's conventions (see below).
-3. You dial it into the Helix Stadium app, tweak to taste, and update the recipe with what you changed.
-4. Export the preset from the Stadium Librarian into `backups/` as a backup.
+3. `python3 tools/check-preset.py` validates the recipe —
+   every model name must exist in the verified catalog (`reference/helix-stadium-models.json`),
+   and the Helix Cab block and Powercab speaker modeling must never both be on.
+   CI runs the same check on every push and PR.
+4. You dial it into the Helix Stadium app, tweak to taste, and update the recipe with what you changed.
+5. Export the preset from the Stadium Librarian into `backups/` as a backup.
 
 ## Layout
 
@@ -28,6 +32,8 @@ ones with correct effect ordering and effects-loop placement.
 presets/        Preset recipes (Markdown + YAML frontmatter). _TEMPLATE.md is the format.
 backups/        Exported binary preset backups (.hsp-family), tracked in plain git.
 docs/           Reference: platform facts, signal-chain conventions, Powercab guidance.
+reference/      Verified model catalog (JSON + Markdown) and a mirrored copy of the Line 6 manual.
+tools/          Stdlib-only Python: the recipe validator and the catalog/manual fetchers.
 .claude/        Project Claude config: skills, the tone-research agent, Sonnet default.
 ```
 

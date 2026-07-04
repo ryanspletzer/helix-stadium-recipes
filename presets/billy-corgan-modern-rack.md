@@ -1,0 +1,257 @@
+---
+name: Corgan Modern Rack
+artist: Billy Corgan (Smashing Pumpkins)
+songs:
+  - Solara (2018)
+  - Beguiled (ATUM, 2023)
+  - Silvery Sometimes (Ghosts) (2018)
+  - Knights of Malta (2018)
+genre: alt rock
+amp: Das Benzin Mega (Grace Rhythm / Fuzz Wall) + Solid 100 (SLO Crunch / SLO Lead)
+  + Who Watt 103 (Jimmy Rhythm / Power Clean) + Brit Plexi (Plexi Clean / Super Trem)
+cab: 4x12 1960 T75 (shared across all four amps)
+based_on: "The real 2022 rig itself — eight rack preamp modules sharing Mesa Strategy 500 power amps into
+  one Marshall 1960 4x12 (Celestion 75s), selected by an RJM Mastermind switcher, with a shared pedalboard
+  in front and time-based effects in a shared switched loop. Four of the eight modules are modeled here;
+  the Selmer is deliberately omitted (see Overview)."
+dsp_paths: 2
+snapshots:
+  - Grace Rhythm
+  - Fuzz Wall
+  - SLO Crunch
+  - SLO Lead
+  - Jimmy Rhythm
+  - Power Clean
+  - Plexi Clean
+  - Super Trem
+powercab_mode: frfr
+powercab_preset: "Flat (FRFR)"
+helix_cab: on
+status: draft
+tags:
+  - billy-corgan
+  - smashing-pumpkins
+  - modern-era
+  - multi-amp
+  - rack
+---
+
+# Corgan Modern Rack
+
+The **gig-ready consolidation** of the modern-era set.
+Corgan's real 2022 rig **is** this preset's architecture: eight rack preamp modules (Diezel VH4, Reeves
+Custom Jimmy, '69 Marshall Super Tremolo, '60s Selmer, "Soul" Marshall 2203, Marshall 1959RR Super Lead,
+VamPower w/ fuzz mod, plus one more) feed shared **Mesa Strategy 500** power amps into **one** Marshall
+1960 4x12 (Celestion 75s), with an **RJM Mastermind** switcher selecting the module and a shared
+pedalboard sitting in front, plus time-based effects living in a shared switched loop.
+Snapshot-switched amp blocks running in series, sharing one cab and one pedal set, is the faithful Helix
+translation of that architecture — not a compromise version of it.
+
+The four standalone `billy-corgan-modern-*` presets (`billy-corgan-modern-vh4.md`,
+`billy-corgan-modern-slo100.md`, `billy-corgan-modern-hiwatt.md`, `billy-corgan-modern-clean-trem.md`)
+remain the deeper single-amp versions, each with more headroom to explore one lane's parameters.
+This preset is the switcher you'd actually bring to a gig.
+
+**The Selmer lane is deliberately dropped.** Helix Stadium allows a maximum of four Amp blocks per
+preset (`reference/helix-stadium-manual/dynamic-dsp.md`), and this preset already spends all four on
+`Das Benzin Mega`, `Solid 100`, `Who Watt 103`, and `Brit Plexi`. The Selmer is also the least-documented
+amp of the five in this set — no source pins down its exact model — and clean duty here is already
+covered by the Hiwatt's Power Clean snapshot and the Plexi's Plexi Clean snapshot. See
+`billy-corgan-modern-clean-trem.md` for the Selmer (`Essex TB30CC`) voice if you want it back.
+
+Songs listed are **representative** across the four lanes (Solara/Beguiled for the high-gain and SLO
+lanes, Silvery Sometimes and Knights of Malta for the Hiwatt/Plexi lanes) — not documented per-song rig
+notes.
+
+> [!NOTE]
+> `status: draft` — every model name below is unchanged from its already-verified source preset; every
+> numeric value is copied over unchanged too. The SLO-100 provenance caveat, the reverb-unconfirmed flag,
+> and the "confirm labels on unit" tags from the source presets all still apply here — see
+> `billy-corgan-modern-slo100.md` for the fuller SLO provenance note.
+
+## Routing
+
+`dsp_paths: 2`. All effect blocks are **mono** — Corgan dislikes stereo guitar, and mono halves each
+effect's DSP cost (`reference/helix-stadium-manual/dynamic-dsp.md`: "if you're only using a mono output
+from Stadium, there is no need to use stereo models at all in your tones").
+
+The noise gate lives in the **Input 1 block** rather than a chain slot: Threshold ~-54 dB, Decay ~120 ms
+(**ms, 0–1000**).
+
+- **Path 1A (6 blocks):** `Deranged Master` (off) → `Jumbo Fuzz` (off) → `Tycoctavia Fuzz` (off) →
+  `Kinky Boost` (off) → Amp `Das Benzin Mega` → Amp `Solid 100`.
+  Path 1 Output block set to **Path 2A** — the manual's own recommended serial-contiguous routing
+  ("An easy way to [use both DSPs] is to set the Path 1 Output block to 'Path 2A' to route Path 1 into
+  Path 2 as a contiguous, serial Path," `dynamic-dsp.md`).
+- **Path 2A (7 blocks):** Amp `Who Watt 103` → Amp `Brit Plexi` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
+  Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz) → `60s Bias Trem` (off) → `Script Mod Phase` (off) →
+  `Transistor Tape` → `Dynamic Plate`.
+
+The four amps run in **series**, with exactly **one** unbypassed per snapshot — series amp lanes with one
+active block is this repo's convention for snapshot channel-switching
+(`docs/signal-chain-conventions.md`, option B, series variant). No Mixer level games are needed; level-
+match the four lanes with each amp's own snapshot-controlled **Level** instead.
+
+**One shared cab for all four amps** — exactly like the real rig, where every module hit the same 1960
+T75 cabinet. Be honest about the trade-off: the standalone Hiwatt preset's `4x12 Who Watt 100` Fane
+flavor and the clean-trem preset's `4x12 Greenback 25` are both lost here in favor of rig-wide
+consistency. If you want some of that character back without a second Cab block (this preset's Amp-block
+budget is already spent), the manual notes a Cab block can hold **two Cab models at once**
+("each Cab block can include up to two Cab models, two Cab IRs, or one of each," `dynamic-dsp.md`) — an
+optional experiment worth trying is blending `4x12 Who Watt 100` alongside the `4x12 1960 T75` in the
+shared Cab block, without prescribing a blend ratio here.
+
+## Signal chain
+
+| # | Block | Model | Key params (Helix units) | Path | Notes |
+|---|-------|-------|--------------------------|------|-------|
+| 1 | Boost | `Deranged Master` | to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in — layers onto any snapshot as a Stomp |
+| 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in — snapshot-controlled (Fuzz Wall) |
+| 3 | Octave fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Octavian stand-in — layers onto any snapshot as a Stomp |
+| 4 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger stand-in — snapshot-controlled (SLO Lead) |
+| 5 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level 0.0 dB, Sag/Ripple Stock | 1A | Diezel VH4 Mega channel — high-gain core (Grace Rhythm, Fuzz Wall) |
+| 6 | Amp | `Solid 100` | **Channel** Normal (crunch, Drive 4.5) / Overdrive (lead, Drive 6.0), snapshot-switched; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5 | 1A | Soldano SLO-100 — SLO Crunch, SLO Lead |
+| — | Output | Path 1 → **Path 2A** | serial-contiguous routing | 1A | see Routing above |
+| 7 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5 (Power Clean snapshot drops Drive to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0 | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
+| 8 | Amp | `Brit Plexi` | Channel Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0 | 2A | Marshall Super Lead 100 — Plexi Clean, Super Trem |
+| 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 2A | the one shared cab for all four amps |
+| 10 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit); off by default | 2A | snapshot-controlled (Super Trem) |
+| 11 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100% (confirm labels on unit); off by default | 2A | MXR Phase 90 stand-in — a Stomp toggle, not snapshot-controlled |
+| 12 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 2A | post-amp = "in the loop" |
+| 13 | Reverb | `Dynamic Plate` | Decay ~2.0 sec, Predelay ~15 ms, Mix ~10–12% | 2A | **reverb is unconfirmed in his rig** — treat as an estimate, not a documented fact |
+
+### A note on units (so they match the Helix UI)
+
+- Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; amp **Level** is **dB**; **Sag/Ripple** are
+  selectors defaulting to **Stock**.
+- The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** — a different scale
+  from the reverb's Decay.
+- Delay **Time** is **ms** (or note values via the tap-tempo icon); **Feedback** and **Mix** are **%**;
+  **Headroom** is **dB**.
+- Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
+- Mod **Rate/Speed** knobs read on a **0–10** scale unless the model's manual entry says otherwise.
+- `Deranged Master`, `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, `60s Bias Trem`, and
+  `Script Mod Phase` have exact control labels **not yet verified on this unit** — confirm on the unit
+  before treating any label above as final.
+
+## Snapshots
+
+> [!TIP]
+> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
+> snapshot-controlled automatically, but **parameter values are not** — a value edited in one snapshot
+> changes in all of them by default. Before dialing, enable **Snapshot Control** on: each amp's **Level**
+> (level-matching all four lanes so none reads louder or quieter than the others is **the** critical step
+> in this preset), `Solid 100`'s **Channel**, `Who Watt 103`'s **Drive**, and the delay/reverb **Mix**.
+> Enable it by **press-and-turning** the parameter's knob, or tap the parameter → **Snapshot Ctrl** ON; a
+> controlled value shows **white / in brackets** `[ ]`. Keep **Discard Edits OFF** and **save the preset
+> once** when done.
+>
+> `Deranged Master` (Beano), `Tycoctavia Fuzz`, and `Script Mod Phase` are deliberately left as **Stomp
+> toggles** rather than snapshot states, so they layer onto any snapshot — matching how his pedalboard
+> sits in front of whichever module the RJM Mastermind has selected.
+
+| # | Snapshot | Active amp | Details |
+|---|----------|-------------|---------|
+| 1 | Grace Rhythm | `Das Benzin Mega` | Pedals off — the high-gain core |
+| 2 | Fuzz Wall | `Das Benzin Mega` | `Jumbo Fuzz` **ON**; delay **Mix** ~18% |
+| 3 | SLO Crunch | `Solid 100` | **Channel** Normal; pedals off |
+| 4 | SLO Lead | `Solid 100` | **Channel** Overdrive; `Kinky Boost` **ON**; delay/reverb **Mix** up |
+| 5 | Jimmy Rhythm | `Who Watt 103` | **Drive** 6.5; pedals off |
+| 6 | Power Clean | `Who Watt 103` | **Drive** snapshot-dropped to **4.0** — the set's clean |
+| 7 | Plexi Clean | `Brit Plexi` | `60s Bias Trem` **OFF** — Super Tremolo's non-modulated side |
+| 8 | Super Trem | `Brit Plexi` | `60s Bias Trem` **ON** |
+
+In every snapshot, the three amps not listed as **Active** are bypassed — only the active lane processes
+signal, per the series-with-one-unbypassed convention described in Routing above.
+
+## Controllers / expression
+
+| Controller | Assignment |
+|------------|------------|
+| EXP 1 | Volume (post-chain) for swells and cleanup between snapshots |
+| EXP 2 | Free — a reasonable suggestion is a delay-**Mix** / amp-**Level** morph for a lead lift, ridden by foot instead of by snapshot; leave unassigned if not needed |
+| FX Loop slot | Not used (all-internal rig) |
+
+## Footswitch labels (Stomp mode)
+
+LED colors approximate each real pedal's enclosure — the closest swatch in the Helix palette, not a claim
+of exact enclosure color. The XL Floor's 12 footswitches comfortably host all 8 snapshots plus these Stomp
+toggles across its footswitch modes (Snapshot mode for 1–8, Stomp mode for the pedals below).
+
+| Assign to | Block | Label (real pedal) | Scribble / short | LED color (approximate) |
+|-----------|-------|---------------------|-------------------|--------------------------|
+| Stomp 1 | `Deranged Master` | Analog Man Beano Boost | BEANO | **Amber** |
+| Stomp 2 | `Jumbo Fuzz` | Minotaur Sonic Terrors Evil Eye MkIII | EVIL EYE | **Red** |
+| Stomp 3 | `Tycoctavia Fuzz` | Chicago Iron Octavian | OCTAVIAN | **Turquoise** |
+| Stomp 4 | `Kinky Boost` | Guitar Tone Company Bloody Finger | BLDY FNGR | **Red** |
+| Stomp 5 | `Script Mod Phase` | MXR Phase 90 | PHASE 90 | **Amber** |
+| Stomp 6 | `60s Bias Trem` | Super Tremolo circuit | TREM | **Blue** |
+| Stomp 7 | `Transistor Tape` | Skreddy / Strymon El Capistan tape delay | TAPE ECHO | **Green** |
+
+- `Dynamic Plate` stays always-on — no Stomp.
+
+## Dial-in notes
+
+- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear — the Fender BC
+  signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
+  With true single-coils instead, add ~1.0 to whichever amp's **Drive** is active, or lean harder on
+  `Deranged Master`'s treble boost.
+- **Level-match the four lanes first.** With one shared cab and four amps in series, a lane that reads
+  louder or quieter than the others is the single most noticeable problem a listener will hear when you
+  switch snapshots — dial each amp's snapshot-controlled **Level** before anything else.
+- **The SLO-100 lane is speculative**, same as in the standalone preset — no documented modern-era Corgan
+  rig confirms a Soldano SLO-100 rack module. See `billy-corgan-modern-slo100.md` for the fuller
+  provenance note; treat SLO Crunch/SLO Lead here as the set's imagined lead voice, not a reproduction.
+- **The Selmer lane is intentionally not here** — see the Overview above for why, and
+  `billy-corgan-modern-clean-trem.md` for that voice (`Essex TB30CC`) if you want it back.
+- **Per-amp character, one line each:**
+  - `Das Benzin Mega` (Diezel VH4 Mega) — dense, high-gain, unusually clear for the gain on tap; keep Mid
+    above 6.0 so it stays mid-forward, not *Siamese*-scooped.
+  - `Solid 100` (Soldano SLO-100) — the set's hot-rodded lead lane; Overdrive channel sings with sustain,
+    Normal is a tighter crunch.
+  - `Who Watt 103` (Hiwatt DR-103) — grinds loud and late; the Jumped channel plus a high Master (8.0)
+    puts breakup close to gig volume, don't compensate by cranking Drive past ~7.
+  - `Brit Plexi` (Marshall Super Lead 100) — the lower-gain Normal channel here covers clean/crunch
+    rhythm and the tremolo-equipped lane, not a dimed lead voicing.
+
+## Powercab setup
+
+- **Mode:** Flat (FRFR).
+- **Powercab preset to select:** Flat (FRFR).
+- **Helix Cab block:** **ON** — required for FRFR; never double-cab.
+
+## DSP budget
+
+This preset flirts with Helix Stadium's DSP limits, so budget it deliberately
+(`reference/helix-stadium-manual/dynamic-dsp.md`).
+
+- **Hard caps:** a maximum of **four Amp/Preamp blocks per preset, two per path** — this preset spends
+  exactly that budget (2 on Path 1A, 2 on Path 2A). Up to **eight Cab blocks** are allowed per preset;
+  this preset uses just **one**.
+- **Amp and Reverb blocks are the most DSP-hungry block types**, and "some models may use more DSP than
+  others in the same category [...] especially true with Agoura Amp models" (`dynamic-dsp.md`). Three of
+  the four amps here (`Solid 100`, `Who Watt 103`, `Brit Plexi`) are Agoura models; `Das Benzin Mega` is
+  an HX-era model. A bypassed block still reserves its DSP allocation — turning a pedal or amp off in a
+  snapshot doesn't free up horsepower for something else, so the budget above is what the preset costs
+  regardless of which snapshot is active.
+- **Mitigations already designed in:** every effect block is mono; all four amps share one Cab block
+  instead of four; and the serial Path 1 → Path 2A routing spreads the four amps two-per-DSP, which is the
+  manual's own recommended template approach for DSP-heavy multi-amp presets.
+- **Honest fallback ladder**, if the unit grays out a block or refuses to add one (exact DSP headroom
+  isn't published, so confirm on the unit):
+  1. Drop `Dynamic Plate` to the Legacy `Plate` model.
+  2. Drop `Tycoctavia Fuzz` (the least-used pedal in this preset).
+  3. As a last resort, remove `Brit Plexi` and `60s Bias Trem` entirely and fall back to the standalone
+     `billy-corgan-modern-clean-trem.md` preset for that lane.
+
+## References / sources
+
+- [Rig Rundown: Smashing Pumpkins / Billy Corgan — Premier Guitar](https://www.premierguitar.com/gear/rig-rundown-smashing-pumpkins-billy-corgan)
+- [Rig Rundown: The Smashing Pumpkins — Mixdown Magazine](https://mixdownmag.com.au/features/rig-rundown-the-smashing-pumpkins/)
+- [Smashing Pumpkins' Billy Corgan Teams Up with Carstens Amplification — Guitar World](https://www.guitarworld.com/news/smashing-pumpkins-billy-corgan-teams-up-with-carstens-amplification-for-game-changer-signature-amp)
+- [Brian Carstens on the Billy Corgan Signature Amp — Guitar World](https://www.guitarworld.com/gear/amps/brian-carstens-billy-corgan-interview)
+- [Laney's Billy Corgan Supergrace Pedal — Guitar.com](https://guitar.com/news/gear-news/laney-billy-corgan-supergrace-pedal/)
+- [Laney Billy Corgan Supergrace — Guitar World](https://www.guitarworld.com/gear/amps/laney-billy-corgan-supergrace)
+- [The Story of Billy Corgan's Laney Supergrace LoudPedal — Laney](https://www.laney.co.uk/blog/the-story-of-billy-corgans-laney-supergrace-loudpedal/)
+- [Reverend Billy Corgan Z-One — Premier Guitar](https://www.premierguitar.com/news/reverend-billy-corgan-z-one)
+- [Railhammer Humcutter — Billy Corgan Signature Z-One Bridge](https://railhammer.com/products/humcutter/billy-corgan-signature-z-one-bridge/)

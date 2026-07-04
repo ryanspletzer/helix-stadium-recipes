@@ -53,7 +53,7 @@ The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms)
 | 2 | Octave fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Octavian stand-in — lead octave splat |
 | 3 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger lead-boost stand-in |
 | 4 | Amp | `Solid 100` | **Channel** Normal (crunch) or Overdrive (lead) — snapshot-switched; Normal Drive 4.5 / Overdrive Drive 6.0; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level 0.0 dB (unity) | 1A | Agoura SLO-100 |
-| 5 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 1A | same mic/settings as `billy-corgan-modern-vh4.md` for rig consistency; see cab alternative below |
+| 5 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 1A | same mic/settings as `billy-corgan-modern-vh4.md` for rig consistency; see cab alternative below; Angle 45° if the Overdrive channel reads fizzy |
 | 6 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 7 | Delay | `Transistor Tape` | Time 1/4 note, Feedback 20%, Mix 14%, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
 | 8 | Reverb | `Dynamic Plate` | Decay ~2.2 sec, Predelay ~15 ms, Mix ~12% | 1A | unconfirmed estimate — reverb isn't documented in his rig |

@@ -65,10 +65,10 @@ preset **must** be FRFR — both Helix Cab blocks stay ON.
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Boost | `Deranged Master` | to taste (confirm labels on unit); off by default | pre-split | Beano Boost stand-in; shared by both paths for the crunch snapshots |
 | 2 | Amp | `Brit Plexi` | **Channel** Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level 0.0 dB (unity) | 1A | Agoura Super Lead 100 — the closest real thing the Super Tremolo's non-trem side clones |
-| 3 | Cab | `4x12 Greenback 25` | Mic `121 Ribbon`, Distance ~3.0 in, Low Cut 90 Hz, High Cut 9.0 kHz | 1A | period-correct '69 basketweave G12M-25; see cab alternative below |
+| 3 | Cab | `4x12 Greenback 25` | Mic `121 Ribbon`, Position Cap Edge, Angle 0°, Distance ~3.0 in, Low Cut 90 Hz, High Cut 9.0 kHz | 1A | period-correct '69 basketweave G12M-25; see cab alternative below |
 | 4 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit) | 1A | post-cab — supplies the tremolo channel the `Brit Plexi` model itself doesn't have; Vox AC-15-style valve-bias throb is the closest available circuit; `Optical Trem` is the smoother alternative |
 | 5 | Amp | `Essex TB30CC` | **Channel** Normal, Drive 3.5, Bass 5.0, Treble 5.5, Master 7.0 (confirm labels on unit) | 2A | Agoura Vox AC-30CC — closest British-EL84-family voice to the undocumented Selmer |
-| 6 | Cab | `2x12 Silver Bell` | Mic `121 Ribbon`, Distance ~3.0 in | 2A | AC30-family Silver Bell cab |
+| 6 | Cab | `2x12 Silver Bell` | Mic `121 Ribbon`, Position Cap Edge, Angle 0°, Distance ~3.0 in | 2A | AC30-family Silver Bell cab |
 | 7 | Delay | `Transistor Tape` | Time 1/4 note, Feedback 16%, Mix 12%, Headroom +2.0 dB, Trails Off | Mix | shared, post-merge |
 | 8 | Reverb | `Dynamic Plate` | Decay ~2.4 sec, Predelay ~15 ms, Mix ~14% | Mix | shared, post-merge; unconfirmed estimate — reverb isn't documented in his rig |
 

@@ -57,6 +57,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
 | `Deranged Master` | **Drive** 0–10; **Bass** 0–10; **Treble** 0–10; **Level** dB (-60.0 to +6.0). Treble-booster voicing — keep Bass low for the classic Rangemaster upper-mid push. | ✅ |
+| `Kinky Boost` | **Drive** 0.0–10.0; **Boost** Off/On; **Bright** Off/On. **No Level param** — the output push comes from Drive, and the toggles mirror the real EP Booster's internal DIP switches. | ✅ |
 | `Minotaur` | Exactly three knobs, all 0–10: **Gain**, **Tone**, **Level**. No Mix, no dB output — Level is the 0–10 output. | ✅ |
 | `Triangle Fuzz` | **Sustain / Tone / Level**, all 0–10 (Tone is a scoop control — lower = darker/thicker) | ✅ |
 | `Jumbo Fuzz` (Legacy) | **Drive / Bass / Mid / Treble / Output**, all **0–100%** — note **Output**, not Level, and percent, not 0–10. The Mid knob is a Line 6 addition (real Tone Benders have none). Legacy models aren't uniform: `Dual Phaser` (also Legacy) has Level in dB. | ✅ |
@@ -93,6 +94,6 @@ dialed in:
 - **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify), `Solid 100`,
   `Who Watt 103`, `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from
   the Agoura pattern), `US Tweedman`.
-- **Drives:** `Kinky Boost`, `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
+- **Drives:** `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
 - **Modulation:** `60s Bias Trem`, `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).

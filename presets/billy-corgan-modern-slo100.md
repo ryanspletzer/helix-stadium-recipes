@@ -51,7 +51,7 @@ The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms)
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in; keep Bass low for the Rangemaster voice |
 | 2 | Octave fuzz | `Tycoctavia Fuzz` | Fuzz 7.0, Level 5.5 (both 0–10 — the model's only two knobs); off by default | 1A | Octavian stand-in — lead octave splat |
-| 3 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger lead-boost stand-in |
+| 3 | Boost | `Kinky Boost` | Drive 4.0, Boost On, Bright Off; off by default | 1A | Bloody Finger lead-boost stand-in; no Level param — the push is all Drive; Bright On only with darker guitars |
 | 4 | Amp | `Solid 100` | **Channel** Normal (crunch) or Overdrive (lead) — snapshot-switched; Normal Drive 4.5 / Overdrive Drive 6.0; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level 0.0 dB (unity) | 1A | Agoura SLO-100 |
 | 5 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | same mic/settings as `billy-corgan-modern-vh4.md` for rig consistency; see cab alternative below; Angle 45° if the Overdrive channel reads fizzy |
 | 6 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
@@ -78,8 +78,8 @@ the rack's Celestion-loaded 4x12s.
   **Level** dB (-60.0 to +6.0).
 - `Tycoctavia Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Fuzz** and **Level** only, both
   **0.0–10.0** — no Tone/Filter.
-- `Kinky Boost` labels are **not yet verified on this unit** — confirm before treating those values as
-  final.
+- `Kinky Boost` is **confirmed** (`../docs/model-parameters.md`): **Drive** 0.0–10.0 plus **Boost** and
+  **Bright** Off/On toggles — no Level param; the output push comes from Drive.
 
 ## Snapshots
 
@@ -104,7 +104,7 @@ the rack's Celestion-loaded 4x12s.
 |------------|------------|
 | EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
 | EXP 2 (onboard) | Volume (post-chain) for swells and cleanup between snapshots (a `Volume` block's Position auto-assigns to EXP 2) |
-| Control A (EX2 #1 pedal) | `Kinky Boost` level morph into the SLO Lead snapshot, preferred over a hard on/off |
+| Control A (EX2 #1 pedal) | `Kinky Boost` **Drive** morph into the SLO Lead snapshot (it has no Level param), preferred over a hard on/off |
 | Control B (EX2 #1 toe switch) | `Tycoctavia Fuzz` toggle |
 | Control C (EX2 #2 pedal) | Free |
 | Control D (EX2 #2 toe switch) | `Deranged Master` toggle |

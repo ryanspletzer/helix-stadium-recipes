@@ -25,8 +25,10 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 - **Vintage one-knob mod models** (Phase 90, MXR Flanger, etc.) read their sweep knob on a **0.0–10.0**
   scale mirroring the original pedal — *not* Hz — despite the manual's generic Rate=Hz-or-note table.
   Exception found so far: the Legacy `Dual Phaser`'s **Speed** *is* in Hz (0.0–15.0).
-- **Amp param sets vary per model** — EQ knobs are 0.0–10.0 and Level is dB, but the presence of
-  Bias/Bias X/Hum, channel-dependent Drive splits, Sag/Ripple selectors, etc. differs; verify per amp.
+- **Amp param sets vary per model — and by modeling era.** EQ knobs are 0.0–10.0 everywhere, but the
+  Agoura pattern (`Brit Plexi`: **Level in dB**, **Sag/Ripple as Stock selectors**, no Bias) differs from
+  the HX-era pattern (`Das Benzin Mega`: **Level as a 0–10 knob**, **Sag/Ripple/Bias/Bias X as 0–10
+  knobs**). Verify per amp; don't carry one pattern to the other.
 - Delay **Headroom** (dB): positive cleans up the grit a delay picks up after a high-gain amp; negative
   adds grit.
 
@@ -35,6 +37,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
 | `Brit Plexi` (Agoura) | **Channel** Normal/Bright/Jumped; **Drive** 0–10 (Jumped splits into **Normal Drive** + **Bright Drive**; Normal/Bright show one Drive); **Bass/Mid/Treble/Presence/Master** 0–10; **Level** dB; **Sag**, **Ripple** selectors (default **Stock**); **Z PrePost** 0–10; **Hype** Off/value. No Bias / Bias X / Hum. | ✅ |
+| `Das Benzin Mega` (HX-era) | **Drive / Bass / Mid / Treble / Presence / Master** 0–10; **Level** 0.0–10.0 (a knob — **not dB**, unlike Agoura amps); **Deep**, **Sag**, **Ripple**, **Bias**, **Bias X** all 0.0–10.0 knobs (no Stock selectors). Hum not observed — confirm whether present. | ✅ |
 | Input 1 block gate | **Inst 1 Gate** On/Off; **Threshold** dB; **Decay** ms (0–1000) | ✅ |
 
 ## Cab block
@@ -84,9 +87,9 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 Models currently used in recipes with "(confirm labels on unit)" — promote each to a table above once
 dialed in:
 
-- **Amps:** `Das Benzin Mega`, `Das Benzin Lead`, `Solid 100`, `Who Watt 103`, `Essex TB30CC`,
-  `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from the Agoura pattern),
-  `US Tweedman`.
+- **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify), `Solid 100`,
+  `Who Watt 103`, `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from
+  the Agoura pattern), `US Tweedman`.
 - **Drives:** `Deranged Master`, `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, `Top Secret OD`,
   `Pocket Fuzz`, `Deluxe Comp`.
 - **Modulation:** `60s Bias Trem`, `Optical Trem`.

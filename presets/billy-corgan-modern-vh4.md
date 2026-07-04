@@ -56,7 +56,7 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Boost | `Deranged Master` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in — upper-mid cut for riffs |
 | 2 | Fuzz | `Jumbo Fuzz` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in |
-| 3 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level 0.0 dB (unity), Sag/Ripple Stock | 1A | mid-forward, not scooped — modern Corgan is mid-present, not *Siamese*-scooped |
+| 3 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level ~5.0 (0–10 knob — set for unity), Deep 5.0, Sag 5.0, Ripple 5.0, Bias 5.0, Bias X 5.0 | 1A | mid-forward, not scooped — modern Corgan is mid-present, not *Siamese*-scooped; Deep toward 7 for more low-end heft, Sag down for tighter chugs |
 | 4 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | his actual live cab — Marshall 1960A, Celestion G12T-75; Helix Cab ON (FRFR); flip Angle to 45° before lowering High Cut if the high gain reads fizzy |
 | 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 6 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
@@ -64,8 +64,10 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 
 ### A note on units (so they match the Helix UI)
 
-- Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; amp **Level** is **dB**; **Sag/Ripple** are
-  selectors defaulting to **Stock**.
+- `Das Benzin Mega` (HX-era, **confirmed** — `../docs/model-parameters.md`): **Drive/Bass/Mid/Treble/
+  Presence/Master** plus **Level, Deep, Sag, Ripple, Bias, Bias X** are all **0.0–10.0** knobs — unlike
+  the Agoura amps, **Level is not dB** and Sag/Ripple are knobs, not Stock selectors. The 5.0 values above
+  are neutral starting points — confirm the model's actual defaults on the unit.
 - The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** — a different scale
   from the reverb's Decay.
 - Delay **Time** is **ms** (or note values via the tap-tempo icon); **Feedback** and **Mix** are **%**;
@@ -92,7 +94,7 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 | Grace Rhythm | Amp only — `Deranged Master`, `Jumbo Fuzz`, `Script Mod Phase` all OFF; delay/reverb Mix at base |
 | Beano Cut | `Deranged Master` ON — upper-mid bite for riffs that must cut through a dense mix |
 | Fuzz Wall | `Jumbo Fuzz` ON; delay **Mix** up to ~18% for a wash under the fuzz |
-| Phase Lead | `Script Mod Phase` ON; amp **Level +2.0 dB** (snapshot value) and delay/reverb **Mix** up — a lead-lift snapshot with no separate boost block spent |
+| Phase Lead | `Script Mod Phase` ON; amp **Level** up ~+1.0 on its 0–10 knob (snapshot value) and delay/reverb **Mix** up — a lead-lift snapshot with no separate boost block spent |
 
 ## Controllers / expression
 

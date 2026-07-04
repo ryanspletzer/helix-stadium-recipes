@@ -69,7 +69,7 @@ slot. (Corgan ran a Boss NS-2 live for exactly this.)
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Pitch | `Pitch Wham` | Position → EXP 1 (auto-assign; heel = unity), Mix 100%; off by default | 1A | DigiTech Whammy — "Zero" octave-up, "Bodies" breakdown; bypass lands on the onboard toe switch |
 | 2 | Compressor | `Deluxe Comp` | moderate ratio/sustain, makeup to unity (confirm labels on unit) | 1A | **Alesis 3630 stand-in — always on**; squashes the path to "drive" the amp like the rack |
-| 3 | Octave Fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Fender Blender splat for the "Bullet" ~2:30 key change |
+| 3 | Octave Fuzz | `Tycoctavia Fuzz` | Fuzz 7.5, Level 5.5 (both 0–10, confirmed — the model's only two knobs); off by default | 1A | Fender Blender splat for the "Bullet" ~2:30 key change |
 | 4 | Amp (dirty) | `Brit 2203MV` | Drive 7.5, Bass 6.5, Mid 3.5, Treble 6.5, Presence 5.5, Master 8.0, Level to unity; Sag/Ripple Stock | 1A | JMP-1/Mesa "rack" character — scooped, square-ish, KT88 grip |
 | 5 | Cab (dirty) | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 1A | the "Mars" 4x12, Celestion 75s; Helix cab ON (FRFR) |
 | 6 | Amp (clean) | `Essex TB30CC` | Drive ~3.5, Bass 5.0, Treble 6.0, Cut 4.0, Master 7.0 (confirm labels on unit) | 2A | 1964 Vox AC30 **Top Boost** — "Tonight, Tonight" / "By Starlight" |

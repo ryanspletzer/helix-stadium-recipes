@@ -60,6 +60,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 | `Minotaur` | Exactly three knobs, all 0–10: **Gain**, **Tone**, **Level**. No Mix, no dB output — Level is the 0–10 output. | ✅ |
 | `Triangle Fuzz` | **Sustain / Tone / Level**, all 0–10 (Tone is a scoop control — lower = darker/thicker) | ✅ |
 | `Jumbo Fuzz` (Legacy) | **Drive / Bass / Mid / Treble / Output**, all **0–100%** — note **Output**, not Level, and percent, not 0–10. The Mid knob is a Line 6 addition (real Tone Benders have none). Legacy models aren't uniform: `Dual Phaser` (also Legacy) has Level in dB. | ✅ |
+| `Tycoctavia Fuzz` | Exactly two knobs, both 0.0–10.0: **Fuzz**, **Level** — mirrors the real Octavia's two-knob panel. No Tone/Filter (an earlier guess), no Mix, no dB output. | ✅ |
 | Other Big Muff models (`Bighorn Fuzz`, `Dark Dove Fuzz`) | Expect Sustain/Tone/Level like `Triangle Fuzz`, but not yet verified per model | 🟡 |
 
 ## Modulation
@@ -92,6 +93,6 @@ dialed in:
 - **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify), `Solid 100`,
   `Who Watt 103`, `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from
   the Agoura pattern), `US Tweedman`.
-- **Drives:** `Kinky Boost`, `Tycoctavia Fuzz`, `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
+- **Drives:** `Kinky Boost`, `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
 - **Modulation:** `60s Bias Trem`, `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).

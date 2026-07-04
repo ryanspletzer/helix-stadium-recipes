@@ -1,0 +1,140 @@
+---
+name: Corgan Modern SLO
+artist: Billy Corgan (Smashing Pumpkins)
+songs:
+  - Representative modern-era lead work (no documented per-song SLO-100 use)
+genre: alt rock
+amp: Solid 100
+cab: 4x12 1960 T75
+based_on: Soldano SLO-100 (Agoura Normal/Overdrive channels) — a speculative "what if" lead voice, not a
+  documented rack module
+dsp_paths: 1
+snapshots:
+  - SLO Crunch
+  - SLO Rhythm+
+  - SLO Lead
+  - Octavia Solo
+powercab_mode: frfr
+powercab_preset: "Flat (FRFR)"
+helix_cab: on
+status: draft
+tags:
+  - billy-corgan
+  - smashing-pumpkins
+  - modern-era
+  - speculative
+---
+
+# Corgan Modern SLO
+
+The **speculative "what if" lead voice** of the modern-era set.
+
+> [!NOTE]
+> **Provenance callout — read this before dialing.**
+> The Soldano SLO-100 is **not confirmed** in any documented modern-era Corgan rig.
+> The 2022 Premier Guitar Rig Rundown's eight rack preamp modules (Diezel VH4, Reeves Custom Jimmy, '69
+> Marshall Super Tremolo, '60s Selmer, "Soul" Marshall 2203, Marshall 1959RR Super Lead, VamPower w/ fuzz
+> mod) **don't include an SLO-100** in any form.
+> This preset surfaced from the tone-research conversation behind this recipe set, not from a rig
+> rundown, and fits the rack's "hot-rodded Marshall lead lane" archetype by inference only.
+> Treat it as the set's imagined lead voice, not a reproduction of anything Corgan is documented playing.
+
+## Signal chain
+
+Single path (1A).
+
+Pre-amp boosts/fuzz sit in front of the amp; time-based effects sit after Amp+Cab to simulate
+effects-loop placement entirely inside the unit (`../docs/signal-chain-conventions.md`).
+The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms), not a chain block.
+
+| # | Block | Model | Key params (Helix units) | Path | Notes |
+|---|-------|-------|--------------------------|------|-------|
+| 1 | Boost | `Deranged Master` | to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in |
+| 2 | Octave fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Octavian stand-in — lead octave splat |
+| 3 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger lead-boost stand-in |
+| 4 | Amp | `Solid 100` | **Channel** Normal (crunch) or Overdrive (lead) — snapshot-switched; Normal Drive 4.5 / Overdrive Drive 6.0; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level 0.0 dB (unity) | 1A | Agoura SLO-100 |
+| 5 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 1A | same mic/settings as `billy-corgan-modern-vh4.md` for rig consistency; see cab alternative below |
+| 6 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100% (confirm labels on unit); off by default | 1A | MXR Phase 90 stand-in |
+| 7 | Delay | `Transistor Tape` | Time 1/4 note, Feedback 20%, Mix 14%, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
+| 8 | Reverb | `Dynamic Plate` | Decay ~2.2 sec, Predelay ~15 ms, Mix ~12% | 1A | unconfirmed estimate — reverb isn't documented in his rig |
+
+**Cab alternative:** `4x12 SoloLead EM` (the matching Soldano cab, Eminence 12-5875) is the period-correct
+partner for the SLO-100 if you'd rather voice this preset on its own terms instead of matching the rest of
+the rack's Celestion-loaded 4x12s.
+
+### A note on units (so they match the Helix UI)
+
+- Amp **EQ knobs** are **0.0–10.0**; amp **Level** is **dB**; **Sag/Ripple** default to **Stock** (not
+  swept here).
+- `Solid 100`'s **Channel** selector (Normal/Overdrive) is snapshot-controllable, same as the amp Channel
+  param on other Agoura models in this set.
+- The **Input-block gate**'s **Threshold** is **dB**, **Decay** is **ms (0–1000)**.
+- Delay **Time** is **ms** (or note values); **Feedback**/**Mix** are **%**; **Headroom** is **dB**.
+- Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
+- Mod **Rate/Speed** read on a **0–10** scale unless noted otherwise.
+- `Deranged Master`, `Tycoctavia Fuzz`, `Kinky Boost`, and `Script Mod Phase` labels are **not yet verified
+  on this unit** — confirm before treating any value above as final.
+
+## Snapshots
+
+> [!TIP]
+> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
+> snapshot-controlled automatically, but **parameter values are not**.
+> Enable **Snapshot Control** on the amp **Channel** and **Drive**, and on the delay/reverb **Mix** — all
+> three differ per snapshot below. Enable it by **press-and-turning** the parameter's knob, or tap the
+> parameter → **Snapshot Ctrl** ON; a controlled value shows **white / in brackets** `[ ]`. Keep **Discard
+> Edits OFF** and save the preset once when done.
+
+| Snapshot | What changes |
+|----------|--------------|
+| SLO Crunch | **Channel** Normal; all pedals OFF — SLO-100 clean/crunch edge |
+| SLO Rhythm+ | **Channel** Normal; `Deranged Master` ON — pushed rhythm |
+| SLO Lead | **Channel** Overdrive; `Kinky Boost` ON; delay/reverb **Mix** up — the lead lane |
+| Octavia Solo | **Channel** Overdrive; `Tycoctavia Fuzz` ON; `Script Mod Phase` ON — octave-splat solo color |
+
+## Controllers / expression
+
+| Controller | Assignment |
+|------------|------------|
+| EXP 1 | Volume (post-chain) for swells and cleanup between snapshots |
+| EXP 2 | Unassigned — a reasonable home for a `Kinky Boost` level morph into the SLO Lead snapshot if preferred over a hard on/off |
+| FX Loop slot | Not used (all-internal rig) |
+
+## Footswitch labels (Stomp mode)
+
+LED colors approximate each real pedal's enclosure — the closest swatch in the Helix palette, not a claim
+of exact enclosure color.
+
+| Assign to | Block | Label (real pedal) | Scribble / short | LED color (approximate) |
+|-----------|-------|---------------------|-------------------|--------------------------|
+| Stomp 1 | `Deranged Master` | Analog Man Beano Boost | BEANO | **Amber** |
+| Stomp 2 | `Tycoctavia Fuzz` | Chicago Iron Octavian | OCTAVIAN | **Turquoise** |
+| Stomp 3 | `Kinky Boost` | Guitar Tone Company Bloody Finger | BLDY FNGR | **Red** |
+| Stomp 4 | `Script Mod Phase` | MXR Phase 90 | PHASE 90 | **Amber** |
+
+- `Dynamic Plate` stays always-on — no Stomp.
+
+## Dial-in notes
+
+- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear — the Fender BC
+  signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
+  With true single-coils instead, add ~1.0 to amp **Drive** or lean harder on `Deranged Master`'s treble
+  boost.
+- Because the SLO-100 isn't documented in his modern rig, dial this one **by ear against the SLO-Lead
+  archetype** (tight low end, aggressive upper-mid presence, singing sustain on Overdrive) rather than
+  trying to match a specific recording — there isn't one to match.
+- `Tycoctavia Fuzz` before the amp is deliberately extreme — it's a "break glass in case of solo" splat
+  color, not a rhythm tone; keep it off outside the Octavia Solo snapshot.
+
+## Powercab setup
+
+- **Mode:** **Flat (FRFR)**.
+- **Powercab preset to select:** Flat (FRFR).
+- **Helix Cab block:** **ON** — required for FRFR; never double-cab.
+
+## References / sources
+
+- [Rig Rundown: Smashing Pumpkins / Billy Corgan — Premier Guitar](https://www.premierguitar.com/gear/rig-rundown-smashing-pumpkins-billy-corgan)
+- [Rig Rundown: The Smashing Pumpkins — Mixdown Magazine](https://mixdownmag.com.au/features/rig-rundown-the-smashing-pumpkins/)
+- [Reverend Billy Corgan Z-One — Premier Guitar](https://www.premierguitar.com/news/reverend-billy-corgan-z-one)
+- [Railhammer Humcutter — Billy Corgan Signature Z-One Bridge](https://railhammer.com/products/humcutter/billy-corgan-signature-z-one-bridge/)

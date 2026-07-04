@@ -1,0 +1,149 @@
+---
+name: Corgan Modern VH4
+artist: Billy Corgan (Smashing Pumpkins)
+songs:
+  - Solara (2018)
+  - Wyttch (Cyr, 2020)
+  - Beguiled (ATUM, 2023)
+genre: alt rock
+amp: Das Benzin Mega
+cab: 4x12 1960 T75
+based_on: Diezel VH4 (Mega channel) rack module — his documented modern-rig high-gain workhorse, doubling
+  as the closest Stadium stand-in for the Carstens Grace signature head
+dsp_paths: 1
+snapshots:
+  - Grace Rhythm
+  - Beano Cut
+  - Fuzz Wall
+  - Phase Lead
+powercab_mode: frfr
+powercab_preset: "Flat (FRFR)"
+helix_cab: on
+status: draft
+tags:
+  - billy-corgan
+  - smashing-pumpkins
+  - modern-era
+  - high-gain
+---
+
+# Corgan Modern VH4
+
+The high-gain core of the modern-era set.
+Corgan's 2022 rack rundown documents a **Diezel VH4** module (Mega channel), used live since *Machina*,
+where it was blended in an isolated cabinet.
+It's also the closest Stadium stand-in for his current core high-gain amp, the **Carstens Grace** (a
+100W EL34 signature head with unusual note clarity for its gain level, launched to pedal form as the
+2026 **Laney Supergrace**) — no VH4-vs-Grace A/B exists, so treat the Mega channel here as covering both.
+Songs listed are **representative modern-era heavies**, not documented per-song rig notes.
+
+> [!NOTE]
+> `status: draft` — the amp/cab/pedal model names are verified against the local allowlist, but every
+> numeric value below is a starting-point estimate.
+> No knob settings for the rack VH4 or the Carstens Grace are published anywhere; dial to taste on the
+> unit and update this file with what you land on.
+
+## Signal chain
+
+Single path (1A).
+
+Pre-amp boosts sit in front of the amp; time-based effects sit after Amp+Cab to simulate effects-loop
+placement entirely inside the unit (`../docs/signal-chain-conventions.md`).
+The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms) rather than a chain
+block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-collie.md`.
+
+| # | Block | Model | Key params (Helix units) | Path | Notes |
+|---|-------|-------|--------------------------|------|-------|
+| 1 | Boost | `Deranged Master` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in — upper-mid cut for riffs |
+| 2 | Fuzz | `Jumbo Fuzz` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in |
+| 3 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level 0.0 dB (unity), Sag/Ripple Stock | 1A | mid-forward, not scooped — modern Corgan is mid-present, not *Siamese*-scooped |
+| 4 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 1A | his actual live cab — Marshall 1960A, Celestion G12T-75; Helix Cab ON (FRFR) |
+| 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100% (confirm labels on unit); off by default | 1A | MXR Phase 90 stand-in |
+| 6 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
+| 7 | Reverb | `Dynamic Plate` | Decay ~1.8 sec, Predelay ~15 ms, Mix ~10% | 1A | reverb is **not documented** in his rig — treat as an unconfirmed estimate, not a real signal-path fact |
+
+### A note on units (so they match the Helix UI)
+
+- Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; amp **Level** is **dB**; **Sag/Ripple** are
+  selectors defaulting to **Stock**.
+- The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** — a different scale
+  from the reverb's Decay.
+- Delay **Time** is **ms** (or note values via the tap-tempo icon); **Feedback** and **Mix** are **%**;
+  **Headroom** is **dB**.
+- Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
+- Mod **Rate/Speed** knobs read on a **0–10** scale unless the model's manual entry says otherwise.
+- `Deranged Master`, `Jumbo Fuzz`, and `Script Mod Phase` have exact control labels **not yet verified on
+  this unit** — confirm on the unit before treating any label above as final.
+
+## Snapshots
+
+> [!TIP]
+> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
+> snapshot-controlled automatically, but **parameter values are not** — a value edited in one snapshot
+> changes in all of them by default. Before dialing, enable **Snapshot Control** on the amp **Level** and
+> the delay/reverb **Mix** (both differ per snapshot below). Enable it by **press-and-turning** the
+> parameter's knob, or tap the parameter → **Snapshot Ctrl** ON; a controlled value shows **white / in
+> brackets** `[ ]`. Keep **Discard Edits OFF** and **save the preset once** when done.
+
+| Snapshot | What changes |
+|----------|--------------|
+| Grace Rhythm | Amp only — `Deranged Master`, `Jumbo Fuzz`, `Script Mod Phase` all OFF; delay/reverb Mix at base |
+| Beano Cut | `Deranged Master` ON — upper-mid bite for riffs that must cut through a dense mix |
+| Fuzz Wall | `Jumbo Fuzz` ON; delay **Mix** up to ~18% for a wash under the fuzz |
+| Phase Lead | `Script Mod Phase` ON; amp **Level +2.0 dB** (snapshot value) and delay/reverb **Mix** up — a lead-lift snapshot with no separate boost block spent |
+
+## Controllers / expression
+
+| Controller | Assignment |
+|------------|------------|
+| EXP 1 | Volume (post-chain) for swells and cleanup between snapshots |
+| EXP 2 | Unassigned — a reasonable home for a continuous amp-Level or delay-Mix morph into the Phase Lead snapshot if you'd rather ride it by foot |
+| FX Loop slot | Not used (all-internal rig) |
+
+## Footswitch labels (Stomp mode)
+
+LED colors approximate each real pedal's enclosure — they are not exact enclosure-color matches, just the
+closest swatch in the Helix palette (White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark
+Blue, Purple, Pink, Off).
+
+| Assign to | Block | Label (real pedal) | Scribble / short | LED color (approximate) |
+|-----------|-------|---------------------|-------------------|--------------------------|
+| Stomp 1 | `Deranged Master` | Analog Man Beano Boost | BEANO | **Amber** |
+| Stomp 2 | `Jumbo Fuzz` | Minotaur Sonic Terrors Evil Eye MkIII | EVIL EYE | **Red** |
+| Stomp 3 | `Script Mod Phase` | MXR Phase 90 | PHASE 90 | **Amber/Orange** |
+| Stomp 4 | `Transistor Tape` | Skreddy / Strymon El Capistan tape delay | TAPE ECHO | **Green** |
+
+- `Dynamic Plate` stays always-on — no Stomp.
+
+## Dial-in notes
+
+- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear — the Fender BC
+  signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
+  With true single-coils instead, add ~1.0 to amp **Drive** or lean harder on `Deranged Master`'s treble
+  boost to get back into this amp's intended voicing.
+- For the VH4's **Lead** channel voice (rather than Mega), swap the amp block to `Das Benzin Lead` — a
+  separate model in the catalog. This preset doesn't add a second amp block for it; swap it in when you
+  want that channel's voicing instead of stacking a lead lane on top.
+- Mega channel is dense and high-gain with unusual note clarity for the gain on tap — keep Mid above 6.0 so
+  it reads mid-forward rather than scooped; this is deliberately **not** the *Siamese Dream* Muff-wall
+  sound.
+- The gate is set lighter than a full-mute noise gate — enough to tighten the high-gain front end without
+  choking sustain on long lead notes.
+
+## Powercab setup
+
+- **Mode:** **Flat (FRFR)**.
+- **Powercab preset to select:** Flat (FRFR).
+- **Helix Cab block:** **ON** — required for FRFR; never double-cab.
+
+## References / sources
+
+- [Rig Rundown: Smashing Pumpkins / Billy Corgan — Premier Guitar](https://www.premierguitar.com/gear/rig-rundown-smashing-pumpkins-billy-corgan)
+- [Rig Rundown: The Smashing Pumpkins — Mixdown Magazine](https://mixdownmag.com.au/features/rig-rundown-the-smashing-pumpkins/)
+- [Smashing Pumpkins' Billy Corgan Teams Up with Carstens Amplification — Guitar World](https://www.guitarworld.com/news/smashing-pumpkins-billy-corgan-teams-up-with-carstens-amplification-for-game-changer-signature-amp)
+- [Brian Carstens on the Billy Corgan Signature Amp — Guitar World](https://www.guitarworld.com/gear/amps/brian-carstens-billy-corgan-interview)
+- [Laney's Billy Corgan Supergrace Pedal — Guitar.com](https://guitar.com/news/gear-news/laney-billy-corgan-supergrace-pedal/)
+- [Laney Billy Corgan Supergrace — Guitar World](https://www.guitarworld.com/gear/amps/laney-billy-corgan-supergrace)
+- [The Story of Billy Corgan's Laney Supergrace LoudPedal — Laney](https://www.laney.co.uk/blog/the-story-of-billy-corgans-laney-supergrace-loudpedal/)
+- [Reverend Billy Corgan Z-One — Premier Guitar](https://www.premierguitar.com/news/reverend-billy-corgan-z-one)
+- [Railhammer Humcutter — Billy Corgan Signature Z-One Bridge](https://railhammer.com/products/humcutter/billy-corgan-signature-z-one-bridge/)

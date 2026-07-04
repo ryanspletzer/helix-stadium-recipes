@@ -66,7 +66,7 @@ preset **must** be FRFR — both Helix Cab blocks stay ON.
 | 1 | Boost | `Deranged Master` | Drive 3.0, Bass 3.5, Treble 6.0, Level +2.0 dB; off by default | pre-split | Beano Boost stand-in; shared by both paths for the crunch snapshots — gentler than the high-gain presets' setting |
 | 2 | Amp | `Brit Plexi` | **Channel** Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level 0.0 dB (unity) | 1A | Agoura Super Lead 100 — the closest real thing the Super Tremolo's non-trem side clones |
 | 3 | Cab | `4x12 Greenback 25` | Mic `121 Ribbon`, Position Cap Edge, Angle 0°, Distance ~3.0 in, Low Cut 90 Hz, High Cut 9.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | period-correct '69 basketweave G12M-25; see cab alternative below |
-| 4 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit) | 1A | post-cab — supplies the tremolo channel the `Brit Plexi` model itself doesn't have; Vox AC-15-style valve-bias throb is the closest available circuit; `Optical Trem` is the smoother alternative |
+| 4 | Tremolo | `60s Bias Trem` | Speed 3.0, Intensity 5.5, Mode Tremolo (confirm spelling — may read "Tremolog"), Level 0.0 dB | 1A | post-cab — supplies the tremolo channel the `Brit Plexi` model itself doesn't have; Vox AC-15-style valve-bias throb is the closest available circuit; `Optical Trem` is the smoother alternative |
 | 5 | Amp | `Essex TB30CC` | **Channel** Normal, Drive 3.5, Bass 5.0, Treble 5.5, Master 7.0 (confirm labels on unit) | 2A | Agoura Vox AC-30CC — closest British-EL84-family voice to the undocumented Selmer |
 | 6 | Cab | `2x12 Silver Bell` | Mic `121 Ribbon`, Position Cap Edge, Angle 0°, Distance ~3.0 in, Low Cut 90 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 2A | AC30-family Silver Bell cab |
 | 7 | Delay | `Transistor Tape` | Time 1/4 note, Feedback 16%, Mix 12%, Headroom +2.0 dB, Trails Off | Mix | shared, post-merge |
@@ -89,8 +89,10 @@ with the other three modern-era presets in this set, at the cost of period accur
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
 - `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
   **Level** dB (-60.0 to +6.0).
-- `Essex TB30CC` and `60s Bias Trem` labels are **not yet verified on this unit** — confirm before
-  treating those values as final.
+- `60s Bias Trem` is **confirmed** (`../docs/model-parameters.md`): **Speed** and **Intensity** 0–10,
+  **Mode** Tremolo/Vibrato selector, **Level** dB (-60.0 to +6.0).
+- `Essex TB30CC` labels are **not yet verified on this unit** — confirm before treating those values as
+  final.
 
 ## Snapshots
 

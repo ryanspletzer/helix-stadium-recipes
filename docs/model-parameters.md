@@ -69,6 +69,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
 | `Script Mod Phase` | **Rate** 0–10; **Mix** %; **Level** dB (-60.0 to +6.0). **No Headroom param.** | ✅ |
+| `60s Bias Trem` | **Speed** 0.0–10.0; **Intensity** 0.0–10.0 (not "Depth"); **Mode** selector — reported as "Tremolog"/Vibrato, confirm exact spelling of the first option (likely Tremolo; mirrors the AC-15's vib/trem switch); **Level** dB (-60.0 to +6.0). | ✅ |
 | `Gray Flanger` | **Rate / Width / Manual / Regen** 0–10; **Mix** %; **Level**, **Headroom** dB; **Low/High Cut** Hz | ✅ |
 | `Courtesan Flange` | **Rate / Range / Color** 0–10 (Color = Filter-Matrix intensity); **Freeze LFO** Off/On (On = static cocked-flange); **Mix** % (deepest flange ≈ 50%; → 100% thins toward vibrato); **Level** dB (-60.0 to +6.0); **Headroom** dB | ✅ |
 | `Dual Phaser` (Legacy) | **Speed** Hz (0.0–15.0 — *not* 0–10); **Depth / Feedback / Mix** %; **LFO Shape** Sine/Square; **Level** dB (-60.0 to +6.0) | ✅ |
@@ -95,6 +96,6 @@ dialed in:
   `Who Watt 103`, `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from
   the Agoura pattern), `US Tweedman`.
 - **Drives:** `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
-- **Modulation:** `60s Bias Trem`, `Optical Trem`.
+- **Modulation:** `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).
 - **Volume/Pan:** `Volume` (Position confirmed to auto-assign to EXP 2; remaining params unverified).

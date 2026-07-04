@@ -148,6 +148,26 @@ section above.
 - The Powercab speaker model is shared across all snapshots in a preset (it's set on the cab, not in the
   preset), so pick one speaker model that flatters both the clean and the dirty snapshots.
 
+## Output-level normalization (Powercab headroom)
+
+The Powercab's **Signal LEDs are the meter**: green = healthy, amber = the speaker-emulation sweet spot,
+**red = clipping** — and per the Pilot's Guide the fix for red is turning down **the source** (the Helix
+preset), not the Powercab VOLUME knob (see [`powercab-212-plus.md`](powercab-212-plus.md)).
+
+- **Normalize with the amp block's Level** — it's a tone-neutral output trim.
+  Never level-match with **Master** (power-amp saturation is tone) or with the Powercab knob (global).
+- **Procedure:** set the Powercab to gig volume; dial the reference — the VH4 preset's "Grace Rhythm"
+  snapshot — so peaks stay green/amber; then A/B every other amp lane and every preset's core rhythm
+  snapshot against it, trimming each amp's Level until perceived loudness matches.
+- **Leave boost headroom:** lead/boost snapshots ride +2–5 dB above rhythm,
+  so the rhythm level must sit far enough below red that a boost doesn't clip.
+- **Starting trims** (adjust by ear from here): hot-Master Agoura amps need big cuts —
+  `Solid 100` (Master 6.5) ≈ **-12.0 dB**, `Who Watt 103` (Master 8.0) ≈ **-10.0 dB**;
+  moderate-Master Agoura amps ≈ **-4.0 dB**;
+  HX-era amps trim on their 0–10 Level knob by ear (`Das Benzin Mega` ≈ **4.5**).
+- Observed data point (2026-07): `Solid 100` at Master 6.5 / Level 0.0 dB **clips the Powercab 212
+  Plus** — hence the -12 dB starting trim.
+
 ## Output / monitoring (Powercab 212 Plus)
 
 Every recipe declares how it is monitored, because it changes the Helix Cab block:

@@ -111,7 +111,7 @@ shared Cab block, without prescribing a blend ratio here.
 | 3 | Octave fuzz | `Tycoctavia Fuzz` | Fuzz 7.0, Level 5.5 (both 0–10 — the model's only two knobs); off by default | 1A | Octavian stand-in — layers onto any snapshot as a Stomp |
 | 4 | Boost | `Kinky Boost` | Drive 4.0, Boost On, Bright Off; off by default | 1A | Bloody Finger stand-in — snapshot-controlled (SLO Lead); no Level param — the push is all Drive |
 | 5 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level ~5.0 (0–10 knob — snapshot-controlled for lane level-matching; **not dB** on this model), Deep 5.0, Sag 5.0, Ripple 5.0, Bias 5.0, Bias X 5.0 | 1A | Diezel VH4 Mega channel — high-gain core (Grace Rhythm, Fuzz Wall) |
-| 6 | Amp | `Solid 100` | **Channel** Normal (crunch, Drive 4.5) / Overdrive (lead, Drive 6.0), snapshot-switched; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5 | 1A | Soldano SLO-100 — SLO Crunch, SLO Lead |
+| 6 | Amp | `Solid 100` | **Channel** Normal (crunch, Drive 4.5) / Overdrive (lead, Drive 6.0), snapshot-switched; **Normal Mode** Crunch, **Normal Bright** Off; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level 0.0 dB; Sag Stock, Ripple Stock; Z PrePost/Hype at factory default | 1A | Soldano SLO-100 — SLO Crunch, SLO Lead; Normal Mode Clean = the SLO's famous clean if you want to trade a snapshot for it |
 | — | Output | Path 1 → **Path 2A** | serial-contiguous routing | 1A | see Routing above |
 | 7 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5 (Power Clean snapshot drops Drive to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0 | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
 | 8 | Amp | `Brit Plexi` | Channel Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0 | 2A | Marshall Super Lead 100 — Plexi Clean, Super Trem |
@@ -130,6 +130,9 @@ shared Cab block, without prescribing a blend ratio here.
 - Exception (**confirmed** — `../docs/model-parameters.md`): `Das Benzin Mega` is HX-era, so its
   **Level, Deep, Sag, Ripple, Bias, Bias X** are all **0.0–10.0 knobs** — Level is **not** dB. Mind this
   when level-matching the four lanes: three lanes trim in dB, this one on a 0–10 knob.
+- `Solid 100` is **confirmed** (`../docs/model-parameters.md`): adds **Normal Mode** Clean/Crunch and
+  **Normal Bright** Off/On on the Normal channel; **Level** dB (-60.0 to +6.0); Sag/Ripple **Stock
+  ±10.0**; Z PrePost and Hype 0–10.
 - The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** — a different scale
   from the reverb's Decay.
 - Delay **Time** is **ms** (or note values via the tap-tempo icon); **Feedback** and **Mix** are **%**;

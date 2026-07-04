@@ -52,7 +52,7 @@ The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms)
 | 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in; keep Bass low for the Rangemaster voice |
 | 2 | Octave fuzz | `Tycoctavia Fuzz` | Fuzz 7.0, Level 5.5 (both 0–10 — the model's only two knobs); off by default | 1A | Octavian stand-in — lead octave splat |
 | 3 | Boost | `Kinky Boost` | Drive 4.0, Boost On, Bright Off; off by default | 1A | Bloody Finger lead-boost stand-in; no Level param — the push is all Drive; Bright On only with darker guitars |
-| 4 | Amp | `Solid 100` | **Channel** Normal (crunch) or Overdrive (lead) — snapshot-switched; Normal Drive 4.5 / Overdrive Drive 6.0; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level 0.0 dB (unity) | 1A | Agoura SLO-100 |
+| 4 | Amp | `Solid 100` | **Channel** Normal (crunch) or Overdrive (lead) — snapshot-switched; **Normal Mode** Crunch, **Normal Bright** Off; Normal Drive 4.5 / Overdrive Drive 6.0; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level 0.0 dB; Sag Stock, Ripple Stock; Z PrePost/Hype at factory default (note the values on the unit) | 1A | Agoura SLO-100; **Normal Mode Clean** is the SLO's famous clean — worth a snapshot variant |
 | 5 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | same mic/settings as `billy-corgan-modern-vh4.md` for rig consistency; see cab alternative below; Angle 45° if the Overdrive channel reads fizzy |
 | 6 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 7 | Delay | `Transistor Tape` | Time 350 ms, Feedback 20%, Wow/Flutter 3.0, Mix 14%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; fixed ms so repeats don't depend on preset/global BPM — flip to 1/4 + tap for tempo-synced songs |
@@ -64,10 +64,9 @@ the rack's Celestion-loaded 4x12s.
 
 ### A note on units (so they match the Helix UI)
 
-- Amp **EQ knobs** are **0.0–10.0**; amp **Level** is **dB**; **Sag/Ripple** default to **Stock** (not
-  swept here).
-- `Solid 100`'s **Channel** selector (Normal/Overdrive) is snapshot-controllable, same as the amp Channel
-  param on other Agoura models in this set.
+- `Solid 100` is **confirmed** (`../docs/model-parameters.md`): Channel Normal/Overdrive, **Normal Mode**
+  Clean/Crunch, **Normal Bright** Off/On, EQ/Drive/Master 0–10, **Level** dB (-60.0 to +6.0), Sag/Ripple
+  **Stock ±10.0**, Z PrePost and Hype 0–10. Channel and Normal Mode are snapshot-controllable.
 - The **Input-block gate**'s **Threshold** is **dB**, **Decay** is **ms (0–1000)**.
 - Delay **Time** is **ms** (or note values); **Feedback**/**Mix** are **%**; **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.

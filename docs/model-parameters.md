@@ -38,6 +38,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 |-------|--------------------|--------|
 | `Brit Plexi` (Agoura) | **Channel** Normal/Bright/Jumped; **Drive** 0–10 (Jumped splits into **Normal Drive** + **Bright Drive**; Normal/Bright show one Drive); **Bass/Mid/Treble/Presence/Master** 0–10; **Level** dB; **Sag**, **Ripple** selectors (default **Stock**); **Z PrePost** 0–10; **Hype** Off/value. No Bias / Bias X / Hum. | ✅ |
 | `Das Benzin Mega` (HX-era) | **Drive / Bass / Mid / Treble / Presence / Master** 0–10; **Level** 0.0–10.0 (a knob — **not dB**, unlike Agoura amps); **Deep**, **Sag**, **Ripple**, **Bias**, **Bias X** all 0.0–10.0 knobs (no Stock selectors). Hum not observed — confirm whether present. | ✅ |
+| `Solid 100` (Agoura) | **Channel** Normal/Overdrive; **Normal Mode** Clean/Crunch (the SLO's Normal-channel clean/crunch switch); **Normal Bright** Off/On; **Drive / Bass / Mid / Treble / Presence / Master** 0–10; **Level** dB (-60.0 to +6.0); **Sag**, **Ripple** — **Stock ±10.0** (clarifies the "Stock selector" pattern: Stock is the center of an adjustable range); **Z PrePost** 0–10; **Hype** 0–10. | ✅ |
 | Input 1 block gate | **Inst 1 Gate** On/Off; **Threshold** dB; **Decay** ms (0–1000) | ✅ |
 
 ## Cab block
@@ -92,7 +93,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 Models currently used in recipes with "(confirm labels on unit)" — promote each to a table above once
 dialed in:
 
-- **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify), `Solid 100`,
+- **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify),
   `Who Watt 103`, `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from
   the Agoura pattern), `US Tweedman`.
 - **Drives:** `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.

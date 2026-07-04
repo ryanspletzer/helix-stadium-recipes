@@ -31,6 +31,16 @@ or modulation in front for a specific vintage sound), and say why in the recipe'
 - Volume at the **very end** (after reverb) mutes trails too — useful only as a hard kill; prefer the
   pre-delay position for anything musical.
 
+### Delay Time: ms vs note values
+
+Recipes default to a **fixed ms** delay Time.
+Note values (1/4, dotted 1/8, …) resolve against the preset's stored tempo or the global BPM —
+a value nobody dialed deliberately — so the same recipe can produce different delays on different days,
+and a multi-song preset has no single correct BPM anyway.
+Slapback especially must never tempo-sync.
+Use note values only when a song-specific preset wants tempo-locked repeats,
+and then set or tap the tempo deliberately (press the Time knob to toggle ms ↔ note values).
+
 ## Pre-amp vs "in the loop" (the key idea)
 
 A real amp's effects loop sits **after the preamp** (where the gain/distortion is generated) and feeds

@@ -69,7 +69,7 @@ preset **must** be FRFR — both Helix Cab blocks stay ON.
 | 4 | Tremolo | `60s Bias Trem` | Speed 3.0, Intensity 5.5, Mode Tremolo (confirm spelling — may read "Tremolog"), Level 0.0 dB | 1A | post-cab — supplies the tremolo channel the `Brit Plexi` model itself doesn't have; Vox AC-15-style valve-bias throb is the closest available circuit; `Optical Trem` is the smoother alternative |
 | 5 | Amp | `Essex TB30CC` | **Channel** Normal, Drive 3.5, Bass 5.0, Treble 5.5, Master 7.0 (confirm labels on unit) | 2A | Agoura Vox AC-30CC — closest British-EL84-family voice to the undocumented Selmer |
 | 6 | Cab | `2x12 Silver Bell` | Mic `121 Ribbon`, Position Cap Edge, Angle 0°, Distance ~3.0 in, Low Cut 90 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 2A | AC30-family Silver Bell cab |
-| 7 | Delay | `Transistor Tape` | Time 1/4, Feedback 16%, Wow/Flutter 3.0, Mix 12%, Level 0.0 dB, Headroom +2.0 dB, Trails Off | Mix | shared, post-merge |
+| 7 | Delay | `Transistor Tape` | Time 380 ms, Feedback 16%, Wow/Flutter 3.0, Mix 12%, Level 0.0 dB, Headroom +2.0 dB, Trails Off | Mix | shared, post-merge; fixed ms so repeats don't depend on preset/global BPM — flip to note values + tap for tempo-synced songs |
 | 8 | Reverb | `Dynamic Plate` | Decay 2.4 sec, Predelay 15 ms, Damping 9.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 14%, Low Freq 100 Hz, Low Gain 0.0 dB, Low Cut 100 Hz, High Cut 10.0 kHz, Level 0.0 dB, Trails Off | Mix | shared, post-merge; unconfirmed estimate — reverb isn't documented in his rig |
 
 **Important — the `Brit Plexi` model has no tremolo of its own.** Its channels are Normal/Bright/Jumped,

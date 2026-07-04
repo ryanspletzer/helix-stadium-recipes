@@ -129,10 +129,17 @@ Input block to save a chain slot and a footswitch.
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-chain) for swells and clean-up |
-| EXP 2 | Unassigned — reserve (e.g. a `Pitch Wham` for divebombs) |
+| EXP 1 (onboard) | Free — adding a `Pitch Wham` for divebombs would auto-assign its Position here |
+| EXP 2 (onboard) | Volume (post-chain) for swells and clean-up (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Lead-lift morph (delay Mix) into "Siamese Lead" |
+| Control B (EX2 #1 toe switch) | `Triangle Fuzz` (Big Muff) toggle — the wall |
+| Control C (EX2 #2 pedal) | Free |
+| Control D (EX2 #2 toe switch) | Free |
 | Snapshots | Block bypasses + amp Level + reverb Mix per the table above |
 | FX Loop slot | Not used (all-internal rig) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 

@@ -67,7 +67,7 @@ slot. (Corgan ran a Boss NS-2 live for exactly this.)
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Pitch | `Pitch Wham` | Position → EXP 2 (heel = unity), Mix 100%; off by default | 1A | DigiTech Whammy — "Zero" octave-up, "Bodies" breakdown |
+| 1 | Pitch | `Pitch Wham` | Position → EXP 1 (auto-assign; heel = unity), Mix 100%; off by default | 1A | DigiTech Whammy — "Zero" octave-up, "Bodies" breakdown; bypass lands on the onboard toe switch |
 | 2 | Compressor | `Deluxe Comp` | moderate ratio/sustain, makeup to unity (confirm labels on unit) | 1A | **Alesis 3630 stand-in — always on**; squashes the path to "drive" the amp like the rack |
 | 3 | Octave Fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Fender Blender splat for the "Bullet" ~2:30 key change |
 | 4 | Amp (dirty) | `Brit 2203MV` | Drive 7.5, Bass 6.5, Mid 3.5, Treble 6.5, Presence 5.5, Master 8.0, Level to unity; Sag/Ripple Stock | 1A | JMP-1/Mesa "rack" character — scooped, square-ish, KT88 grip |
@@ -86,7 +86,8 @@ slot. (Corgan ran a Boss NS-2 live for exactly this.)
 - `Brit 2203MV` EQ knobs are **0.0–10.0**; **Level** is **dB**; **Sag/Ripple** are selectors defaulting to
   **Stock**. `Essex TB30CC` (Top Boost) labels (Drive/Bass/Treble/**Cut**/Master) and the comp/fuzz param sets
   aren't yet confirmed on the unit — dial by ear and record what you keep.
-- `Pitch Wham` is swept by **EXP 2**: heel = unity pitch, toe = +1 octave (or set a dive); **Mix** 100%.
+- `Pitch Wham` is swept by **EXP 1 (onboard)** — its Position parameter auto-assigns there: heel = unity
+  pitch, toe = +1 octave (or set a dive); **Mix** 100%. The onboard toe switch toggles bypass.
 
 ## Snapshots
 
@@ -103,16 +104,23 @@ slot. (Corgan ran a Boss NS-2 live for exactly this.)
 |----------|--------------|
 | Bullet Heavy | Path 1 (dirty) full at the Mixer, Path 2 muted; `Deluxe Comp` on; `Tycoctavia Fuzz` available for the "Bullet" key-change splat; delay/reverb low |
 | Tonight Clean | Path 2 (clean) full, Path 1 muted; reverb Mix up, delay up — "Tonight, Tonight" / "1979" |
-| Zero Lead | Path 1 full; `Pitch Wham` armed on EXP 2; delay + reverb up; +level. Optional lead overdub stack: add `Top Secret OD` (Distortion+) → `Triangle Fuzz` (Big Muff) in front of the dirty amp |
+| Zero Lead | Path 1 full; `Pitch Wham` armed on EXP 1 (onboard); delay + reverb up; +level. Optional lead overdub stack: add `Top Secret OD` (Distortion+) → `Triangle Fuzz` (Big Muff) in front of the dirty amp |
 
 ## Controllers / expression
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-mix) for swells and level-matching the two snapshots |
-| EXP 2 | `Pitch Wham` (DigiTech Whammy) — octave-up for "Zero", dive for "Bodies" |
+| EXP 1 (onboard) | `Pitch Wham` (DigiTech Whammy) — octave-up for "Zero", dive for "Bodies"; auto-assign, bypass on the onboard toe switch |
+| EXP 2 (onboard) | Volume (post-mix) for swells and level-matching the two snapshots (a `Volume` block's Position auto-assigns here) |
+| Control A (EX2 #1 pedal) | Lead-lift morph into "Zero Lead" (delay + reverb Mix) |
+| Control B (EX2 #1 toe switch) | `Tycoctavia Fuzz` toggle, so it stays reachable while the onboard switches show snapshots |
+| Control C (EX2 #2 pedal) | Free |
+| Control D (EX2 #2 toe switch) | Free |
 | Snapshots | Mixer path mute/balance + delay/reverb Mix per the table above |
 | FX Loop slot | Not used (all-internal rig) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
@@ -125,7 +133,7 @@ the spot-color pedals need Stomp switches.
 | Stomp 1 | `Tycoctavia Fuzz` | Fender Blender | BLENDER | **White** — the Blender's chrome box |
 | Stomp 2 (opt) | `Top Secret OD` | MXR Distortion+ | DIST+ | **Yellow** — for the lead overdub stack |
 | Stomp 3 (opt) | `Triangle Fuzz` | EHX Big Muff Pi | BIG MUFF | **Red** — lead/overdub color |
-| EXP 2 | `Pitch Wham` | DigiTech Whammy | WHAMMY | **Red** — the Whammy's red chassis |
+| EXP 1 (onboard) | `Pitch Wham` | DigiTech Whammy | WHAMMY | **Red** — the Whammy's red chassis |
 
 - Palette (standard Helix): White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark Blue, Purple,
   Pink, Off. `Deluxe Comp` (3630 stand-in) and `Dynamic Plate` stay always-on — no Stomp.

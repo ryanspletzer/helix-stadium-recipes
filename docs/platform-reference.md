@@ -32,8 +32,16 @@ Verified facts for authoring recipes. Sourced from the official manual
 - **8 snapshots per preset** — full state variations (block bypass + assigned parameters + routing).
   Use them for clean/rhythm/lead variants within one preset.
 - **12 footswitches (FS1–FS12)** on the XL Floor.
-- **4 external expression-pedal inputs** on the XL Floor: two stereo jacks, **Control A/B** and
-  **Control C/D**. (This rig currently uses **2** expression pedals — room for 2 more.)
+- **Onboard expression pedal** (XL Floor) — drives **EXP 1 / EXP 2**; its toe switch toggles between
+  them. **Wah and Pitch Wham** Position auto-assigns to **EXP 1** (bypass on the toe switch);
+  **Volume/Pan** auto-assigns to **EXP 2**.
+- **Two external Control jacks** (TRS): **Control A/B** and **Control C/D** — up to four external
+  controllers (pedals, switches, or triggers, any combination).
+- **This rig:** a **Line 6 EX2** (expression pedal + toe switch) on each jack via a TRS cable. The
+  pedals arrive as **Control A** and **Control C** (Global Settings > Switches/Pedals: Tip = **EXP
+  In**); the toe switches arrive as **Control B** and **Control D** (Ring = **Footswitch In**). Net:
+  **three** expression pedals and **two** extra footswitches on top of the 12 onboard switches. Setup
+  details: `../reference/helix-stadium-manual/external-pedal-and-switch-controller-configuration.md`.
 
 ## Model catalog
 

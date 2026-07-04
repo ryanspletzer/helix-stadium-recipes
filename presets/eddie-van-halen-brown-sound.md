@@ -134,10 +134,17 @@ The amp **Channel** is wired to snapshots so you can A/B the Super Lead's three 
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-chain) for swells and overall level |
-| EXP 2 | Unassigned — good home for a **continuous solo-volume morph** (`Minotaur` Level or amp Level) if you want to ride the lead boost by foot instead of by snapshot |
+| EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
+| EXP 2 (onboard) | Volume (post-chain) for swells and overall level (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Continuous solo-volume morph (`Minotaur` Level or amp Level) to ride the lead boost by foot instead of by snapshot |
+| Control B (EX2 #1 toe switch) | `Minotaur` toggle |
+| Control C (EX2 #2 pedal) | Free |
+| Control D (EX2 #2 toe switch) | Free |
 | Snapshots | Amp **Channel** (Jumped/Bright), plus the per-snapshot block bypasses above |
 | FX Loop slot | Not used (all-internal rig; no ISP Decimator II present) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 

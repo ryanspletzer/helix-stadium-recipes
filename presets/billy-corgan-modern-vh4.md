@@ -96,9 +96,16 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-chain) for swells and cleanup between snapshots |
-| EXP 2 | Unassigned — a reasonable home for a continuous amp-Level or delay-Mix morph into the Phase Lead snapshot if you'd rather ride it by foot |
+| EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
+| EXP 2 (onboard) | Volume (post-chain) for swells and cleanup between snapshots (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Continuous amp-Level or delay-Mix morph into the Phase Lead snapshot, ridden by foot instead of by snapshot |
+| Control B (EX2 #1 toe switch) | `Jumbo Fuzz` toggle |
+| Control C (EX2 #2 pedal) | `Script Mod Phase` Rate sweep |
+| Control D (EX2 #2 toe switch) | `Deranged Master` toggle |
 | FX Loop slot | Not used (all-internal rig) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 

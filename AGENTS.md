@@ -29,7 +29,9 @@ out of the main thread).
 
 - All-internal rig — no external pedals today; the one planned exception is a future ISP Decimator II
   2-stage gate (see conventions).
-- Two external expression pedals (EXP 1 / EXP 2).
+- Expression/controllers: the XL's onboard pedal (EXP 1 / EXP 2, toe-switch toggled) **plus two Line 6
+  EX2 pedals** — one on Control A/B, one on Control C/D (pedal = Control A/C expression; EX2 toe switch =
+  Control B/D footswitch). See `docs/signal-chain-conventions.md` for per-controller conventions.
 - Monitored via Powercab 212 Plus; speaker presets selected by hand until L6 LINK ships (it needs the
   unreleased Expand D10 box).
 

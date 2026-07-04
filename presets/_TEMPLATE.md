@@ -52,9 +52,16 @@ amp's effects loop entirely inside the unit. See `../docs/signal-chain-conventio
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Wah or Volume (toe-switch toggles) |
-| EXP 2 | Whammy / parameter morph |
+| EXP 1 (onboard) | Wah or `Pitch Wham` Position auto-assigns here; bypass on the onboard toe switch |
+| EXP 2 (onboard) | Volume for swells and cleanup (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Primary morph (e.g. lead lift: amp Level + delay Mix) |
+| Control B (EX2 #1 toe switch) | Extra stomp toggle (works in any footswitch mode) |
+| Control C (EX2 #2 pedal) | Secondary sweep (e.g. trem Speed, phaser Rate) |
+| Control D (EX2 #2 toe switch) | Extra stomp toggle |
 | FX Loop slot | Reserved for future ISP Decimator II 2-stage gate (omit if unused) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Dial-in notes
 

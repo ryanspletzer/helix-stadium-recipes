@@ -107,10 +107,17 @@ end needs taming. (Gate **Decay is in ms, range 0–1000 ms** on this platform, 
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-chain) for swells and clean-up |
-| EXP 2 | Unassigned — reserve (e.g. a delay-mix or amp-Level solo morph) |
+| EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
+| EXP 2 (onboard) | Volume for swells and cleanup (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Solo morph (e.g. a delay-mix or amp-Level lift) |
+| Control B (EX2 #1 toe switch) | `Triangle Fuzz` (Big Muff) toggle |
+| Control C (EX2 #2 pedal) | Free |
+| Control D (EX2 #2 toe switch) | Free |
 | Snapshots | Block bypasses + delay/reverb Mix + amp Level per the table above |
 | FX Loop slot | Not used (all-internal rig; no ISP Decimator II present) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 

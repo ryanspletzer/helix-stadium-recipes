@@ -50,7 +50,9 @@ Read these (they hold the facts and rules so you don't have to re-research):
 5. **Decide Powercab output.** Choose FRFR (Helix Cab block ON) or a Powercab speaker-model/IR preset
    (Helix Cab block OFF — never double-cab). Name the exact Powercab preset to select by hand (no L6 LINK
    yet). Set `powercab_mode`, `powercab_preset`, and `helix_cab` in the frontmatter accordingly.
-6. **Assign expression pedals.** Map EXP 1 / EXP 2 (e.g. wah/volume, whammy, or a parameter morph).
+6. **Assign controllers.** Onboard pedal: EXP 1 (wah/whammy auto-assign) / EXP 2 (volume auto-assign),
+   toe-switch toggled. Two EX2s add expression on **Control A / Control C** and extra footswitches on
+   **Control B / Control D** — see `docs/signal-chain-conventions.md` for the per-controller conventions.
 7. **Choose the clean→distortion architecture** (see `signal-chain-conventions.md` → "Clean → distortion"):
    default to **one amp + snapshot-toggled drive/fuzz blocks** (most dynamic; the authentic EVH and Corgan
    method); use **two amps switched by snapshot** only when clean and dirty are genuinely different amps.

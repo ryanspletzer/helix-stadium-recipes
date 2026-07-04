@@ -93,9 +93,16 @@ instead of matching each amp to its period-correct partner.
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-chain) for swells and cleanup between snapshots |
-| EXP 2 | Unassigned — a reasonable home for an amp-Drive morph between Power Clean and Jimmy Rhythm if you'd rather ride it by foot than by snapshot |
+| EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
+| EXP 2 (onboard) | Volume (post-chain) for swells and cleanup between snapshots (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Amp-Drive morph between Power Clean and Jimmy Rhythm, ridden by foot instead of by snapshot |
+| Control B (EX2 #1 toe switch) | `Jumbo Fuzz` toggle |
+| Control C (EX2 #2 pedal) | Free |
+| Control D (EX2 #2 toe switch) | Free |
 | FX Loop slot | Not used (all-internal rig) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 

@@ -49,15 +49,23 @@ When that hardware is in play, a recipe reserves an `FX Loop` block (with its Se
 post-amp) for it. Until then, achieve the same two-position gating with Helix's **built-in Noise Gate
 blocks** placed in those two spots.
 
-## Expression pedals
+## Expression pedals & external controllers
 
-The rig has **two external expression pedals**, EXP 1 and EXP 2 (the XL Floor itself supports up to four —
-Control A/B and Control C/D — so there's room to add two more). Assign them per preset and document the
-assignment:
+The XL's **onboard pedal** drives **EXP 1 / EXP 2**, with its toe switch toggling between them.
+Two **Line 6 EX2** pedals connect to **Control A/B** and **Control C/D** via TRS: each EX2's pedal is an
+expression source on **Control A** / **Control C**, and each EX2 toe switch is an extra footswitch on
+**Control B** / **Control D** (Global Settings > Switches/Pedals: Tip = **EXP In**, Ring = **Footswitch
+In**). Assign per preset and document the assignment:
 
-- **EXP 1** — typically Wah or Volume; a wah block's toe-switch can toggle wah on/off.
-- **EXP 2** — typically Whammy/pitch, or a multi-parameter **morph** (e.g. simultaneously open up gain,
-  delay mix, and reverb for a swell into a solo).
+- **EXP 1 (onboard)** — Wah / Pitch Wham: those models' Position **auto-assigns** to EXP 1, with bypass
+  on the onboard toe switch.
+- **EXP 2 (onboard)** — Volume: a Volume block's Position **auto-assigns** to EXP 2.
+- **Control A (EX2 #1 pedal)** — the preset's primary **morph** (e.g. a lead lift: amp Level + delay Mix
+  swept together).
+- **Control B (EX2 #1 toe switch)** — an extra stomp toggle that stays available in any footswitch mode
+  (handy when all onboard switches show snapshots).
+- **Control C (EX2 #2 pedal)** — a secondary sweep (trem Speed, phaser Rate, an amp-Drive morph).
+- **Control D (EX2 #2 toe switch)** — a second extra stomp toggle.
 
 Prefer assigning expression pedals to musically useful, real-time-swept parameters; static tone shaping
 belongs in snapshots, not on a pedal.
@@ -109,7 +117,8 @@ section above.
 
 - Level-match snapshots (Channel Volume, or a Gain/Volume block per snapshot) so clean isn't quieter than
   dirty — a common live problem.
-- Assign **EXP 1 → Volume** for swells and fine clean-up between the snapshot steps.
+- Assign **Volume → EXP 2** (the onboard pedal's auto-assignment) for swells and fine clean-up between
+  the snapshot steps.
 - A light compressor flatters cleans; a tight noise gate tames high-gain — both can be snapshot-controlled.
 - The Powercab speaker model is shared across all snapshots in a preset (it's set on the cab, not in the
   preset), so pick one speaker model that flatters both the clean and the dirty snapshots.

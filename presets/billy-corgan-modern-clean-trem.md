@@ -112,10 +112,17 @@ with the other three modern-era presets in this set, at the cost of period accur
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-mix) for swells and level-matching between snapshots |
-| EXP 2 | Free — a reasonable suggestion is a `60s Bias Trem` **Speed** morph for a ramping tremolo effect; leave unassigned if not needed |
+| EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
+| EXP 2 (onboard) | Volume (post-mix) for swells and level-matching between snapshots (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Free — or a gentle delay-Mix swell morph |
+| Control B (EX2 #1 toe switch) | `Deranged Master` toggle |
+| Control C (EX2 #2 pedal) | `60s Bias Trem` **Speed** morph for a ramping tremolo effect |
+| Control D (EX2 #2 toe switch) | Free |
 | Snapshots | Mixer path mute/balance + tremolo/boost bypass per the table above |
 | FX Loop slot | Not used (all-internal rig) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 

@@ -168,15 +168,25 @@ signal, per the series-with-one-unbypassed convention described in Routing above
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-chain) for swells and cleanup between snapshots |
-| EXP 2 | Free — a reasonable suggestion is a delay-**Mix** / amp-**Level** morph for a lead lift, ridden by foot instead of by snapshot; leave unassigned if not needed |
+| EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
+| EXP 2 (onboard) | Volume (post-chain) for swells and cleanup between snapshots (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | Delay-**Mix** / amp-**Level** lead-lift morph, ridden by foot instead of by snapshot |
+| Control B (EX2 #1 toe switch) | `Deranged Master` (BEANO) toggle |
+| Control C (EX2 #2 pedal) | Free |
+| Control D (EX2 #2 toe switch) | `Script Mod Phase` (PHASE 90) toggle |
 | FX Loop slot | Not used (all-internal rig) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
 LED colors approximate each real pedal's enclosure — the closest swatch in the Helix palette, not a claim
 of exact enclosure color. The XL Floor's 12 footswitches comfortably host all 8 snapshots plus these Stomp
 toggles across its footswitch modes (Snapshot mode for 1–8, Stomp mode for the pedals below).
+This is the preset where the EX2 toe switches matter most: all 8 snapshots occupy the onboard switches in
+Snapshot mode, so `Deranged Master` (BEANO) and `Script Mod Phase` (PHASE 90) are also duplicated onto the
+EX2 toe switches (Control B / Control D), keeping them reachable without leaving Snapshot mode.
 
 | Assign to | Block | Label (real pedal) | Scribble / short | LED color (approximate) |
 |-----------|-------|---------------------|-------------------|--------------------------|

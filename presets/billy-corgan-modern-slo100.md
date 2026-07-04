@@ -96,9 +96,16 @@ the rack's Celestion-loaded 4x12s.
 
 | Controller | Assignment |
 |------------|------------|
-| EXP 1 | Volume (post-chain) for swells and cleanup between snapshots |
-| EXP 2 | Unassigned — a reasonable home for a `Kinky Boost` level morph into the SLO Lead snapshot if preferred over a hard on/off |
+| EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
+| EXP 2 (onboard) | Volume (post-chain) for swells and cleanup between snapshots (a `Volume` block's Position auto-assigns to EXP 2) |
+| Control A (EX2 #1 pedal) | `Kinky Boost` level morph into the SLO Lead snapshot, preferred over a hard on/off |
+| Control B (EX2 #1 toe switch) | `Tycoctavia Fuzz` toggle |
+| Control C (EX2 #2 pedal) | Free |
+| Control D (EX2 #2 toe switch) | `Deranged Master` toggle |
 | FX Loop slot | Not used (all-internal rig) |
+
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
+`../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 

@@ -116,7 +116,7 @@ shared Cab block, without prescribing a blend ratio here.
 | 8 | Amp | `Brit Plexi` | Channel Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0 | 2A | Marshall Super Lead 100 — Plexi Clean, Super Trem |
 | 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 2A | the one shared cab for all four amps |
 | 10 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit); off by default | 2A | snapshot-controlled (Super Trem) |
-| 11 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100% (confirm labels on unit); off by default | 2A | MXR Phase 90 stand-in — a Stomp toggle, not snapshot-controlled |
+| 11 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 2A | MXR Phase 90 stand-in — a Stomp toggle, not snapshot-controlled; confirmed set, no Headroom |
 | 12 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 2A | post-amp = "in the loop" |
 | 13 | Reverb | `Dynamic Plate` | Decay ~2.0 sec, Predelay ~15 ms, Mix ~10–12% | 2A | **reverb is unconfirmed in his rig** — treat as an estimate, not a documented fact |
 
@@ -130,9 +130,11 @@ shared Cab block, without prescribing a blend ratio here.
   **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
 - Mod **Rate/Speed** knobs read on a **0–10** scale unless the model's manual entry says otherwise.
-- `Deranged Master`, `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, `60s Bias Trem`, and
-  `Script Mod Phase` have exact control labels **not yet verified on this unit** — confirm on the unit
-  before treating any label above as final.
+- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
+  **Level** (dB) — no Headroom param.
+- `Deranged Master`, `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, and `60s Bias Trem` have exact
+  control labels **not yet verified on this unit** — confirm on the unit before treating those labels as
+  final.
 
 ## Snapshots
 

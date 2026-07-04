@@ -90,8 +90,9 @@ it to a recipe; never invent model names. Run `tools/check-preset.py` to verify 
 ### Verified block parameters
 
 Use the **exact** control labels the block shows on the unit — not generic synonyms like "rate/depth/regen".
-
-- **`Gray Flanger`** (MXR M-117 model): `Rate`, `Width`, `Manual`, `Regeneration`, `Mix`, `Level`, `Headroom`.
+The running per-model index (confirmed sets, unit rules, and the unverified queue) lives in
+[`model-parameters.md`](model-parameters.md) — check it before flagging "confirm on unit", and record new
+discoveries there.
 
 ## Output / monitoring
 

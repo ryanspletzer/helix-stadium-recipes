@@ -53,7 +53,7 @@ Threshold ~-60 dB — since a Hiwatt's clean/crunch range doesn't need aggressiv
 | 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in |
 | 3 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5, Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level 0.0 dB (unity) | 1A | the Custom Jimmy runs hotter than a stock DR-103 — Hiwatts grind loud and late, hence Jumped + high Master |
 | 4 | Cab | `4x12 Who Watt 100` | Mic `57 Dynamic`, Distance ~2.5 in, Low Cut 80 Hz, High Cut 9.5 kHz | 1A | Hiwatt AP Fane — the Fanes are load-bearing for Hiwatt punch; see alternative below |
-| 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100% (confirm labels on unit); off by default | 1A | MXR Phase 90 stand-in |
+| 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 6 | Delay | `Transistor Tape` | Time 1/4 note, Feedback 15%, Mix 10%, Headroom +3.0 dB, Trails Off | 1A | post-amp = "in the loop" |
 | 7 | Reverb | `Dynamic Plate` | Decay ~1.8 sec, Predelay ~15 ms, Mix ~10% | 1A | unconfirmed estimate — reverb isn't documented in his rig |
 
@@ -69,8 +69,10 @@ instead of matching each amp to its period-correct partner.
 - Delay **Time** is **ms** (or note values); **Feedback**/**Mix** are **%**; **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
 - Mod **Rate/Speed** read on a **0–10** scale unless noted otherwise.
-- `Deranged Master`, `Jumbo Fuzz`, and `Script Mod Phase` labels are **not yet verified on this unit** —
-  confirm before treating any value above as final.
+- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
+  **Level** (dB) — no Headroom param.
+- `Deranged Master` and `Jumbo Fuzz` labels are **not yet verified on this unit** — confirm before
+  treating those values as final.
 
 ## Snapshots
 

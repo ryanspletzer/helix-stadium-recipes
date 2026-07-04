@@ -1,0 +1,93 @@
+# Model parameter index
+
+Helix Stadium **per-model parameter sets are not documented online** — Line 6 publishes model *names*
+but not each block's control labels, units, or ranges, and the manual's generic common-parameter table
+does **not** match every model.
+So this file is the running index of parameter sets **as we discover them on the unit** (via HX Edit
+screenshots — there is no USB readout), to avoid re-learning them per preset.
+
+**Statuses:**
+
+- ✅ **Confirmed** — verified on the unit / from an HX Edit screenshot; safe to state without hedging.
+- 🟡 **Partial** — some labels/units verified, others inferred; confirm the rest before asserting.
+- ⚪ **Unverified** — used in recipes with "(confirm labels on unit)"; promote once dialed in.
+
+**Workflow:** when a recipe gets dialed in on the unit, record the actual label set here, move the model
+out of the Unverified queue, and remove the "(confirm labels on unit)" flag from recipes that used it.
+Recipes cite this file; `docs/platform-reference.md` points here.
+
+## General unit rules (confirmed)
+
+- **Gate Decay is ms (0–1000); reverb Decay is seconds** — same word, different scales. Delay **Time**
+  is **ms** (press/tap the clock icon to toggle note values).
+- **Mix / Feedback / Depth** are **%**; **Level** and **Headroom** are **dB** (effect Level range is
+  typically **-60.0 to +6.0**); **Low/High Cut** are **Hz/kHz**.
+- **Vintage one-knob mod models** (Phase 90, MXR Flanger, etc.) read their sweep knob on a **0.0–10.0**
+  scale mirroring the original pedal — *not* Hz — despite the manual's generic Rate=Hz-or-note table.
+  Exception found so far: the Legacy `Dual Phaser`'s **Speed** *is* in Hz (0.0–15.0).
+- **Amp param sets vary per model** — EQ knobs are 0.0–10.0 and Level is dB, but the presence of
+  Bias/Bias X/Hum, channel-dependent Drive splits, Sag/Ripple selectors, etc. differs; verify per amp.
+- Delay **Headroom** (dB): positive cleans up the grit a delay picks up after a high-gain amp; negative
+  adds grit.
+
+## Amps
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| `Brit Plexi` (Agoura) | **Channel** Normal/Bright/Jumped; **Drive** 0–10 (Jumped splits into **Normal Drive** + **Bright Drive**; Normal/Bright show one Drive); **Bass/Mid/Treble/Presence/Master** 0–10; **Level** dB; **Sag**, **Ripple** selectors (default **Stock**); **Z PrePost** 0–10; **Hype** Off/value. No Bias / Bias X / Hum. | ✅ |
+| Input 1 block gate | **Inst 1 Gate** On/Off; **Threshold** dB; **Decay** ms (0–1000) | ✅ |
+
+## Cab block
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| Cab block (any model) | **Mic** (e.g. 57 Dynamic); **Position** (e.g. Cap Edge); **Distance** inches; **Angle** 0°/45° toggle; **Low Cut** / **High Cut** Hz (or Off); **Level** dB. Two cab slots per block, with **Pan** and **Delay** (ms) for blending/phase-aligning a second cab. | ✅ |
+
+## Dynamics
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| `LA Studio Comp` | **Peak Reduction** 0–10; **Gain** 0–10 (makeup); **Emphasis** 0–10 (sidechain HF tilt); **Mix** % (<100% = parallel compression); **Level** dB; **Type** Compress/Limit; **Sidechain** Off/input | ✅ |
+
+## Distortion / fuzz
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| `Minotaur` | Exactly three knobs, all 0–10: **Gain**, **Tone**, **Level**. No Mix, no dB output — Level is the 0–10 output. | ✅ |
+| `Triangle Fuzz` | **Sustain / Tone / Level**, all 0–10 (Tone is a scoop control — lower = darker/thicker) | ✅ |
+| Other Big Muff models (`Bighorn Fuzz`, `Dark Dove Fuzz`) | Expect Sustain/Tone/Level like `Triangle Fuzz`, but not yet verified per model | 🟡 |
+
+## Modulation
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| `Script Mod Phase` | **Rate** 0–10; **Mix** %; **Level** dB (-60.0 to +6.0). **No Headroom param.** | ✅ |
+| `Gray Flanger` | **Rate / Width / Manual / Regen** 0–10; **Mix** %; **Level**, **Headroom** dB; **Low/High Cut** Hz | ✅ |
+| `Courtesan Flange` | **Rate / Range / Color** 0–10 (Color = Filter-Matrix intensity); **Freeze LFO** Off/On (On = static cocked-flange); **Mix** % (deepest flange ≈ 50%; → 100% thins toward vibrato); **Level** dB (-60.0 to +6.0); **Headroom** dB | ✅ |
+| `Dual Phaser` (Legacy) | **Speed** Hz (0.0–15.0 — *not* 0–10); **Depth / Feedback / Mix** %; **LFO Shape** Sine/Square; **Level** dB (-60.0 to +6.0) | ✅ |
+
+## Delay
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| `Transistor Tape` | **Time** ms (toggle to note values); **Feedback** %; **Wow/Flutter** 0–10; **Mix** %; **Level** dB; **Headroom** dB; **Trails** Off/On | ✅ |
+
+## Reverb
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| `Dynamic Plate` | **Decay** sec (0.0–45.0 / Infinite); **Predelay** 0–100 ms; **Damping** 500 Hz–20.0 kHz; **Motion Rate**, **Motion Range** 0–10 (plate modulation — set 0 for a real-EMT-style plate); **Mix** %; **Low Freq** Hz + **Low Gain** dB (low shelf); **Low Cut / High Cut** Hz/kHz; **Level** dB; **Trails** Off/On | ✅ |
+| `Dynamic Room` | Used with **Decay** sec, **Predelay** ms, **Mix** %, **Level** dB, **Trails** — likely mirrors `Dynamic Plate`'s fuller set; verify Damping/Motion params | 🟡 |
+
+## Unverified queue
+
+Models currently used in recipes with "(confirm labels on unit)" — promote each to a table above once
+dialed in:
+
+- **Amps:** `Das Benzin Mega`, `Das Benzin Lead`, `Solid 100`, `Who Watt 103`, `Essex TB30CC`,
+  `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from the Agoura pattern),
+  `US Tweedman`.
+- **Drives:** `Deranged Master`, `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, `Top Secret OD`,
+  `Pocket Fuzz`, `Deluxe Comp`.
+- **Modulation:** `60s Bias Trem`, `Optical Trem`.
+- **Pitch:** `Pitch Wham` (Position + Mix assumed).

@@ -18,6 +18,8 @@ Helix Stadium app. Optimise for "a human can recreate this exactly," not for pro
 Read these (they hold the facts and rules so you don't have to re-research):
 
 - `docs/platform-reference.md` — routing, blocks, snapshots, expression pedals.
+- `docs/model-parameters.md` — the per-model **parameter index** (confirmed control labels/units and the
+  unverified queue). Check it before writing any block's params or flagging "confirm on unit".
 - `reference/helix-stadium-models.md` — the **full verified model allowlist** (every amp/cab/effect,
   with the real gear each is "Based on"). Use the *Based on* column to translate an artist's amp/pedal
   into the right Helix model. Only names from this list are valid.
@@ -71,8 +73,8 @@ Before calling a recipe done, confirm all of these — these are the mistakes th
 - [ ] **Every model name is in the allowlist.** `tools/check-preset.py` passes with 0 errors.
 - [ ] **Exact parameter labels**, not generic synonyms — the block's real controls (e.g. flanger is
       `Rate`/`Width`/`Manual`/`Regeneration`, not "rate/depth/regen"). Verify against the manual mirror
-      (`reference/helix-stadium-manual/effect-blocks.md`) or the unit; record confirmed sets in
-      `docs/platform-reference.md`.
+      (`reference/helix-stadium-manual/effect-blocks.md`) or the unit; look up known sets in
+      `docs/model-parameters.md` first, and record newly confirmed sets there (not just in the recipe).
 - [ ] **No double-cab.** Powercab speaker-model/IR → Helix Cab block OFF; FRFR → Cab ON. Frontmatter
       `powercab_mode` and `helix_cab` agree.
 - [ ] **Chain order** follows the effects-loop simulation: pre-amp effects before Amp; time-based after

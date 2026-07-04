@@ -58,7 +58,7 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 | 2 | Fuzz | `Jumbo Fuzz` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in |
 | 3 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level 0.0 dB (unity), Sag/Ripple Stock | 1A | mid-forward, not scooped — modern Corgan is mid-present, not *Siamese*-scooped |
 | 4 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 1A | his actual live cab — Marshall 1960A, Celestion G12T-75; Helix Cab ON (FRFR) |
-| 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100% (confirm labels on unit); off by default | 1A | MXR Phase 90 stand-in |
+| 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 6 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
 | 7 | Reverb | `Dynamic Plate` | Decay ~1.8 sec, Predelay ~15 ms, Mix ~10% | 1A | reverb is **not documented** in his rig — treat as an unconfirmed estimate, not a real signal-path fact |
 
@@ -72,8 +72,10 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
   **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
 - Mod **Rate/Speed** knobs read on a **0–10** scale unless the model's manual entry says otherwise.
-- `Deranged Master`, `Jumbo Fuzz`, and `Script Mod Phase` have exact control labels **not yet verified on
-  this unit** — confirm on the unit before treating any label above as final.
+- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
+  **Level** (dB, -60.0 to +6.0) — no Headroom param.
+- `Deranged Master` and `Jumbo Fuzz` have exact control labels **not yet verified on this unit** —
+  confirm on the unit before treating those labels as final.
 
 ## Snapshots
 

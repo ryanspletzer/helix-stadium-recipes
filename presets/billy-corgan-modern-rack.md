@@ -106,7 +106,7 @@ shared Cab block, without prescribing a blend ratio here.
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in — layers onto any snapshot as a Stomp; keep Bass low for the Rangemaster voice |
-| 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in — snapshot-controlled (Fuzz Wall); Legacy by necessity (the platform's only Tone Bender; `Arbitrator Fuzz` is the current-model fallback) |
+| 2 | Fuzz | `Jumbo Fuzz` | Drive 65%, Bass 50%, Mid 55%, Treble 55%, Output 55% (set for unity); off by default | 1A | Evil Eye MkIII stand-in — snapshot-controlled (Fuzz Wall); Legacy by necessity (the platform's only Tone Bender; `Arbitrator Fuzz` is the current-model fallback) |
 | 3 | Octave fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Octavian stand-in — layers onto any snapshot as a Stomp |
 | 4 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger stand-in — snapshot-controlled (SLO Lead) |
 | 5 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level ~5.0 (0–10 knob — snapshot-controlled for lane level-matching; **not dB** on this model), Deep 5.0, Sag 5.0, Ripple 5.0, Bias 5.0, Bias X 5.0 | 1A | Diezel VH4 Mega channel — high-gain core (Grace Rhythm, Fuzz Wall) |
@@ -138,8 +138,10 @@ shared Cab block, without prescribing a blend ratio here.
   **Level** (dB) — no Headroom param.
 - `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
   **Level** dB (-60.0 to +6.0).
-- `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, and `60s Bias Trem` have exact control labels **not
-  yet verified on this unit** — confirm on the unit before treating those labels as final.
+- `Jumbo Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Mid/Treble/Output**, all
+  **0–100%** — percent knobs and an **Output** control, not the 0–10/dB pattern of current models.
+- `Kinky Boost`, `Tycoctavia Fuzz`, and `60s Bias Trem` have exact control labels **not yet verified on
+  this unit** — confirm on the unit before treating those labels as final.
 
 ## Snapshots
 

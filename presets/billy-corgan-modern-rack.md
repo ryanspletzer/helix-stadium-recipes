@@ -106,7 +106,7 @@ shared Cab block, without prescribing a blend ratio here.
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in — layers onto any snapshot as a Stomp; keep Bass low for the Rangemaster voice |
-| 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in — snapshot-controlled (Fuzz Wall) |
+| 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in — snapshot-controlled (Fuzz Wall); Legacy by necessity (the platform's only Tone Bender; `Arbitrator Fuzz` is the current-model fallback) |
 | 3 | Octave fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Octavian stand-in — layers onto any snapshot as a Stomp |
 | 4 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger stand-in — snapshot-controlled (SLO Lead) |
 | 5 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level ~5.0 (0–10 knob — snapshot-controlled for lane level-matching; **not dB** on this model), Deep 5.0, Sag 5.0, Ripple 5.0, Bias 5.0, Bias X 5.0 | 1A | Diezel VH4 Mega channel — high-gain core (Grace Rhythm, Fuzz Wall) |

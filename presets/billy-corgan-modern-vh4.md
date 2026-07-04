@@ -55,7 +55,7 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in — upper-mid cut for riffs; keep Bass low for the Rangemaster voice |
-| 2 | Fuzz | `Jumbo Fuzz` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in |
+| 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in; Legacy by necessity — the platform's only Tone Bender; `Arbitrator Fuzz` (Fuzz Face, current) is the fallback if it doesn't sit right |
 | 3 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level ~5.0 (0–10 knob — set for unity), Deep 5.0, Sag 5.0, Ripple 5.0, Bias 5.0, Bias X 5.0 | 1A | mid-forward, not scooped — modern Corgan is mid-present, not *Siamese*-scooped; Deep toward 7 for more low-end heft, Sag down for tighter chugs |
 | 4 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | his actual live cab — Marshall 1960A, Celestion G12T-75; Helix Cab ON (FRFR); flip Angle to 45° before lowering High Cut if the high gain reads fizzy |
 | 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |

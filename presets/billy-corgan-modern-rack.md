@@ -105,7 +105,7 @@ shared Cab block, without prescribing a blend ratio here.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Boost | `Deranged Master` | to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in — layers onto any snapshot as a Stomp |
+| 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in — layers onto any snapshot as a Stomp; keep Bass low for the Rangemaster voice |
 | 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in — snapshot-controlled (Fuzz Wall) |
 | 3 | Octave fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Octavian stand-in — layers onto any snapshot as a Stomp |
 | 4 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger stand-in — snapshot-controlled (SLO Lead) |
@@ -136,9 +136,10 @@ shared Cab block, without prescribing a blend ratio here.
 - Mod **Rate/Speed** knobs read on a **0–10** scale unless the model's manual entry says otherwise.
 - `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
   **Level** (dB) — no Headroom param.
-- `Deranged Master`, `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, and `60s Bias Trem` have exact
-  control labels **not yet verified on this unit** — confirm on the unit before treating those labels as
-  final.
+- `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
+  **Level** dB (-60.0 to +6.0).
+- `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, and `60s Bias Trem` have exact control labels **not
+  yet verified on this unit** — confirm on the unit before treating those labels as final.
 
 ## Snapshots
 

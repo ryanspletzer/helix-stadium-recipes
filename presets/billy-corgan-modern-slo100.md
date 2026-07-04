@@ -49,7 +49,7 @@ The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms)
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Boost | `Deranged Master` | to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in |
+| 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in; keep Bass low for the Rangemaster voice |
 | 2 | Octave fuzz | `Tycoctavia Fuzz` | Gain high, Tone/Filter to taste (confirm labels on unit); off by default | 1A | Octavian stand-in — lead octave splat |
 | 3 | Boost | `Kinky Boost` | ~+4 dB push (confirm labels on unit); off by default | 1A | Bloody Finger lead-boost stand-in |
 | 4 | Amp | `Solid 100` | **Channel** Normal (crunch) or Overdrive (lead) — snapshot-switched; Normal Drive 4.5 / Overdrive Drive 6.0; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level 0.0 dB (unity) | 1A | Agoura SLO-100 |
@@ -74,8 +74,10 @@ the rack's Celestion-loaded 4x12s.
 - Mod **Rate/Speed** read on a **0–10** scale unless noted otherwise.
 - `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
   **Level** (dB) — no Headroom param.
-- `Deranged Master`, `Tycoctavia Fuzz`, and `Kinky Boost` labels are **not yet verified on this unit** —
-  confirm before treating those values as final.
+- `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
+  **Level** dB (-60.0 to +6.0).
+- `Tycoctavia Fuzz` and `Kinky Boost` labels are **not yet verified on this unit** — confirm before
+  treating those values as final.
 
 ## Snapshots
 

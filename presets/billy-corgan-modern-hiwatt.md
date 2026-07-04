@@ -49,7 +49,7 @@ Threshold ~-60 dB — since a Hiwatt's clean/crunch range doesn't need aggressiv
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Boost | `Deranged Master` | to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in |
+| 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in; keep Bass low for the Rangemaster voice |
 | 2 | Fuzz | `Jumbo Fuzz` | to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in |
 | 3 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5, Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level 0.0 dB (unity) | 1A | the Custom Jimmy runs hotter than a stock DR-103 — Hiwatts grind loud and late, hence Jumped + high Master |
 | 4 | Cab | `4x12 Who Watt 100` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.5 in, Low Cut 80 Hz, High Cut 9.5 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | Hiwatt AP Fane — the Fanes are load-bearing for Hiwatt punch; see alternative below |
@@ -71,8 +71,10 @@ instead of matching each amp to its period-correct partner.
 - Mod **Rate/Speed** read on a **0–10** scale unless noted otherwise.
 - `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
   **Level** (dB) — no Headroom param.
-- `Deranged Master` and `Jumbo Fuzz` labels are **not yet verified on this unit** — confirm before
-  treating those values as final.
+- `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
+  **Level** dB (-60.0 to +6.0).
+- `Jumbo Fuzz` labels are **not yet verified on this unit** — confirm before treating those values as
+  final.
 
 ## Snapshots
 

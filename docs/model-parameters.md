@@ -56,6 +56,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
+| `Deranged Master` | **Drive** 0–10; **Bass** 0–10; **Treble** 0–10; **Level** dB (-60.0 to +6.0). Treble-booster voicing — keep Bass low for the classic Rangemaster upper-mid push. | ✅ |
 | `Minotaur` | Exactly three knobs, all 0–10: **Gain**, **Tone**, **Level**. No Mix, no dB output — Level is the 0–10 output. | ✅ |
 | `Triangle Fuzz` | **Sustain / Tone / Level**, all 0–10 (Tone is a scoop control — lower = darker/thicker) | ✅ |
 | Other Big Muff models (`Bighorn Fuzz`, `Dark Dove Fuzz`) | Expect Sustain/Tone/Level like `Triangle Fuzz`, but not yet verified per model | 🟡 |
@@ -90,7 +91,7 @@ dialed in:
 - **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify), `Solid 100`,
   `Who Watt 103`, `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from
   the Agoura pattern), `US Tweedman`.
-- **Drives:** `Deranged Master`, `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, `Top Secret OD`,
-  `Pocket Fuzz`, `Deluxe Comp`.
+- **Drives:** `Jumbo Fuzz`, `Kinky Boost`, `Tycoctavia Fuzz`, `Top Secret OD`, `Pocket Fuzz`,
+  `Deluxe Comp`.
 - **Modulation:** `60s Bias Trem`, `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).

@@ -63,7 +63,7 @@ preset **must** be FRFR — both Helix Cab blocks stay ON.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
-| 1 | Boost | `Deranged Master` | to taste (confirm labels on unit); off by default | pre-split | Beano Boost stand-in; shared by both paths for the crunch snapshots |
+| 1 | Boost | `Deranged Master` | Drive 3.0, Bass 3.5, Treble 6.0, Level +2.0 dB; off by default | pre-split | Beano Boost stand-in; shared by both paths for the crunch snapshots — gentler than the high-gain presets' setting |
 | 2 | Amp | `Brit Plexi` | **Channel** Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level 0.0 dB (unity) | 1A | Agoura Super Lead 100 — the closest real thing the Super Tremolo's non-trem side clones |
 | 3 | Cab | `4x12 Greenback 25` | Mic `121 Ribbon`, Position Cap Edge, Angle 0°, Distance ~3.0 in, Low Cut 90 Hz, High Cut 9.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | period-correct '69 basketweave G12M-25; see cab alternative below |
 | 4 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit) | 1A | post-cab — supplies the tremolo channel the `Brit Plexi` model itself doesn't have; Vox AC-15-style valve-bias throb is the closest available circuit; `Optical Trem` is the smoother alternative |
@@ -87,8 +87,10 @@ with the other three modern-era presets in this set, at the cost of period accur
 - Tremolo **Speed**/**Depth** read on a **0–10** scale, same convention as other mod blocks in this set.
 - Delay **Time** is **ms** (or note values); **Feedback**/**Mix** are **%**; **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
-- `Deranged Master`, `Essex TB30CC`, and `60s Bias Trem` labels are **not yet verified on this unit** —
-  confirm before treating any value above as final.
+- `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
+  **Level** dB (-60.0 to +6.0).
+- `Essex TB30CC` and `60s Bias Trem` labels are **not yet verified on this unit** — confirm before
+  treating those values as final.
 
 ## Snapshots
 

@@ -66,7 +66,7 @@ Corgan disliked stereo guitar and tracked mono throughout his career.
 | 4 | Drive | `Valve Driver` | Drive ~3.5, Tone ~6.0, Level high to push the amp (confirm labels on unit) | 1A | **ADA MP-1 stand-in — always on**; low gain, used as a mid-pushing tube preamp |
 | 5 | Amp | `Brit 2203MV` | Drive 6.0, Bass 5.5, Mid 6.5, Treble 6.5, Presence 5.5, Master 7.5, Level to unity; Sag/Ripple Stock | 1A | KT88 JCM800 2203 crunch — mid-forward, **not** scooped |
 | 6 | Cab / IR | `4x12 1960 T75` | Mic 57 Dynamic, Position Cap Edge, Distance ~2.0 in, Low Cut 80 Hz, High Cut 10.0 kHz, Level 0.0 dB | 1A | G12T-75 ≈ the "new Celestion 75W" Mars cab; **OFF** if Powercab in speaker mode |
-| 7 | Delay | `Transistor Tape` | Time ~280 ms, Feedback ~14%, Mix ~10%, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; subtle, off in rhythm |
+| 7 | Delay | `Transistor Tape` | Time 280 ms, Feedback 14%, Wow/Flutter 3.0, Mix 10%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; subtle, off in rhythm |
 | 8 | Reverb | `Dynamic Room` | Decay ~1.6 sec, Predelay ~10 ms, Mix ~10%, Level 0.0 dB, Trails Off | 1A | light room glue; bigger only for the Rhinoceros/clean option below |
 
 **Noise gate:** handled by the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-58 dB, Decay

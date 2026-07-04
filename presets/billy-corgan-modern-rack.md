@@ -119,7 +119,7 @@ shared Cab block, without prescribing a blend ratio here.
 | 10 | Volume | `Volume` (Mono) | Position → EXP 2 (auto-assign); remaining params (confirm labels on unit) | 2A | always on; post-cab, pre-delay so swells keep the amp character and trails ring past the cut |
 | 11 | Tremolo | `60s Bias Trem` | Speed 3.0, Intensity 5.5, Mode Tremolo (confirm spelling — may read "Tremolog"), Level 0.0 dB; off by default | 2A | snapshot-controlled (Super Trem); order vs the Volume block is audibly moot — both are gain multipliers |
 | 12 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 2A | MXR Phase 90 stand-in — a Stomp toggle, not snapshot-controlled; confirmed set, no Headroom |
-| 13 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 2A | post-amp = "in the loop" |
+| 13 | Delay | `Transistor Tape` | Time 1/4, Feedback 18%, Wow/Flutter 3.0, Mix 12%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 2A | post-amp = "in the loop" |
 | 14 | Reverb | `Dynamic Plate` | Decay ~2.0 sec, Predelay ~15 ms, Mix ~10–12% | 2A | **reverb is unconfirmed in his rig** — treat as an estimate, not a documented fact |
 
 ### A note on units (so they match the Helix UI)

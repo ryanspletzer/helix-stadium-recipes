@@ -78,7 +78,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
-| `Transistor Tape` | **Time** ms (toggle to note values); **Feedback** %; **Wow/Flutter** 0–10; **Mix** %; **Level** dB; **Headroom** dB; **Trails** Off/On | ✅ |
+| `Transistor Tape` | **Time** ms, or note values from **1/1 to 1/64 including dotted and triplet variants** (toggle via the knob/clock icon); **Feedback** 0–100%; **Wow/Flutter** 0.0–10.0; **Mix** 0–100%; **Level** dB (-60.0 to +6.0); **Headroom** dB (**-12.0 to +12.0** — its own range, not the effect-Level one); **Trails** Off/On | ✅ |
 
 ## Reverb
 

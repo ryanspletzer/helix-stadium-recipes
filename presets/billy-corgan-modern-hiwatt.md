@@ -54,7 +54,7 @@ Threshold ~-60 dB — since a Hiwatt's clean/crunch range doesn't need aggressiv
 | 3 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5, Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level 0.0 dB (unity) | 1A | the Custom Jimmy runs hotter than a stock DR-103 — Hiwatts grind loud and late, hence Jumped + high Master |
 | 4 | Cab | `4x12 Who Watt 100` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.5 in, Low Cut 80 Hz, High Cut 9.5 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | Hiwatt AP Fane — the Fanes are load-bearing for Hiwatt punch; see alternative below |
 | 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
-| 6 | Delay | `Transistor Tape` | Time 1/4 note, Feedback 15%, Mix 10%, Headroom +3.0 dB, Trails Off | 1A | post-amp = "in the loop" |
+| 6 | Delay | `Transistor Tape` | Time 1/4, Feedback 15%, Wow/Flutter 3.0, Mix 10%, Level 0.0 dB, Headroom +3.0 dB, Trails Off | 1A | post-amp = "in the loop" |
 | 7 | Reverb | `Dynamic Plate` | Decay ~1.8 sec, Predelay ~15 ms, Mix ~10% | 1A | unconfirmed estimate — reverb isn't documented in his rig |
 
 **Cab alternative:** `4x12 1960 T75` (the same Celestion 75-loaded cab used in `billy-corgan-modern-vh4.md`)

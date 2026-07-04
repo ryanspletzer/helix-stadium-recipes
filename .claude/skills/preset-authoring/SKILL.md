@@ -80,6 +80,8 @@ Before calling a recipe done, confirm all of these — these are the mistakes th
 - [ ] **Chain order** follows the effects-loop simulation: pre-amp effects before Amp; time-based after
       Amp+Cab.
 - [ ] **Concrete values** everywhere (knob positions / numbers), no "crank it."
+- [ ] **Full param spell-out** — every block lists every parameter it exposes, defaults included
+      (e.g. Cab: Mic, Position, Angle, Distance, Low/High Cut, Level, Cab 2/Pan/Delay status).
 - [ ] **Powercab preset named** for hand-selection (no L6 LINK yet).
 - [ ] **Sources cited** for artist tones; `status` set honestly (`draft` until dialed on the unit).
 
@@ -87,5 +89,9 @@ Before calling a recipe done, confirm all of these — these are the mistakes th
 
 - Never fabricate model names, parameter ranges, or counts — verify or say "confirm on the unit."
 - Keep parameter values concrete (knob positions / numeric values), not vague ("crank the gain").
+- **Spell out every parameter a block exposes — no implicit defaults.** List defaults explicitly (e.g. the
+  Cab block's full row: Mic, Position, Angle, Distance, Low/High Cut, Level 0.0 dB, Cab 2 No Cab with
+  Pan/Delay unused). If a model's full set isn't in `docs/model-parameters.md` yet, list what's known and
+  flag the rest "(confirm on unit)".
 - One preset can hold up to 8 snapshots — use them before spawning extra presets.
 - If a tone genuinely needs an external pedal the user doesn't own, say so rather than faking it.

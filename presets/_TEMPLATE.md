@@ -31,14 +31,17 @@ One or two sentences: what tone this is, the song/era it targets, and what it's 
 Blocks in order. Pre-amp effects before the Amp; time-based effects after Amp+Cab to simulate the
 amp's effects loop entirely inside the unit. See `../docs/signal-chain-conventions.md`.
 
+Spell out **every parameter the block exposes**, including ones left at default — check
+`../docs/model-parameters.md` for known full sets, and flag unknowns "(confirm on unit)".
+
 | # | Block | Model | Key params | Path | Notes |
 |---|-------|-------|-----------|------|-------|
-| 1 | Noise Gate | … | thr …, decay … | 1A | placement |
-| 2 | Drive | … | gain …, level … | 1A | in front of amp |
-| 3 | Amp | … | gain …, bass …, mid …, treble …, presence …, master … | 1A | |
-| 4 | Cab / IR | … | mic …, distance … | 1A | OFF if Powercab in speaker mode |
-| 5 | Delay | … | time …, fb …, mix … | 1A | post-amp = "in the loop" |
-| 6 | Reverb | … | decay …, mix … | 1A | |
+| 1 | Noise Gate | … | Threshold …, Decay … | 1A | placement |
+| 2 | Drive | … | Gain …, Level … | 1A | in front of amp |
+| 3 | Amp | … | Drive …, Bass …, Mid …, Treble …, Presence …, Master …, Level …, Sag/Ripple … | 1A | |
+| 4 | Cab / IR | … | Mic …, Position …, Angle …, Distance …, Low/High Cut …, Level …, Cab 2 … | 1A | OFF if Powercab in speaker mode |
+| 5 | Delay | … | Time …, Feedback …, Mix …, Headroom …, Trails … | 1A | post-amp = "in the loop" |
+| 6 | Reverb | … | Decay …, Predelay …, Mix …, Level …, Trails … | 1A | |
 
 ## Snapshots
 

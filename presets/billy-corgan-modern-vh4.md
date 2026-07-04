@@ -57,7 +57,7 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 | 1 | Boost | `Deranged Master` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Beano Boost stand-in — upper-mid cut for riffs |
 | 2 | Fuzz | `Jumbo Fuzz` | Gain/Level to taste (confirm labels on unit); off by default | 1A | Evil Eye MkIII stand-in |
 | 3 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level 0.0 dB (unity), Sag/Ripple Stock | 1A | mid-forward, not scooped — modern Corgan is mid-present, not *Siamese*-scooped |
-| 4 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 1A | his actual live cab — Marshall 1960A, Celestion G12T-75; Helix Cab ON (FRFR); flip Angle to 45° before lowering High Cut if the high gain reads fizzy |
+| 4 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | his actual live cab — Marshall 1960A, Celestion G12T-75; Helix Cab ON (FRFR); flip Angle to 45° before lowering High Cut if the high gain reads fizzy |
 | 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 6 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
 | 7 | Reverb | `Dynamic Plate` | Decay ~1.8 sec, Predelay ~15 ms, Mix ~10% | 1A | reverb is **not documented** in his rig — treat as an unconfirmed estimate, not a real signal-path fact |

@@ -41,7 +41,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
-| Cab block (any model) | **Mic** (e.g. 57 Dynamic); **Position** (e.g. Cap Edge); **Distance** inches; **Angle** 0°/45° toggle; **Low Cut** / **High Cut** Hz (or Off); **Level** dB. Two cab slots per block, with **Pan** and **Delay** (ms) for blending/phase-aligning a second cab. | ✅ |
+| Cab block (any model) | **Mic** (e.g. 57 Dynamic); **Position** (e.g. Cap Edge); **Distance** inches; **Angle** 0°/45° toggle; **Low Cut** / **High Cut** Hz (or Off); **Level** dB. Two cab slots per block, with **Pan** and **Delay** (ms) for blending/phase-aligning a second cab. Single-cab recipe defaults: **Cab 2 = No Cab**, **Pan** Center, **Delay** 0.0 ms — Pan/Delay do nothing until a second cab model is loaded; nudge Delay by fractions of a ms to phase-align a blend. | ✅ |
 
 ## Dynamics
 

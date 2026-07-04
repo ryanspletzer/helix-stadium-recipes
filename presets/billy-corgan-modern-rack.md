@@ -114,7 +114,7 @@ shared Cab block, without prescribing a blend ratio here.
 | — | Output | Path 1 → **Path 2A** | serial-contiguous routing | 1A | see Routing above |
 | 7 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5 (Power Clean snapshot drops Drive to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0 | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
 | 8 | Amp | `Brit Plexi` | Channel Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0 | 2A | Marshall Super Lead 100 — Plexi Clean, Super Trem |
-| 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz | 2A | the one shared cab for all four amps; flip Angle to 45° before lowering High Cut if the high-gain lanes read fizzy |
+| 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused until the optional Who Watt blend; then nudge Delay fractions of a ms to phase-align) | 2A | the one shared cab for all four amps; flip Angle to 45° before lowering High Cut if the high-gain lanes read fizzy |
 | 10 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit); off by default | 2A | snapshot-controlled (Super Trem) |
 | 11 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 2A | MXR Phase 90 stand-in — a Stomp toggle, not snapshot-controlled; confirmed set, no Headroom |
 | 12 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 2A | post-amp = "in the loop" |

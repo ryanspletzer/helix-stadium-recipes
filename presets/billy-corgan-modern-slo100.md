@@ -56,7 +56,7 @@ The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms)
 | 5 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | same mic/settings as `billy-corgan-modern-vh4.md` for rig consistency; see cab alternative below; Angle 45° if the Overdrive channel reads fizzy |
 | 6 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 7 | Delay | `Transistor Tape` | Time 1/4, Feedback 20%, Wow/Flutter 3.0, Mix 14%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
-| 8 | Reverb | `Dynamic Plate` | Decay ~2.2 sec, Predelay ~15 ms, Mix ~12% | 1A | unconfirmed estimate — reverb isn't documented in his rig |
+| 8 | Reverb | `Dynamic Plate` | Decay 2.2 sec, Predelay 15 ms, Damping 8.0 kHz, Motion Rate 0.0, Mix 12%, Low Freq 100 Hz, Low Gain 0.0 dB, Low Cut 100 Hz, High Cut 10.0 kHz, Level 0.0 dB, Trails Off | 1A | unconfirmed estimate — reverb isn't documented in his rig |
 
 **Cab alternative:** `4x12 SoloLead EM` (the matching Soldano cab, Eminence 12-5875) is the period-correct
 partner for the SLO-100 if you'd rather voice this preset on its own terms instead of matching the rest of

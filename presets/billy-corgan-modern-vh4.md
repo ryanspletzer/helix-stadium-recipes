@@ -60,7 +60,7 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 | 4 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | his actual live cab — Marshall 1960A, Celestion G12T-75; Helix Cab ON (FRFR); flip Angle to 45° before lowering High Cut if the high gain reads fizzy |
 | 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 6 | Delay | `Transistor Tape` | Time 1/4, Feedback 18%, Wow/Flutter 3.0, Mix 12%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop" |
-| 7 | Reverb | `Dynamic Plate` | Decay 1.8 sec, Predelay 15 ms, Damping 8.0 kHz, Motion Rate 0.0, Mix 10%, Low Freq 100 Hz, Low Gain 0.0 dB, Low Cut 100 Hz, High Cut 10.0 kHz, Level 0.0 dB, Trails Off | 1A | reverb is **not documented** in his rig — treat as an unconfirmed estimate, not a real signal-path fact |
+| 7 | Reverb | `Dynamic Plate` | Decay 1.8 sec, Predelay 15 ms, Damping 8.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 10%, Low Freq 100 Hz, Low Gain 0.0 dB, Low Cut 100 Hz, High Cut 10.0 kHz, Level 0.0 dB, Trails Off | 1A | reverb is **not documented** in his rig — treat as an unconfirmed estimate, not a real signal-path fact |
 
 ### A note on units (so they match the Helix UI)
 

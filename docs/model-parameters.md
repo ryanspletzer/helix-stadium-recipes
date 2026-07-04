@@ -84,7 +84,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
-| `Dynamic Plate` | **Decay** 0.0–45.0 sec / Infinity; **Predelay** 0–100 ms; **Damping** 500 Hz–20.0 kHz; **Motion Rate** 0.0–10.0 (plate modulation — set 0 for a real-EMT-style plate); **Mix** 0–100%; **Low Freq** 20–500 Hz + **Low Gain** -15.0 to +3.0 dB (low shelf — note the asymmetric range); **Low Cut** Off / 20 Hz–1.0 kHz; **High Cut** 1.0–20.0 kHz / Off; **Level** dB (-60.0 to +6.0); **Trails** Off/On. **Discrepancy:** an earlier on-unit confirmation also recorded **Motion Range** 0–10; the latest listing omitted it — recheck whether it exists. | ✅ |
+| `Dynamic Plate` | **Decay** 0.0–45.0 sec / Infinity; **Predelay** 0–100 ms; **Damping** 500 Hz–20.0 kHz; **Motion Rate** and **Motion Range** 0.0–10.0 (plate modulation — set both 0 for a real-EMT-style plate); **Mix** 0–100%; **Low Freq** 20–500 Hz + **Low Gain** -15.0 to +3.0 dB (low shelf — note the asymmetric range); **Low Cut** Off / 20 Hz–1.0 kHz; **High Cut** 1.0–20.0 kHz / Off; **Level** dB (-60.0 to +6.0); **Trails** Off/On | ✅ |
 | `Dynamic Room` | Used with **Decay** sec, **Predelay** ms, **Mix** %, **Level** dB, **Trails** — likely mirrors `Dynamic Plate`'s fuller set; verify Damping/Motion params | 🟡 |
 
 ## Unverified queue

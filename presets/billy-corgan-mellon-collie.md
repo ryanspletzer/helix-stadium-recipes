@@ -75,7 +75,7 @@ slot. (Corgan ran a Boss NS-2 live for exactly this.)
 | 6 | Amp (clean) | `Essex TB30CC` | Drive ~3.5, Bass 5.0, Treble 6.0, Cut 4.0, Master 7.0 (confirm labels on unit) | 2A | 1964 Vox AC30 **Top Boost** — "Tonight, Tonight" / "By Starlight" |
 | 7 | Cab (clean) | `2x12 Silver Bell` | Mic 121 Ribbon, Distance ~3.0 in, Low Cut 90 Hz, High Cut 9.0 kHz | 2A | AC30 Top Boost Silver Bell cab — period-correct Vox clean |
 | 8 | Delay | `Transistor Tape` | Time 1/4 (toggle to ms via the knob), Feedback 18%, Wow/Flutter 3.0, Mix 14%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | Mix | shared, post-merge; lush on the ballad snapshot |
-| 9 | Reverb | `Dynamic Plate` | Decay 2.4 sec, Predelay 15 ms, Damping 9.0 kHz, Motion Rate 0.0, Mix 14%, Low Freq 100 Hz, Low Gain 0.0 dB, Low Cut 100 Hz, High Cut 10.0 kHz, Level 0.0 dB, Trails Off | Mix | shared; bigger for "Tonight, Tonight" / "1979" |
+| 9 | Reverb | `Dynamic Plate` | Decay 2.4 sec, Predelay 15 ms, Damping 9.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 14%, Low Freq 100 Hz, Low Gain 0.0 dB, Low Cut 100 Hz, High Cut 10.0 kHz, Level 0.0 dB, Trails Off | Mix | shared; bigger for "Tonight, Tonight" / "1979" |
 
 ### A note on units (so they match the Helix UI)
 

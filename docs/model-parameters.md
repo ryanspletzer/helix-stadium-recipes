@@ -97,3 +97,4 @@ dialed in:
 - **Drives:** `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
 - **Modulation:** `60s Bias Trem`, `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).
+- **Volume/Pan:** `Volume` (Position confirmed to auto-assign to EXP 2; remaining params unverified).

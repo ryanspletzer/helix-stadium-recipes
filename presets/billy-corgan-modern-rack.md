@@ -83,9 +83,10 @@ The noise gate lives in the **Input 1 block** rather than a chain slot: Threshol
   Path 1 Output block set to **Path 2A** — the manual's own recommended serial-contiguous routing
   ("An easy way to [use both DSPs] is to set the Path 1 Output block to 'Path 2A' to route Path 1 into
   Path 2 as a contiguous, serial Path," `dynamic-dsp.md`).
-- **Path 2A (7 blocks):** Amp `Who Watt 103` → Amp `Brit Plexi` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
-  Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz) → `60s Bias Trem` (off)
-  → `Script Mod Phase` (off) → `Transistor Tape` → `Dynamic Plate`.
+- **Path 2A (8 blocks):** Amp `Who Watt 103` → Amp `Brit Plexi` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
+  Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz) → `Volume` (EXP 2
+  swells — before the time effects so trails ring past the cut; vs the trem the order is audibly moot) →
+  `60s Bias Trem` (off) → `Script Mod Phase` (off) → `Transistor Tape` → `Dynamic Plate`.
 
 The four amps run in **series**, with exactly **one** unbypassed per snapshot — series amp lanes with one
 active block is this repo's convention for snapshot channel-switching
@@ -115,10 +116,11 @@ shared Cab block, without prescribing a blend ratio here.
 | 7 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5 (Power Clean snapshot drops Drive to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0 | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
 | 8 | Amp | `Brit Plexi` | Channel Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0 | 2A | Marshall Super Lead 100 — Plexi Clean, Super Trem |
 | 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused until the optional Who Watt blend; then nudge Delay fractions of a ms to phase-align) | 2A | the one shared cab for all four amps; flip Angle to 45° before lowering High Cut if the high-gain lanes read fizzy |
-| 10 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit); off by default | 2A | snapshot-controlled (Super Trem) |
-| 11 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 2A | MXR Phase 90 stand-in — a Stomp toggle, not snapshot-controlled; confirmed set, no Headroom |
-| 12 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 2A | post-amp = "in the loop" |
-| 13 | Reverb | `Dynamic Plate` | Decay ~2.0 sec, Predelay ~15 ms, Mix ~10–12% | 2A | **reverb is unconfirmed in his rig** — treat as an estimate, not a documented fact |
+| 10 | Volume | `Volume` (Mono) | Position → EXP 2 (auto-assign); remaining params (confirm labels on unit) | 2A | always on; post-cab, pre-delay so swells keep the amp character and trails ring past the cut |
+| 11 | Tremolo | `60s Bias Trem` | Speed ~3.0, Depth ~5.5 (confirm labels on unit); off by default | 2A | snapshot-controlled (Super Trem); order vs the Volume block is audibly moot — both are gain multipliers |
+| 12 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 2A | MXR Phase 90 stand-in — a Stomp toggle, not snapshot-controlled; confirmed set, no Headroom |
+| 13 | Delay | `Transistor Tape` | Time 1/4 note, Feedback ~18%, Mix ~12%, Headroom +4.0 dB, Trails Off | 2A | post-amp = "in the loop" |
+| 14 | Reverb | `Dynamic Plate` | Decay ~2.0 sec, Predelay ~15 ms, Mix ~10–12% | 2A | **reverb is unconfirmed in his rig** — treat as an estimate, not a documented fact |
 
 ### A note on units (so they match the Helix UI)
 
@@ -182,7 +184,7 @@ signal, per the series-with-one-unbypassed convention described in Routing above
 | Controller | Assignment |
 |------------|------------|
 | EXP 1 (onboard) | Free — a Wah or `Pitch Wham` Position would auto-assign here |
-| EXP 2 (onboard) | Volume (post-chain) for swells and cleanup between snapshots (a `Volume` block's Position auto-assigns to EXP 2) |
+| EXP 2 (onboard) | Volume swells and cleanup between snapshots — the `Volume` block at chain #10 (post-cab, pre-delay); its Position auto-assigns to EXP 2 |
 | Control A (EX2 #1 pedal) | Delay-**Mix** / amp-**Level** lead-lift morph, ridden by foot instead of by snapshot |
 | Control B (EX2 #1 toe switch) | `Deranged Master` (BEANO) toggle |
 | Control C (EX2 #2 pedal) | Free |

@@ -10,12 +10,26 @@ For hardware facts (path/block/snapshot counts, model catalog) see
 Default front-of-amp-to-output order:
 
 ```text
-Wah / Volume → Compressor → Noise Gate → Drive / Distortion / Fuzz / Boost → EQ
-  → Amp → Cab/IR → Modulation → Delay → Reverb → Output
+Wah → Compressor → Noise Gate → Drive / Distortion / Fuzz / Boost → EQ
+  → Amp → Cab/IR → Volume (swells) → Modulation → Delay → Reverb → Output
 ```
 
 This is a starting convention, not a law — deviate when a tone calls for it (e.g. fuzz before wah,
 or modulation in front for a specific vintage sound), and say why in the recipe's notes.
+
+### Volume pedal placement (two different jobs)
+
+- **Post-Amp+Cab, before delay/reverb — the default.** There the Volume block is a master-volume ride:
+  swells keep the amp's gain character at every pedal position, and delay/reverb trails bloom past the
+  cut instead of dying with it. This is the "Volume (post-chain)" every recipe's Controllers table
+  assigns to EXP 2 (the onboard pedal's auto-assignment).
+- **Front of chain (before drives) — the exception.** There it behaves like the guitar's volume knob:
+  rolling back *cleans up* the drives/amp, changing tone as it goes. Use it only when a recipe
+  specifically wants that knob-riding behavior; on this rig, snapshots usually do the gain-cleanup job
+  better, and a compressor placed after a front-position volume fights the swell by bringing the level
+  back up.
+- Volume at the **very end** (after reverb) mutes trails too — useful only as a hard kill; prefer the
+  pre-delay position for anything musical.
 
 ## Pre-amp vs "in the loop" (the key idea)
 
@@ -25,10 +39,11 @@ the power amp, so time-based effects there stay clean and defined instead of bei
 On Helix Stadium the modeled **Amp block already includes the power amp**, so you reproduce that loop
 placement purely by **ordering blocks** — no external loop hardware required:
 
-- **Before the Amp block** (the "preamp input" position): wah, volume, compressor, noise gate, drives,
+- **Before the Amp block** (the "preamp input" position): wah, compressor, noise gate, drives,
   boosts, pre-amp EQ. These hit the front of the amp like pedals into the input.
-- **After the Amp + Cab blocks** (the "effects-loop" position): modulation, delay, reverb. These sit
-  post-distortion, so repeats and washes stay articulate — exactly what an amp's FX loop achieves.
+- **After the Amp + Cab blocks** (the "effects-loop" position): volume (swells), modulation, delay,
+  reverb. These sit post-distortion, so repeats and washes stay articulate — exactly what an amp's FX
+  loop achieves. (Volume placement details above.)
 
 This is what "send/return loops simulated in the pedal" means here: it is achieved **entirely internally**
 by placement, and is the default for every preset.

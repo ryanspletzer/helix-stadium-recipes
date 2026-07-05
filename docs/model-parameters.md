@@ -96,7 +96,8 @@ dialed in:
 
 - **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify),
   `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from the Agoura
-  pattern), `US Tweedman`.
+  pattern), `US Tweedman`, `Brit Plexi Nrm` (Legacy — expect the HX-era all-knob pattern like
+  `Das Benzin Mega`).
 - **Drives:** `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
 - **Modulation:** `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).

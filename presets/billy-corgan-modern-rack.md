@@ -8,7 +8,7 @@ songs:
   - Knights of Malta (2018)
 genre: alt rock
 amp: Das Benzin Mega (Grace Rhythm / Fuzz Wall) + Solid 100 (SLO Crunch / SLO Lead)
-  + Who Watt 103 (Jimmy Rhythm / Power Clean) + Brit Plexi (Plexi Clean / Super Trem)
+  + Who Watt 103 (Jimmy Rhythm / Power Clean) + Brit Plexi Nrm (Plexi Clean / Super Trem)
 cab: 4x12 1960 T75 (shared across all four amps)
 based_on: "The real 2022 rig itself — eight rack preamp modules sharing Mesa Strategy 500 power amps into
   one Marshall 1960 4x12 (Celestion 75s), selected by an RJM Mastermind switcher, with a shared pedalboard
@@ -54,7 +54,7 @@ This preset is the switcher you'd actually bring to a gig.
 
 **The Selmer lane is deliberately dropped.** Helix Stadium allows a maximum of four Amp blocks per
 preset (`reference/helix-stadium-manual/dynamic-dsp.md`), and this preset already spends all four on
-`Das Benzin Mega`, `Solid 100`, `Who Watt 103`, and `Brit Plexi`. The Selmer is also the least-documented
+`Das Benzin Mega`, `Solid 100`, `Who Watt 103`, and `Brit Plexi Nrm`. The Selmer is also the least-documented
 amp of the five in this set — no source pins down its exact model — and clean duty here is already
 covered by the Hiwatt's Power Clean snapshot and the Plexi's Plexi Clean snapshot. See
 `billy-corgan-modern-clean-trem.md` for the Selmer (`Essex TB30CC`) voice if you want it back.
@@ -83,7 +83,7 @@ The noise gate lives in the **Input 1 block** rather than a chain slot: Threshol
   Path 1 Output block set to **Path 2A** — the manual's own recommended serial-contiguous routing
   ("An easy way to [use both DSPs] is to set the Path 1 Output block to 'Path 2A' to route Path 1 into
   Path 2 as a contiguous, serial Path," `dynamic-dsp.md`).
-- **Path 2A (8 blocks):** Amp `Who Watt 103` → Amp `Brit Plexi` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
+- **Path 2A (8 blocks):** Amp `Who Watt 103` → Amp `Brit Plexi Nrm` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
   Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz) → `Volume` (EXP 2
   swells — before the time effects so trails ring past the cut; vs the trem the order is audibly moot) →
   `60s Bias Trem` (off) → `Script Mod Phase` (off) → `Transistor Tape` → `Dynamic Plate`.
@@ -114,7 +114,7 @@ shared Cab block, without prescribing a blend ratio here.
 | 6 | Amp | `Solid 100` | **Channel** Normal (crunch, Drive 4.5) / Overdrive (lead, Drive 6.0), snapshot-switched; **Normal Mode** Crunch, **Normal Bright** Off; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level **-12.0 dB** (starting trim — 0.0 dB confirmed to clip the Powercab); Sag Stock, Ripple Stock; Z PrePost 3.0 (default), Hype at factory default | 1A | Soldano SLO-100 — SLO Crunch, SLO Lead; Normal Mode Clean = the SLO's famous clean if you want to trade a snapshot for it |
 | — | Output | Path 1 → **Path 2A** | serial-contiguous routing | 1A | see Routing above |
 | 7 | Amp | `Who Watt 103` | **Channel** Jumped, Normal Drive 6.5, Bright Drive 6.0 (Power Clean drops both to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level -10.0 dB (range -40 to +10; starting trim — ear-match to the Solid 100 lane), Sag Stock, Ripple Stock, Z PrePost 3.0 (default), Hype at factory default | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
-| 8 | Amp | `Brit Plexi` | Channel Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level -4.0 dB (starting trim), Sag Stock, Ripple Stock, Z PrePost/Hype at factory default | 2A | Marshall Super Lead 100 — Plexi Clean, Super Trem |
+| 8 | Amp | `Brit Plexi Nrm` | Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0; Level and Sag/Ripple/Bias/Bias X expected as 0–10 knobs per the HX-era pattern — Level ~4.0, rest at defaults (confirm labels on unit) | 2A | Marshall Super Lead 100 Normal channel — **Legacy by DSP necessity**: three Agoura amps + this lane exceeded the path's DSP, and this preset only uses the Normal channel anyway (see DSP budget) |
 | 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused until the optional Who Watt blend; then nudge Delay fractions of a ms to phase-align) | 2A | the one shared cab for all four amps; flip Angle to 45° before lowering High Cut if the high-gain lanes read fizzy |
 | 10 | Volume | `Volume` (Mono) | Position → EXP 2 (auto-assign); remaining params (confirm labels on unit) | 2A | always on; post-cab, pre-delay so swells keep the amp character and trails ring past the cut |
 | 11 | Tremolo | `60s Bias Trem` | Speed 3.0, Intensity 5.5, Mode Tremolo (confirm spelling — may read "Tremolog"), Level 0.0 dB; off by default | 2A | snapshot-controlled (Super Trem); order vs the Volume block is audibly moot — both are gain multipliers |
@@ -124,9 +124,10 @@ shared Cab block, without prescribing a blend ratio here.
 
 ### A note on units (so they match the Helix UI)
 
-- Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; on the three **Agoura** amps
-  (`Solid 100`, `Who Watt 103`, `Brit Plexi`), **Level** is **dB** and **Sag/Ripple** are selectors
-  defaulting to **Stock**.
+- Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; on the two **Agoura** amps
+  (`Solid 100`, `Who Watt 103`), **Level** is **dB** and **Sag/Ripple** read **Stock ±10.0**.
+- `Brit Plexi Nrm` is a **Legacy** model — expect the HX-era pattern (`Das Benzin Mega`-style 0–10
+  knobs, Level not in dB); confirm its labels on the unit and record them in the index.
 - Exception (**confirmed** — `../docs/model-parameters.md`): `Das Benzin Mega` is HX-era, so its
   **Level, Deep, Sag, Ripple, Bias, Bias X** are all **0.0–10.0 knobs** — Level is **not** dB. Mind this
   when level-matching the four lanes: three lanes trim in dB, this one on a 0–10 knob.
@@ -177,8 +178,8 @@ shared Cab block, without prescribing a blend ratio here.
 | 4 | SLO Lead | `Solid 100` | **Channel** Overdrive; `Kinky Boost` **ON**; delay/reverb **Mix** up |
 | 5 | Jimmy Rhythm | `Who Watt 103` | **Normal Drive 6.5 / Bright Drive 6.0**; pedals off |
 | 6 | Power Clean | `Who Watt 103` | Both **Drives** snapshot-dropped to **4.0** — the set's clean |
-| 7 | Plexi Clean | `Brit Plexi` | `60s Bias Trem` **OFF** — Super Tremolo's non-modulated side |
-| 8 | Super Trem | `Brit Plexi` | `60s Bias Trem` **ON** |
+| 7 | Plexi Clean | `Brit Plexi Nrm` | `60s Bias Trem` **OFF** — Super Tremolo's non-modulated side |
+| 8 | Super Trem | `Brit Plexi Nrm` | `60s Bias Trem` **ON** |
 
 In every snapshot, the three amps not listed as **Active** are bypassed — only the active lane processes
 signal, per the series-with-one-unbypassed convention described in Routing above.
@@ -240,7 +241,7 @@ EX2 toe switches (Control B / Control D), keeping them reachable without leaving
     Normal is a tighter crunch.
   - `Who Watt 103` (Hiwatt DR-103) — grinds loud and late; the Jumped channel plus a high Master (8.0)
     puts breakup close to gig volume, don't compensate by cranking Drive past ~7.
-  - `Brit Plexi` (Marshall Super Lead 100) — the lower-gain Normal channel here covers clean/crunch
+  - `Brit Plexi Nrm` (Marshall Super Lead 100) — the lower-gain Normal channel here covers clean/crunch
     rhythm and the tremolo-equipped lane, not a dimed lead voicing.
 
 ## Powercab setup
@@ -258,11 +259,17 @@ This preset flirts with Helix Stadium's DSP limits, so budget it deliberately
   exactly that budget (2 on Path 1A, 2 on Path 2A). Up to **eight Cab blocks** are allowed per preset;
   this preset uses just **one**.
 - **Amp and Reverb blocks are the most DSP-hungry block types**, and "some models may use more DSP than
-  others in the same category [...] especially true with Agoura Amp models" (`dynamic-dsp.md`). Three of
-  the four amps here (`Solid 100`, `Who Watt 103`, `Brit Plexi`) are Agoura models; `Das Benzin Mega` is
-  an HX-era model. A bypassed block still reserves its DSP allocation — turning a pedal or amp off in a
-  snapshot doesn't free up horsepower for something else, so the budget above is what the preset costs
-  regardless of which snapshot is active.
+  others in the same category [...] especially true with Agoura Amp models" (`dynamic-dsp.md`). Two of
+  the four amps here (`Solid 100`, `Who Watt 103`) are Agoura models; `Das Benzin Mega` and
+  `Brit Plexi Nrm` are HX-era/Legacy. A bypassed block still reserves its DSP allocation — turning a
+  pedal or amp off in a snapshot doesn't free up horsepower for something else, so the budget above is
+  what the preset costs regardless of which snapshot is active.
+- **Observed limit (2026-07):** with three Agoura amps — `Solid 100`, `Who Watt 103`, and the Agoura
+  `Brit Plexi` — plus `Das Benzin Mega`, the unit refused the load; hence the Plexi lane runs the
+  **Legacy** `Brit Plexi Nrm` instead. It's the cheapest demotion: this preset only uses the Normal channel at
+  Drive 4.0, so the Legacy single-channel model gives up nothing the preset actually uses. (Demoting
+  `Solid 100` would cost the Channel snapshot-switch; Legacy `Who Watt 100` is Brilliant-channel-only
+  and would cost the Jumped voice.)
 - **Mitigations already designed in:** every effect block is mono; all four amps share one Cab block
   instead of four; and the serial Path 1 → Path 2A routing spreads the four amps two-per-DSP, which is the
   manual's own recommended template approach for DSP-heavy multi-amp presets.
@@ -270,8 +277,10 @@ This preset flirts with Helix Stadium's DSP limits, so budget it deliberately
   isn't published, so confirm on the unit):
   1. Drop `Dynamic Plate` to the Legacy `Plate` model.
   2. Drop `Tycoctavia Fuzz` (the least-used pedal in this preset).
-  3. As a last resort, remove `Brit Plexi` and `60s Bias Trem` entirely and fall back to the standalone
-     `billy-corgan-modern-clean-trem.md` preset for that lane.
+  3. Swap `Who Watt 103` for the Legacy `Who Watt 100` (Brilliant channel only — the Jumped voice is
+     lost; approximate with Drive/Presence up).
+  4. As a last resort, remove `Brit Plexi Nrm` and `60s Bias Trem` entirely and fall back to the
+     standalone `billy-corgan-modern-clean-trem.md` preset for that lane.
 
 ## References / sources
 

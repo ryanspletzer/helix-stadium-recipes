@@ -114,7 +114,7 @@ shared Cab block, without prescribing a blend ratio here.
 | 6 | Amp | `Solid 100` | **Channel** Normal (crunch, Drive 4.5) / Overdrive (lead, Drive 6.0), snapshot-switched; **Normal Mode** Crunch, **Normal Bright** Off; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level **-12.0 dB** (starting trim — 0.0 dB confirmed to clip the Powercab); Sag Stock, Ripple Stock; Z PrePost 3.0 (default), Hype at factory default | 1A | Soldano SLO-100 — SLO Crunch, SLO Lead; Normal Mode Clean = the SLO's famous clean if you want to trade a snapshot for it |
 | — | Output | Path 1 → **Path 2A** | serial-contiguous routing | 1A | see Routing above |
 | 7 | Amp | `Who Watt 103` | **Channel** Jumped, Normal Drive 6.5, Bright Drive 6.0 (Power Clean drops both to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level -10.0 dB (range -40 to +10; starting trim — ear-match to the Solid 100 lane), Sag Stock, Ripple Stock, Z PrePost 3.0 (default), Hype at factory default | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
-| 8 | Amp | `Brit Trem Nrm` | Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0; Level and Sag/Ripple/Bias/Bias X expected as 0–10 knobs per the HX-era pattern — Level ~4.0, rest at defaults (confirm labels on unit) | 2A | Marshall JTM-50 Normal channel — Marshall's **tremolo-model family**, the '69 Super Tremolo's closest catalog relative; non-Agoura ("Guitar" tier) to fit the DSP budget. The amp model has no trem circuit — the `60s Bias Trem` block supplies it. `Brit Trem Jump` = fuller jumped voice if wanted |
+| 8 | Amp | `Brit Trem Nrm` | Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level ~4.0 (0–10 knob — ear-match to the trimmed lanes), Sag 5.0, Hum 5.0, Bias 5.0, Bias X 5.0 | 2A | Marshall JTM-50 Normal channel — Marshall's **tremolo-model family**, the '69 Super Tremolo's closest catalog relative; non-Agoura ("Guitar" tier) to fit the DSP budget. The amp model has no trem circuit — the `60s Bias Trem` block supplies it. `Brit Trem Jump` = fuller jumped voice if wanted |
 | 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused until the optional Who Watt blend; then nudge Delay fractions of a ms to phase-align) | 2A | the one shared cab for all four amps; flip Angle to 45° before lowering High Cut if the high-gain lanes read fizzy |
 | 10 | Volume | `Volume` (Mono) | Position → EXP 2 (auto-assign); remaining params (confirm labels on unit) | 2A | always on; post-cab, pre-delay so swells keep the amp character and trails ring past the cut |
 | 11 | Tremolo | `60s Bias Trem` | Speed 3.0, Intensity 5.5, Mode Tremolo (confirm spelling — may read "Tremolog"), Level 0.0 dB; off by default | 2A | snapshot-controlled (Super Trem); order vs the Volume block is audibly moot — both are gain multipliers |
@@ -126,9 +126,9 @@ shared Cab block, without prescribing a blend ratio here.
 
 - Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; on the two **Agoura** amps
   (`Solid 100`, `Who Watt 103`), **Level** is **dB** and **Sag/Ripple** read **Stock ±10.0**.
-- `Brit Trem Nrm` is a non-Agoura **"Guitar"-tier** model — expect the HX-era pattern
-  (`Das Benzin Mega`-style 0–10 knobs, Level not in dB); confirm its labels on the unit and record them
-  in the index.
+- `Brit Trem Nrm` is **confirmed** (`../docs/model-parameters.md`): Drive/Bass/Mid/Treble/Presence/
+  Level/Master/Sag/Hum/Bias/Bias X, all **0.0–10.0** knobs — Level is not dB, and this model has **Hum**
+  instead of Ripple. The 5.0 values above are neutral starting points.
 - Exception (**confirmed** — `../docs/model-parameters.md`): `Das Benzin Mega` is HX-era, so its
   **Level, Deep, Sag, Ripple, Bias, Bias X** are all **0.0–10.0 knobs** — Level is **not** dB. Mind this
   when level-matching the four lanes: three lanes trim in dB, this one on a 0–10 knob.

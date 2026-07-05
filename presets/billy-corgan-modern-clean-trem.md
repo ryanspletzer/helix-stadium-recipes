@@ -155,6 +155,10 @@ a claim of exact enclosure color (a rack tremolo circuit has no enclosure to mat
   family voice on Stadium. If further research pins the Selmer down as closer to a **Treble'N'Bass** head,
   `Brit J45 Brt` (a JTM-45-style voicing) is the better substitute — try both and keep whichever reads
   closer to "between a Vox and a Marshall" on your ear.
+- **Alternative Super Tremolo stand-in:** `Brit Trem Nrm` / `Brit Trem Jump` (Marshall JTM-50 — the
+  tremolo-equipped plexi-era head, the Super Tremolo's closest catalog relative, and non-Agoura so it's
+  cheaper on DSP). The rack preset uses it for exactly that reason; here the Agoura `Brit Plexi` stays the
+  default while DSP allows.
 - **The Super Tremolo's non-trem side is just a Super Lead 100** — the `Brit Plexi` Normal channel here
   intentionally sits lower-gain (Drive 4.0) than the full-crank Plexi used in other presets in this repo,
   since this lane is meant to cover clean/crunch rhythm, not the amp's dimed lead voicing.

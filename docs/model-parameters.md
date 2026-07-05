@@ -25,6 +25,9 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 - **Vintage one-knob mod models** (Phase 90, MXR Flanger, etc.) read their sweep knob on a **0.0–10.0**
   scale mirroring the original pedal — *not* Hz — despite the manual's generic Rate=Hz-or-note table.
   Exception found so far: the Legacy `Dual Phaser`'s **Speed** *is* in Hz (0.0–15.0).
+- **HX-era power-supply params (Sag/Hum/Ripple/Bias/Bias X): keep the model's factory defaults** rather
+  than guessing "neutral" values — Line 6 tunes defaults per model, and wrong Bias/Bias X in particular
+  can make an amp sound cold or spitty. Insert a fresh block, note the defaults, record them here.
 - **Amp param sets vary per model — and by modeling era.** EQ knobs are 0.0–10.0 everywhere, but the
   Agoura pattern (`Brit Plexi`: **Level in dB**, **Sag/Ripple as Stock selectors**, no Bias) differs from
   the HX-era pattern (`Das Benzin Mega`: **Level as a 0–10 knob**, **Sag/Ripple/Bias/Bias X as 0–10
@@ -38,7 +41,8 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 |-------|--------------------|--------|
 | `Brit Plexi` (Agoura) | **Channel** Normal/Bright/Jumped; **Drive** 0–10 (Jumped splits into **Normal Drive** + **Bright Drive**; Normal/Bright show one Drive); **Bass/Mid/Treble/Presence/Master** 0–10; **Level** dB; **Sag**, **Ripple** selectors (default **Stock**); **Z PrePost** 0–10; **Hype** Off/value. No Bias / Bias X / Hum. | ✅ |
 | `Das Benzin Mega` (HX-era) | **Drive / Bass / Mid / Treble / Presence / Master** 0–10; **Level** 0.0–10.0 (a knob — **not dB**, unlike Agoura amps); **Deep**, **Sag**, **Ripple**, **Bias**, **Bias X** all 0.0–10.0 knobs (no Stock selectors). Hum not observed — confirm whether present. | ✅ |
-| `Brit Trem Nrm` (HX-era "Guitar" tier) | **Drive / Bass / Mid / Treble / Presence / Level / Master / Sag / Hum / Bias / Bias X**, all **0.0–10.0** knobs (Level is not dB — HX-era pattern). Note: has **Hum** but no Ripple, while `Das Benzin Mega` showed Ripple without Hum — HX-era power-supply params vary per model too. | ✅ |
+| `Brit Trem Nrm` (HX-era "Guitar" tier) | **Drive / Bass / Mid / Treble / Presence / Level / Master / Sag / Hum / Bias / Bias X**, all **0.0–10.0** knobs (Level is not dB — HX-era pattern). Note: has **Hum** but no Ripple. **Ear-note (2026-07):** the Normal channel alone reads dark/woolly — for clean/crunch use `Brit Trem Jump` instead. | ✅ |
+| `Brit Trem Jump` (HX-era "Guitar" tier) | **Brt Drive**, **Nrm Drive** (abbreviated labels, unlike `Who Watt 103`'s spelled-out ones), **Bass / Mid / Treble / Level / Presence / Master / Sag / Hum / Ripple / Bias / Bias X**, all **0.0–10.0**. Has **both Hum and Ripple** — the Nrm variant has Hum only; power-supply sets vary even within one amp family. | ✅ |
 | `Solid 100` (Agoura) | **Channel** Normal/Overdrive; **Normal Mode** Clean/Crunch (the SLO's Normal-channel clean/crunch switch); **Normal Bright** Off/On; **Drive / Bass / Mid / Treble / Presence / Master** 0–10; **Level** dB (-60.0 to +6.0); **Sag**, **Ripple** — **Stock ±10.0** (clarifies the "Stock selector" pattern: Stock is the center of an adjustable range); **Z PrePost** 0–10 (default **3.0**); **Hype** 0–10. | ✅ |
 | `Who Watt 103` (Agoura) | **Channel** Normal/Bright/Jumped; **Normal Drive** and **Bright Drive** 0–10 (both listed on Jumped; confirm whether Normal/Bright channels collapse to one Drive as on `Brit Plexi`); **Bass / Mid / Treble / Presence / Master** 0–10; **Level** dB — **-40.0 to +10.0** (a different range than `Solid 100`'s -60/+6: dB-Level ranges vary per amp); **Sag** Stock ±10.0; **Ripple** ±10.0 (presumably Stock-centered like Sag); **Z PrePost** 0–10 (default **3.0** — same default as `Solid 100`); **Hype** 0–10. | ✅ |
 | Input 1 block gate | **Inst 1 Gate** On/Off; **Threshold** dB; **Decay** ms (0–1000) | ✅ |

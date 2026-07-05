@@ -8,7 +8,7 @@ songs:
   - Knights of Malta (2018)
 genre: alt rock
 amp: Das Benzin Mega (Grace Rhythm / Fuzz Wall) + Solid 100 (SLO Crunch / SLO Lead)
-  + Who Watt 103 (Jimmy Rhythm / Power Clean) + Brit Trem Nrm (Plexi Clean / Super Trem)
+  + Who Watt 103 (Jimmy Rhythm / Power Clean) + Brit Trem Jump (Plexi Clean / Super Trem)
 cab: 4x12 1960 T75 (shared across all four amps)
 based_on: "The real 2022 rig itself — eight rack preamp modules sharing Mesa Strategy 500 power amps into
   one Marshall 1960 4x12 (Celestion 75s), selected by an RJM Mastermind switcher, with a shared pedalboard
@@ -54,7 +54,7 @@ This preset is the switcher you'd actually bring to a gig.
 
 **The Selmer lane is deliberately dropped.** Helix Stadium allows a maximum of four Amp blocks per
 preset (`reference/helix-stadium-manual/dynamic-dsp.md`), and this preset already spends all four on
-`Das Benzin Mega`, `Solid 100`, `Who Watt 103`, and `Brit Trem Nrm`. The Selmer is also the least-documented
+`Das Benzin Mega`, `Solid 100`, `Who Watt 103`, and `Brit Trem Jump`. The Selmer is also the least-documented
 amp of the five in this set — no source pins down its exact model — and clean duty here is already
 covered by the Hiwatt's Power Clean snapshot and the Plexi's Plexi Clean snapshot. See
 `billy-corgan-modern-clean-trem.md` for the Selmer (`Essex TB30CC`) voice if you want it back.
@@ -83,7 +83,7 @@ The noise gate lives in the **Input 1 block** rather than a chain slot: Threshol
   Path 1 Output block set to **Path 2A** — the manual's own recommended serial-contiguous routing
   ("An easy way to [use both DSPs] is to set the Path 1 Output block to 'Path 2A' to route Path 1 into
   Path 2 as a contiguous, serial Path," `dynamic-dsp.md`).
-- **Path 2A (8 blocks):** Amp `Who Watt 103` → Amp `Brit Trem Nrm` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
+- **Path 2A (8 blocks):** Amp `Who Watt 103` → Amp `Brit Trem Jump` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
   Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz) → `Volume` (EXP 2
   swells — before the time effects so trails ring past the cut; vs the trem the order is audibly moot) →
   `60s Bias Trem` (off) → `Script Mod Phase` (off) → `Transistor Tape` → `Dynamic Plate`.
@@ -114,7 +114,7 @@ shared Cab block, without prescribing a blend ratio here.
 | 6 | Amp | `Solid 100` | **Channel** Normal (crunch, Drive 4.5) / Overdrive (lead, Drive 6.0), snapshot-switched; **Normal Mode** Crunch, **Normal Bright** Off; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level **-12.0 dB** (starting trim — 0.0 dB confirmed to clip the Powercab); Sag Stock, Ripple Stock; Z PrePost 3.0 (default), Hype at factory default | 1A | Soldano SLO-100 — SLO Crunch, SLO Lead; Normal Mode Clean = the SLO's famous clean if you want to trade a snapshot for it |
 | — | Output | Path 1 → **Path 2A** | serial-contiguous routing | 1A | see Routing above |
 | 7 | Amp | `Who Watt 103` | **Channel** Jumped, Normal Drive 6.5, Bright Drive 6.0 (Power Clean drops both to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level -10.0 dB (range -40 to +10; starting trim — ear-match to the Solid 100 lane), Sag Stock, Ripple Stock, Z PrePost 3.0 (default), Hype at factory default | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
-| 8 | Amp | `Brit Trem Nrm` | Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level ~4.0 (0–10 knob — ear-match to the trimmed lanes), Sag 5.0, Hum 5.0, Bias 5.0, Bias X 5.0 | 2A | Marshall JTM-50 Normal channel — Marshall's **tremolo-model family**, the '69 Super Tremolo's closest catalog relative; non-Agoura ("Guitar" tier) to fit the DSP budget. The amp model has no trem circuit — the `60s Bias Trem` block supplies it. `Brit Trem Jump` = fuller jumped voice if wanted |
+| 8 | Amp | `Brit Trem Jump` | Nrm Drive 4.0, Brt Drive 3.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level ~4.0 (0–10 knob — ear-match to the trimmed lanes); Sag/Hum/Ripple/Bias/Bias X at the model's **factory defaults** (note and record them) | 2A | Marshall JTM-50, jumped channels — Marshall's **tremolo-model family**, the '69 Super Tremolo's closest catalog relative; non-Agoura ("Guitar" tier) to fit the DSP budget. Jumped because the Normal channel alone reads dark/woolly (confirmed by ear). The amp model has no trem circuit — the `60s Bias Trem` block supplies it |
 | 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused until the optional Who Watt blend; then nudge Delay fractions of a ms to phase-align) | 2A | the one shared cab for all four amps; flip Angle to 45° before lowering High Cut if the high-gain lanes read fizzy |
 | 10 | Volume | `Volume` (Mono) | Position → EXP 2 (auto-assign); remaining params (confirm labels on unit) | 2A | always on; post-cab, pre-delay so swells keep the amp character and trails ring past the cut |
 | 11 | Tremolo | `60s Bias Trem` | Speed 3.0, Intensity 5.5, Mode Tremolo (confirm spelling — may read "Tremolog"), Level 0.0 dB; off by default | 2A | snapshot-controlled (Super Trem); order vs the Volume block is audibly moot — both are gain multipliers |
@@ -126,9 +126,9 @@ shared Cab block, without prescribing a blend ratio here.
 
 - Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; on the two **Agoura** amps
   (`Solid 100`, `Who Watt 103`), **Level** is **dB** and **Sag/Ripple** read **Stock ±10.0**.
-- `Brit Trem Nrm` is **confirmed** (`../docs/model-parameters.md`): Drive/Bass/Mid/Treble/Presence/
-  Level/Master/Sag/Hum/Bias/Bias X, all **0.0–10.0** knobs — Level is not dB, and this model has **Hum**
-  instead of Ripple. The 5.0 values above are neutral starting points.
+- `Brit Trem Jump` is **confirmed** (`../docs/model-parameters.md`): **Brt Drive / Nrm Drive** (labels
+  abbreviated on this model) plus Bass/Mid/Treble/Level/Presence/Master/Sag/Hum/Ripple/Bias/Bias X, all
+  **0.0–10.0** knobs — Level is not dB. Keep the power-supply params at the model's factory defaults.
 - Exception (**confirmed** — `../docs/model-parameters.md`): `Das Benzin Mega` is HX-era, so its
   **Level, Deep, Sag, Ripple, Bias, Bias X** are all **0.0–10.0 knobs** — Level is **not** dB. Mind this
   when level-matching the four lanes: three lanes trim in dB, this one on a 0–10 knob.
@@ -179,8 +179,8 @@ shared Cab block, without prescribing a blend ratio here.
 | 4 | SLO Lead | `Solid 100` | **Channel** Overdrive; `Kinky Boost` **ON**; delay/reverb **Mix** up |
 | 5 | Jimmy Rhythm | `Who Watt 103` | **Normal Drive 6.5 / Bright Drive 6.0**; pedals off |
 | 6 | Power Clean | `Who Watt 103` | Both **Drives** snapshot-dropped to **4.0** — the set's clean |
-| 7 | Plexi Clean | `Brit Trem Nrm` | `60s Bias Trem` **OFF** — Super Tremolo's non-modulated side |
-| 8 | Super Trem | `Brit Trem Nrm` | `60s Bias Trem` **ON** |
+| 7 | Plexi Clean | `Brit Trem Jump` | `60s Bias Trem` **OFF** — Super Tremolo's non-modulated side |
+| 8 | Super Trem | `Brit Trem Jump` | `60s Bias Trem` **ON** |
 
 In every snapshot, the three amps not listed as **Active** are bypassed — only the active lane processes
 signal, per the series-with-one-unbypassed convention described in Routing above.
@@ -242,8 +242,8 @@ EX2 toe switches (Control B / Control D), keeping them reachable without leaving
     Normal is a tighter crunch.
   - `Who Watt 103` (Hiwatt DR-103) — grinds loud and late; the Jumped channel plus a high Master (8.0)
     puts breakup close to gig volume, don't compensate by cranking Drive past ~7.
-  - `Brit Trem Nrm` (Marshall JTM-50, the tremolo-equipped plexi-era head) — the lower-gain Normal
-    channel here covers clean/crunch
+  - `Brit Trem Jump` (Marshall JTM-50, the tremolo-equipped plexi-era head, jumped channels) — covers
+    clean/crunch; the Normal channel alone reads dark/woolly, so the jumped blend is the usable voice
     rhythm and the tremolo-equipped lane, not a dimed lead voicing.
 
 ## Powercab setup
@@ -263,14 +263,15 @@ This preset flirts with Helix Stadium's DSP limits, so budget it deliberately
 - **Amp and Reverb blocks are the most DSP-hungry block types**, and "some models may use more DSP than
   others in the same category [...] especially true with Agoura Amp models" (`dynamic-dsp.md`). Two of
   the four amps here (`Solid 100`, `Who Watt 103`) are Agoura models; `Das Benzin Mega` and
-  `Brit Trem Nrm` are HX-era ("Guitar" tier). A bypassed block still reserves its DSP allocation — turning a
+  `Brit Trem Jump` are HX-era ("Guitar" tier). A bypassed block still reserves its DSP allocation — turning a
   pedal or amp off in a snapshot doesn't free up horsepower for something else, so the budget above is
   what the preset costs regardless of which snapshot is active.
 - **Observed limit (2026-07):** with three Agoura amps — `Solid 100`, `Who Watt 103`, and the Agoura
   `Brit Plexi` — plus `Das Benzin Mega`, the unit refused the load; hence the Plexi lane runs the
-  non-Agoura `Brit Trem Nrm` (Marshall JTM-50) instead. It's the cheapest demotion — this preset only
-  uses a low-drive Normal-channel voice, which the JTM-50 covers — and an upgrade in lineage: the
-  Brit Trem family is Marshall's tremolo-equipped head, the Super Tremolo's closest catalog relative.
+  non-Agoura `Brit Trem Jump` (Marshall JTM-50, jumped) instead. It's the cheapest demotion — this
+  preset only uses a low-drive clean/crunch voice, which the jumped JTM-50 covers — and an upgrade in
+  lineage: the Brit Trem family is Marshall's tremolo-equipped head, the Super Tremolo's closest
+  catalog relative.
   (Demoting `Solid 100` would cost the Channel snapshot-switch; Legacy `Who Watt 100` is
   Brilliant-channel-only and would cost the Jumped voice.)
 - **Mitigations already designed in:** every effect block is mono; all four amps share one Cab block
@@ -282,7 +283,7 @@ This preset flirts with Helix Stadium's DSP limits, so budget it deliberately
   2. Drop `Tycoctavia Fuzz` (the least-used pedal in this preset).
   3. Swap `Who Watt 103` for the Legacy `Who Watt 100` (Brilliant channel only — the Jumped voice is
      lost; approximate with Drive/Presence up).
-  4. As a last resort, remove `Brit Trem Nrm` and `60s Bias Trem` entirely and fall back to the
+  4. As a last resort, remove `Brit Trem Jump` and `60s Bias Trem` entirely and fall back to the
      standalone `billy-corgan-modern-clean-trem.md` preset for that lane.
 
 ## References / sources

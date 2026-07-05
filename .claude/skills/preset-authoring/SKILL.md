@@ -47,8 +47,8 @@ Read these (they hold the facts and rules so you don't have to re-research):
    `Dual Phaser` (Legacy) only) — **or when the DSP budget forces a demotion in a multi-amp preset**;
    then swap to the non-Agoura model that best covers the voice the preset actually uses, preferring
    the "Guitar" tier over "Legacy Guitar" (worked example: the Plexi lane in
-   `presets/billy-corgan-modern-rack.md` runs `Brit Trem Nrm` — the JTM-50 covers the low-drive
-   Normal-channel voice and is the Super Tremolo's closest catalog relative).
+   `presets/billy-corgan-modern-rack.md` runs `Brit Trem Jump` — the jumped JTM-50 covers the low-drive
+   clean/crunch voice and is the Super Tremolo's closest catalog relative).
 4. **Order the chain** per `signal-chain-conventions.md`: pre-amp effects (wah, comp, gate, drive, EQ)
    before the Amp; time-based effects (mod, delay, reverb) after Amp+Cab to **simulate effects-loop
    placement** entirely inside the unit. The rig is all-internal — only reserve a `Send/Return`/`FX Loop`

@@ -113,7 +113,7 @@ shared Cab block, without prescribing a blend ratio here.
 | 5 | Amp | `Das Benzin Mega` | Drive 5.5, Bass 5.0, Mid 6.5, Treble 6.0, Presence 6.5, Master 7.0, Level ~4.5 (0–10 knob, **not dB** — snapshot-controlled; ear-match this lane to the trimmed Agoura lanes), Deep 5.0, Sag 5.0, Ripple 5.0, Bias 5.0, Bias X 5.0 | 1A | Diezel VH4 Mega channel — high-gain core (Grace Rhythm, Fuzz Wall) |
 | 6 | Amp | `Solid 100` | **Channel** Normal (crunch, Drive 4.5) / Overdrive (lead, Drive 6.0), snapshot-switched; **Normal Mode** Crunch, **Normal Bright** Off; Bass 5.5, Mid 5.0, Treble 6.0, Presence 6.0, Master 6.5, Level **-12.0 dB** (starting trim — 0.0 dB confirmed to clip the Powercab); Sag Stock, Ripple Stock; Z PrePost 3.0 (default), Hype at factory default | 1A | Soldano SLO-100 — SLO Crunch, SLO Lead; Normal Mode Clean = the SLO's famous clean if you want to trade a snapshot for it |
 | — | Output | Path 1 → **Path 2A** | serial-contiguous routing | 1A | see Routing above |
-| 7 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5 (Power Clean snapshot drops Drive to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level -10.0 dB (starting trim — Master 8.0 runs hot; ear-match to the Solid 100 lane) | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
+| 7 | Amp | `Who Watt 103` | **Channel** Jumped, Normal Drive 6.5, Bright Drive 6.0 (Power Clean drops both to 4.0), Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level -10.0 dB (range -40 to +10; starting trim — ear-match to the Solid 100 lane), Sag Stock, Ripple Stock, Z PrePost 3.0 (default), Hype at factory default | 2A | Hiwatt DR-103 — Jimmy Rhythm, Power Clean |
 | 8 | Amp | `Brit Plexi` | Channel Normal, Drive 4.0, Bass 5.5, Mid 5.5, Treble 5.0, Presence 4.5, Master 6.0, Level -4.0 dB (starting trim), Sag Stock, Ripple Stock, Z PrePost/Hype at factory default | 2A | Marshall Super Lead 100 — Plexi Clean, Super Trem |
 | 9 | Cab | `4x12 1960 T75` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused until the optional Who Watt blend; then nudge Delay fractions of a ms to phase-align) | 2A | the one shared cab for all four amps; flip Angle to 45° before lowering High Cut if the high-gain lanes read fizzy |
 | 10 | Volume | `Volume` (Mono) | Position → EXP 2 (auto-assign); remaining params (confirm labels on unit) | 2A | always on; post-cab, pre-delay so swells keep the amp character and trails ring past the cut |
@@ -159,7 +159,8 @@ shared Cab block, without prescribing a blend ratio here.
 > snapshot-controlled automatically, but **parameter values are not** — a value edited in one snapshot
 > changes in all of them by default. Before dialing, enable **Snapshot Control** on: each amp's **Level**
 > (level-matching all four lanes so none reads louder or quieter than the others is **the** critical step
-> in this preset), `Solid 100`'s **Channel**, `Who Watt 103`'s **Drive**, and the delay/reverb **Mix**.
+> in this preset), `Solid 100`'s **Channel**, `Who Watt 103`'s **Normal/Bright Drive**, and the
+> delay/reverb **Mix**.
 > Enable it by **press-and-turning** the parameter's knob, or tap the parameter → **Snapshot Ctrl** ON; a
 > controlled value shows **white / in brackets** `[ ]`. Keep **Discard Edits OFF** and **save the preset
 > once** when done.
@@ -174,8 +175,8 @@ shared Cab block, without prescribing a blend ratio here.
 | 2 | Fuzz Wall | `Das Benzin Mega` | `Jumbo Fuzz` **ON**; delay **Mix** ~18% |
 | 3 | SLO Crunch | `Solid 100` | **Channel** Normal; pedals off |
 | 4 | SLO Lead | `Solid 100` | **Channel** Overdrive; `Kinky Boost` **ON**; delay/reverb **Mix** up |
-| 5 | Jimmy Rhythm | `Who Watt 103` | **Drive** 6.5; pedals off |
-| 6 | Power Clean | `Who Watt 103` | **Drive** snapshot-dropped to **4.0** — the set's clean |
+| 5 | Jimmy Rhythm | `Who Watt 103` | **Normal Drive 6.5 / Bright Drive 6.0**; pedals off |
+| 6 | Power Clean | `Who Watt 103` | Both **Drives** snapshot-dropped to **4.0** — the set's clean |
 | 7 | Plexi Clean | `Brit Plexi` | `60s Bias Trem` **OFF** — Super Tremolo's non-modulated side |
 | 8 | Super Trem | `Brit Plexi` | `60s Bias Trem` **ON** |
 

@@ -51,7 +51,7 @@ Threshold ~-60 dB — since a Hiwatt's clean/crunch range doesn't need aggressiv
 |---|-------|-------|--------------------------|------|-------|
 | 1 | Boost | `Deranged Master` | Drive 3.5, Bass 3.0, Treble 6.5, Level +2.0 dB; off by default | 1A | Beano Boost stand-in; keep Bass low for the Rangemaster voice |
 | 2 | Fuzz | `Jumbo Fuzz` | Drive 65%, Bass 50%, Mid 55%, Treble 55%, Output 55% (set for unity); off by default | 1A | Evil Eye MkIII stand-in; Legacy by necessity — the platform's only Tone Bender; `Arbitrator Fuzz` (Fuzz Face, current) is the fallback if it doesn't sit right |
-| 3 | Amp | `Who Watt 103` | **Channel** Jumped, Drive 6.5, Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level -10.0 dB (starting trim — Master 8.0 runs hot; see `../docs/signal-chain-conventions.md` → Output-level normalization) | 1A | the Custom Jimmy runs hotter than a stock DR-103 — Hiwatts grind loud and late, hence Jumped + high Master |
+| 3 | Amp | `Who Watt 103` | **Channel** Jumped, Normal Drive 6.5, Bright Drive 6.0, Bass 4.5, Mid 6.5, Treble 6.5, Presence 6.0, Master 8.0, Level -10.0 dB (range -40 to +10; starting trim — Master 8.0 runs hot; see `../docs/signal-chain-conventions.md` → Output-level normalization), Sag Stock, Ripple Stock, Z PrePost 3.0 (default), Hype at factory default | 1A | the Custom Jimmy runs hotter than a stock DR-103 — Hiwatts grind loud and late, hence Jumped + high Master |
 | 4 | Cab | `4x12 Who Watt 100` | Mic `57 Dynamic`, Position Cap Edge, Angle 0°, Distance ~2.5 in, Low Cut 80 Hz, High Cut 9.5 kHz, Level 0.0 dB, Cab 2 No Cab (Pan Center / Delay 0.0 ms — unused) | 1A | Hiwatt AP Fane — the Fanes are load-bearing for Hiwatt punch; see alternative below |
 | 5 | Phaser | `Script Mod Phase` | Rate ~2.5 (0–10), Mix 100%, Level 0.0 dB; off by default | 1A | MXR Phase 90 stand-in; confirmed set — Rate/Mix/Level only, no Headroom |
 | 6 | Delay | `Transistor Tape` | Time 300 ms, Feedback 15%, Wow/Flutter 3.0, Mix 10%, Level 0.0 dB, Headroom +3.0 dB, Trails Off | 1A | post-amp = "in the loop"; fixed ms so repeats don't depend on preset/global BPM — flip to note values + tap for tempo-synced songs |
@@ -64,7 +64,10 @@ instead of matching each amp to its period-correct partner.
 ### A note on units (so they match the Helix UI)
 
 - Amp **EQ knobs** are **0.0–10.0**; amp **Level** is **dB**; **Sag/Ripple** default to **Stock**.
-- `Who Watt 103`'s **Channel** selector (Normal/Bright/Jumped) is snapshot-controllable.
+- `Who Watt 103` is **confirmed** (`../docs/model-parameters.md`): Channel Normal/Bright/Jumped
+  (snapshot-controllable), **Normal Drive + Bright Drive** on Jumped, EQ/Master 0–10, **Level** dB
+  (**-40.0 to +10.0** — a wider range than other Agoura amps), Sag/Ripple Stock ±10.0, Z PrePost 3.0
+  default, Hype 0–10.
 - The **Input-block gate**'s **Threshold** is **dB**, **Decay** is **ms (0–1000)**.
 - Delay **Time** is **ms** (or note values); **Feedback**/**Mix** are **%**; **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
@@ -81,15 +84,16 @@ instead of matching each amp to its period-correct partner.
 > [!TIP]
 > **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
 > snapshot-controlled automatically, but **parameter values are not**.
-> Enable **Snapshot Control** on the amp **Drive** (it differs per snapshot below) and on the delay/reverb
+> Enable **Snapshot Control** on the amp's **Normal Drive and Bright Drive** (both differ per snapshot
+> below) and on the delay/reverb
 > **Mix**. Enable it by **press-and-turning** the parameter's knob, or tap the parameter → **Snapshot
 > Ctrl** ON; a controlled value shows **white / in brackets** `[ ]`. Keep **Discard Edits OFF** and save the
 > preset once when done.
 
 | Snapshot | What changes |
 |----------|--------------|
-| Power Clean | Amp **Drive** snapshot-dropped to **4.0** — glassy, loud Hiwatt headroom instead of grind |
-| Jimmy Rhythm | Amp **Drive 6.5** (base); all pedals OFF — the core rhythm voice |
+| Power Clean | Both **Normal/Bright Drive** snapshot-dropped to **4.0** — glassy, loud Hiwatt headroom instead of grind |
+| Jimmy Rhythm | **Normal Drive 6.5 / Bright Drive 6.0** (base); all pedals OFF — the core rhythm voice |
 | Beano Grind | `Deranged Master` ON — pushes the Jumped channel into a tighter, more aggressive grind |
 | Fuzz Wall | `Jumbo Fuzz` ON; delay **Mix** up |
 

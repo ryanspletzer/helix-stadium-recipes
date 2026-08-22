@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       # Recipes must use only real, catalogued Helix Stadium model names and
       # obey the Powercab cab-block coupling. Stdlib-only, no deps to install.

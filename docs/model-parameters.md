@@ -44,6 +44,7 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 | `Brit Trem Nrm` (HX-era "Guitar" tier) | **Drive / Bass / Mid / Treble / Presence / Level / Master / Sag / Hum / Bias / Bias X**, all **0.0–10.0** knobs (Level is not dB — HX-era pattern). Note: has **Hum** but no Ripple. **Ear-note (2026-07):** the Normal channel alone reads dark/woolly — for clean/crunch use `Brit Trem Jump` instead. | ✅ |
 | `Brit Trem Jump` (HX-era "Guitar" tier) | **Brt Drive**, **Nrm Drive** (abbreviated labels, unlike `Who Watt 103`'s spelled-out ones), **Bass / Mid / Treble / Level / Presence / Master / Sag / Hum / Ripple / Bias / Bias X**, all **0.0–10.0**. Has **both Hum and Ripple** — the Nrm variant has Hum only; power-supply sets vary even within one amp family. | ✅ |
 | `Solid 100` (Agoura) | **Channel** Normal/Overdrive; **Normal Mode** Clean/Crunch (the SLO's Normal-channel clean/crunch switch); **Normal Bright** Off/On; **Drive / Bass / Mid / Treble / Presence / Master** 0–10; **Level** dB (-60.0 to +6.0); **Sag**, **Ripple** — **Stock ±10.0** (clarifies the "Stock selector" pattern: Stock is the center of an adjustable range); **Z PrePost** 0–10 (default **3.0**); **Hype** 0–10. | ✅ |
+| `Brit 2203MV` (Agoura) | **Jack** Low/High; **Drive / Bass / Mid / Treble / Presence / Master** 0–10; **Level** dB (-40.0 to +10.0); **Sag**, **Ripple** Stock ±10.0; **Z PrePost** 0–10 (default **3.0**); **Hype** Off/0–10. Factory defaults: Jack High, Drive 7.6, Bass 7.1, Mid 6.4, Treble 4.4, Presence 3.7, Master 4.5, Level -10.0 dB. Choosing this amp auto-adds a `4x12 1960 T75` cab block (app label "4x12 1960A T75"). | ✅ |
 | `Who Watt 103` (Agoura) | **Channel** Normal/Bright/Jumped; **Normal Drive** and **Bright Drive** 0–10 (both listed on Jumped; confirm whether Normal/Bright channels collapse to one Drive as on `Brit Plexi`); **Bass / Mid / Treble / Presence / Master** 0–10; **Level** dB — **-40.0 to +10.0** (a different range than `Solid 100`'s -60/+6: dB-Level ranges vary per amp); **Sag** Stock ±10.0; **Ripple** ±10.0 (presumably Stock-centered like Sag); **Z PrePost** 0–10 (default **3.0** — same default as `Solid 100`); **Hype** 0–10. | ✅ |
 | Input 1 block gate | **Inst 1 Gate** On/Off; **Threshold** dB; **Decay** ms (0–1000) | ✅ |
 
@@ -51,18 +52,20 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
-| Cab block (any model) | **Mic** (e.g. 57 Dynamic); **Position** (e.g. Cap Edge); **Distance** inches; **Angle** 0°/45° toggle; **Low Cut** / **High Cut** Hz (or Off); **Level** dB. Two cab slots per block, with **Pan** and **Delay** (ms) for blending/phase-aligning a second cab. Single-cab recipe defaults: **Cab 2 = No Cab**, **Pan** Center, **Delay** 0.0 ms — Pan/Delay do nothing until a second cab model is loaded; nudge Delay by fractions of a ms to phase-align a blend. | ✅ |
+| Cab block (any model) | **Mic** selector (order on unit: 57 Dynamic, 421 Dynamic, 7 Dynamic, 906 Dynamic, 30 Dynamic, 121 Ribbon, 160 Ribbon, 4038 Ribbon, 84 Ribbon, 414 Cond, 47 Cond FET, 67 Cond; default 67 Cond); **Position** a **0.0–10.0 slider** (default 4.0), *not* named spots like "Cap Edge"; **Distance** inches; **Angle** 0°/45° toggle; **Low Cut** / **High Cut** Hz (or Off); **Level** dB. Two cab slots per block, with **Pan** and **Delay** (ms) for blending/phase-aligning a second cab. Single-cab recipe defaults: **Cab 2 = No Cab**, **Pan** Center, **Delay** 0.0 ms — Pan/Delay do nothing until a second cab model is loaded; nudge Delay by fractions of a ms to phase-align a blend. | ✅ |
 
 ## Dynamics
 
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
+| `Deluxe Comp` | **Sidechain** Off/input; **Threshold** dB (default -31.9); **Ratio** buttons **2:1 / 3:1 / 4:1 / 6:1 / 10:1 / 20:1** (default 3:1); **Attack** ms (default 27); **Release** ms (default 636); **Mix** % (default 86); **Level** dB (default +6.9); **Knee** dB (default +5.3) | ✅ |
 | `LA Studio Comp` | **Peak Reduction** 0–10; **Gain** 0–10 (makeup); **Emphasis** 0–10 (sidechain HF tilt); **Mix** % (<100% = parallel compression); **Level** dB; **Type** Compress/Limit; **Sidechain** Off/input | ✅ |
 
 ## Distortion / fuzz
 
 | Model | Parameters (units) | Status |
 |-------|--------------------|--------|
+| `Top Secret OD` | Exactly two knobs, both 0.0–10.0: **Gain** (default 3.5), **Level** (default 8.1). No Tone. | ✅ |
 | `Deranged Master` | **Drive** 0–10; **Bass** 0–10; **Treble** 0–10; **Level** dB (-60.0 to +6.0). Treble-booster voicing — keep Bass low for the classic Rangemaster upper-mid push. | ✅ |
 | `Kinky Boost` | **Drive** 0.0–10.0; **Boost** Off/On; **Bright** Off/On. **No Level param** — the output push comes from Drive, and the toggles mirror the real EP Booster's internal DIP switches. | ✅ |
 | `Minotaur` | Exactly three knobs, all 0–10: **Gain**, **Tone**, **Level**. No Mix, no dB output — Level is the 0–10 output. | ✅ |
@@ -70,6 +73,12 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 | `Jumbo Fuzz` (Legacy) | **Drive / Bass / Mid / Treble / Output**, all **0–100%** — note **Output**, not Level, and percent, not 0–10. The Mid knob is a Line 6 addition (real Tone Benders have none). Legacy models aren't uniform: `Dual Phaser` (also Legacy) has Level in dB. | ✅ |
 | `Tycoctavia Fuzz` | Exactly two knobs, both 0.0–10.0: **Fuzz**, **Level** — mirrors the real Octavia's two-knob panel. No Tone/Filter (an earlier guess), no Mix, no dB output. | ✅ |
 | Other Big Muff models (`Bighorn Fuzz`, `Dark Dove Fuzz`) | Expect Sustain/Tone/Level like `Triangle Fuzz`, but not yet verified per model | 🟡 |
+
+## Volume / Pan
+
+| Model | Parameters (units) | Status |
+|-------|--------------------|--------|
+| `Volume` (app label "Volume Pedal") | **Position** % (default 100, auto-assigns to EXP 2); **Curve** Linear/Logarithmic. Nothing else. | ✅ |
 
 ## Modulation
 
@@ -100,9 +109,7 @@ Models currently used in recipes with "(confirm labels on unit)" — promote eac
 dialed in:
 
 - **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify),
-  `Essex TB30CC`, `Brit 2203MV` (EQ 0–10 / Level dB / Sag-Ripple selectors assumed from the Agoura
-  pattern), `US Tweedman`.
-- **Drives:** `Top Secret OD`, `Pocket Fuzz`, `Deluxe Comp`.
+  `Essex TB30CC`, `US Tweedman`.
+- **Drives:** `Pocket Fuzz`.
 - **Modulation:** `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).
-- **Volume/Pan:** `Volume` (Position confirmed to auto-assign to EXP 2; remaining params unverified).

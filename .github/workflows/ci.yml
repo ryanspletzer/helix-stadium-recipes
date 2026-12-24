@@ -7,6 +7,9 @@ name: CI
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -23,4 +26,9 @@ jobs:
       # Config in .markdownlint-cli2.yaml / .markdownlint.yaml; the vendored
       # manual mirror under reference/ is excluded there.
       - name: Lint Markdown
-        run: npx --yes markdownlint-cli2@0.22.1 "**/*.md"
+        run: |
+          # .npmrc holds the dependency cool-down; fail if this npm is too
+          # old to read it (min-release-age needs npm 11.10 or later).
+          npm --version
+          test "$(npm config get min-release-age)" = "3"
+          npx --yes markdownlint-cli2@0.22.1 "**/*.md"

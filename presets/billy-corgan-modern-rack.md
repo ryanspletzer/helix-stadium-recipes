@@ -39,68 +39,70 @@ tags:
 # Corgan Modern Rack
 
 The **gig-ready consolidation** of the modern-era set.
-Corgan's real 2022 rig **is** this preset's architecture: eight rack preamp modules (Diezel VH4, Reeves
-Custom Jimmy, '69 Marshall Super Tremolo, '60s Selmer, "Soul" Marshall 2203, Marshall 1959RR Super Lead,
-VamPower w/ fuzz mod, plus one more) feed shared **Mesa Strategy 500** power amps into **one** Marshall
-1960 4x12 (Celestion 75s), with an **RJM Mastermind** switcher selecting the module and a shared
-pedalboard sitting in front, plus time-based effects living in a shared switched loop.
-Snapshot-switched amp blocks running in series, sharing one cab and one pedal set, is the faithful Helix
-translation of that architecture — not a compromise version of it.
+Corgan's real 2022 rig **is** this preset's architecture: eight rack preamp modules (Diezel VH4, Reeves Custom Jimmy,
+'69 Marshall Super Tremolo, '60s Selmer, "Soul" Marshall 2203, Marshall 1959RR Super Lead, VamPower w/ fuzz mod,
+plus one more) feed shared **Mesa Strategy 500** power amps into **one** Marshall 1960 4x12 (Celestion 75s),
+with an **RJM Mastermind** switcher selecting the module and a shared pedalboard sitting in front,
+plus time-based effects living in a shared switched loop.
+Snapshot-switched amp blocks running in series, sharing one cab and one pedal set,
+is the faithful Helix translation of that architecture — not a compromise version of it.
 
-The four standalone `billy-corgan-modern-*` presets (`billy-corgan-modern-vh4.md`,
-`billy-corgan-modern-slo100.md`, `billy-corgan-modern-hiwatt.md`, `billy-corgan-modern-clean-trem.md`)
-remain the deeper single-amp versions, each with more headroom to explore one lane's parameters.
+The four standalone `billy-corgan-modern-*` presets (`billy-corgan-modern-vh4.md`, `billy-corgan-modern-slo100.md`,
+`billy-corgan-modern-hiwatt.md`, `billy-corgan-modern-clean-trem.md`) remain the deeper single-amp versions,
+each with more headroom to explore one lane's parameters.
 This preset is the switcher you'd actually bring to a gig.
 
-**The Selmer lane is deliberately dropped.** Helix Stadium allows a maximum of four Amp blocks per
-preset (`reference/helix-stadium-manual/dynamic-dsp.md`), and this preset already spends all four on
-`Das Benzin Mega`, `Solid 100`, `Who Watt 103`, and `Brit Trem Jump`. The Selmer is also the least-documented
-amp of the five in this set — no source pins down its exact model — and clean duty here is already
-covered by the Hiwatt's Power Clean snapshot and the Plexi's Plexi Clean snapshot. See
-`billy-corgan-modern-clean-trem.md` for the Selmer (`Essex TB30CC`) voice if you want it back.
+**The Selmer lane is deliberately dropped.**
+Helix Stadium allows a maximum of four Amp blocks per preset (`reference/helix-stadium-manual/dynamic-dsp.md`),
+and this preset already spends all four on `Das Benzin Mega`, `Solid 100`, `Who Watt 103`, and `Brit Trem Jump`.
+The Selmer is also the least-documented amp of the five in this set — no source pins down its exact model —
+and clean duty here is already covered by the Hiwatt's Power Clean snapshot and the Plexi's Plexi Clean snapshot.
+See `billy-corgan-modern-clean-trem.md` for the Selmer (`Essex TB30CC`) voice if you want it back.
 
-Songs listed are **representative** across the four lanes (Solara/Beguiled for the high-gain and SLO
-lanes, Silvery Sometimes and Knights of Malta for the Hiwatt/Plexi lanes) — not documented per-song rig
-notes.
+Songs listed are **representative** across the four lanes (Solara/Beguiled for the high-gain and SLO lanes,
+Silvery Sometimes and Knights of Malta for the Hiwatt/Plexi lanes) — not documented per-song rig notes.
 
 > [!NOTE]
-> `status: draft` — every model name below is unchanged from its already-verified source preset; every
-> numeric value is copied over unchanged too. The SLO-100 provenance caveat, the reverb-unconfirmed flag,
-> and the "confirm labels on unit" tags from the source presets all still apply here — see
-> `billy-corgan-modern-slo100.md` for the fuller SLO provenance note.
+> `status: draft` — every model name below is unchanged from its already-verified source preset;
+> every numeric value is copied over unchanged too.
+> The SLO-100 provenance caveat, the reverb-unconfirmed flag,
+> and the "confirm labels on unit" tags from the source presets all still apply here —
+> see `billy-corgan-modern-slo100.md` for the fuller SLO provenance note.
 
 ## Routing
 
-`dsp_paths: 2`. All effect blocks are **mono** — Corgan dislikes stereo guitar, and mono halves each
-effect's DSP cost (`reference/helix-stadium-manual/dynamic-dsp.md`: "if you're only using a mono output
-from Stadium, there is no need to use stereo models at all in your tones").
+`dsp_paths: 2`.
+All effect blocks are **mono** — Corgan dislikes stereo guitar,
+and mono halves each effect's DSP cost (`reference/helix-stadium-manual/dynamic-dsp.md`:
+"if you're only using a mono output from Stadium, there is no need to use stereo models at all in your tones").
 
-The noise gate lives in the **Input 1 block** rather than a chain slot: Threshold ~-54 dB, Decay ~120 ms
-(**ms, 0–1000**).
+The noise gate lives in the **Input 1 block** rather than a chain slot: Threshold ~-54 dB, Decay ~120 ms (**ms,
+0–1000**).
 
-- **Path 1A (6 blocks):** `Deranged Master` (off) → `Jumbo Fuzz` (off) → `Tycoctavia Fuzz` (off) →
-  `Kinky Boost` (off) → Amp `Das Benzin Mega` → Amp `Solid 100`.
-  Path 1 Output block set to **Path 2A** — the manual's own recommended serial-contiguous routing
-  ("An easy way to [use both DSPs] is to set the Path 1 Output block to 'Path 2A' to route Path 1 into
-  Path 2 as a contiguous, serial Path," `dynamic-dsp.md`).
+- **Path 1A (6 blocks):** `Deranged Master` (off) → `Jumbo Fuzz` (off) → `Tycoctavia Fuzz` (off) → `Kinky Boost` (off) →
+  Amp `Das Benzin Mega` → Amp `Solid 100`.
+  Path 1 Output block set to **Path 2A** —
+  the manual's own recommended serial-contiguous routing ("An easy way to [use both DSPs] is to set the Path 1 Output
+  block to 'Path 2A' to route Path 1 into Path 2 as a contiguous, serial Path," `dynamic-dsp.md`).
 - **Path 2A (8 blocks):** Amp `Who Watt 103` → Amp `Brit Trem Jump` → Cab `4x12 1960 T75` (Mic `57 Dynamic`,
-  Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz) → `Volume` (EXP 2
-  swells — before the time effects so trails ring past the cut; vs the trem the order is audibly moot) →
-  `60s Bias Trem` (off) → `Script Mod Phase` (off) → `Transistor Tape` → `Dynamic Plate`.
+  Position Cap Edge, Angle 0°, Distance ~2.0 in, Low Cut 85 Hz, High Cut 10.0 kHz) → `Volume` (EXP 2 swells —
+  before the time effects so trails ring past the cut;
+  vs the trem the order is audibly moot) → `60s Bias Trem` (off) → `Script Mod Phase` (off) → `Transistor Tape` →
+  `Dynamic Plate`.
 
-The four amps run in **series**, with exactly **one** unbypassed per snapshot — series amp lanes with one
-active block is this repo's convention for snapshot channel-switching
-(`docs/signal-chain-conventions.md`, option B, series variant). No Mixer level games are needed; level-
-match the four lanes with each amp's own snapshot-controlled **Level** instead.
+The four amps run in **series**, with exactly **one** unbypassed per snapshot —
+series amp lanes with one active block is this repo's convention for snapshot channel-switching
+(`docs/signal-chain-conventions.md`, option B, series variant).
+No Mixer level games are needed; level- match the four lanes with each amp's own snapshot-controlled **Level** instead.
 
-**One shared cab for all four amps** — exactly like the real rig, where every module hit the same 1960
-T75 cabinet. Be honest about the trade-off: the standalone Hiwatt preset's `4x12 Who Watt 100` Fane
-flavor and the clean-trem preset's `4x12 Greenback 25` are both lost here in favor of rig-wide
-consistency. If you want some of that character back without a second Cab block (this preset's Amp-block
-budget is already spent), the manual notes a Cab block can hold **two Cab models at once**
-("each Cab block can include up to two Cab models, two Cab IRs, or one of each," `dynamic-dsp.md`) — an
-optional experiment worth trying is blending `4x12 Who Watt 100` alongside the `4x12 1960 T75` in the
-shared Cab block, without prescribing a blend ratio here.
+**One shared cab for all four amps** — exactly like the real rig, where every module hit the same 1960 T75 cabinet.
+Be honest about the trade-off: the standalone Hiwatt preset's `4x12 Who Watt 100` Fane flavor and the clean-trem
+preset's `4x12 Greenback 25` are both lost here in favor of rig-wide consistency.
+If you want some of that character back without a second Cab block (this preset's Amp-block budget is already spent),
+the manual notes a Cab block can hold **two Cab models at once** ("each Cab block can include up to two Cab models,
+two Cab IRs, or one of each," `dynamic-dsp.md`) —
+an optional experiment worth trying is blending `4x12 Who Watt 100` alongside the `4x12 1960 T75` in the shared Cab
+block, without prescribing a blend ratio here.
 
 ## Signal chain
 
@@ -137,7 +139,9 @@ flowchart TB
     classDef off stroke-dasharray:6 4
 ```
 
-Dashed = off by default. Heavy border = amp. Numbers match the table below.
+Dashed = off by default.
+Heavy border = amp.
+Numbers match the table below.
 
 <!-- chain-diagram:end -->
 
@@ -161,52 +165,55 @@ Dashed = off by default. Heavy border = amp. Numbers match the table below.
 
 ### A note on units (so they match the Helix UI)
 
-- Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; on the two **Agoura** amps
-  (`Solid 100`, `Who Watt 103`), **Level** is **dB** and **Sag/Ripple** read **Stock ±10.0**.
-- `Brit Trem Jump` is **confirmed** (`../docs/model-parameters.md`): **Brt Drive / Nrm Drive** (labels
-  abbreviated on this model) plus Bass/Mid/Treble/Level/Presence/Master/Sag/Hum/Ripple/Bias/Bias X, all
-  **0.0–10.0** knobs — Level is not dB. Keep the power-supply params at the model's factory defaults.
-- Exception (**confirmed** — `../docs/model-parameters.md`): `Das Benzin Mega` is HX-era, so its
-  **Level, Deep, Sag, Ripple, Bias, Bias X** are all **0.0–10.0 knobs** — Level is **not** dB. Mind this
-  when level-matching the four lanes: three lanes trim in dB, this one on a 0–10 knob.
-- `Solid 100` is **confirmed** (`../docs/model-parameters.md`): adds **Normal Mode** Clean/Crunch and
-  **Normal Bright** Off/On on the Normal channel; **Level** dB (-60.0 to +6.0); Sag/Ripple **Stock
-  ±10.0**; Z PrePost and Hype 0–10.
-- The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** — a different scale
-  from the reverb's Decay.
+- Amp **EQ knobs** (Bass/Mid/Treble/Presence) are **0.0–10.0**; on the two **Agoura** amps (`Solid 100`,
+  `Who Watt 103`), **Level** is **dB** and **Sag/Ripple** read **Stock ±10.0**.
+- `Brit Trem Jump` is **confirmed** (`../docs/model-parameters.md`):
+  **Brt Drive / Nrm Drive** (labels abbreviated on this model) plus
+  Bass/Mid/Treble/Level/Presence/Master/Sag/Hum/Ripple/Bias/Bias X, all **0.0–10.0** knobs — Level is not dB.
+  Keep the power-supply params at the model's factory defaults.
+- Exception (**confirmed** — `../docs/model-parameters.md`): `Das Benzin Mega` is HX-era, so its **Level, Deep, Sag,
+  Ripple, Bias, Bias X** are all **0.0–10.0 knobs** — Level is **not** dB.
+  Mind this when level-matching the four lanes: three lanes trim in dB, this one on a 0–10 knob.
+- `Solid 100` is **confirmed** (`../docs/model-parameters.md`):
+  adds **Normal Mode** Clean/Crunch and **Normal Bright** Off/On on the Normal channel; **Level** dB (-60.0 to +6.0);
+  Sag/Ripple **Stock ±10.0**; Z PrePost and Hype 0–10.
+- The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** —
+  a different scale from the reverb's Decay.
 - Delay **Time** is **ms** (or note values via the tap-tempo icon); **Feedback** and **Mix** are **%**;
   **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
 - Mod **Rate/Speed** knobs read on a **0–10** scale unless the model's manual entry says otherwise.
-- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
-  **Level** (dB) — no Headroom param.
+- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%), **Level** (dB) —
+  no Headroom param.
 - `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
   **Level** dB (-60.0 to +6.0).
-- `Jumbo Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Mid/Treble/Output**, all
-  **0–100%** — percent knobs and an **Output** control, not the 0–10/dB pattern of current models.
-- `Tycoctavia Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Fuzz** and **Level** only, both
-  **0.0–10.0** — no Tone/Filter.
-- `Kinky Boost` is **confirmed** (`../docs/model-parameters.md`): **Drive** 0.0–10.0 plus **Boost** and
-  **Bright** Off/On toggles — no Level param; the output push comes from Drive.
+- `Jumbo Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Mid/Treble/Output**, all **0–100%** —
+  percent knobs and an **Output** control, not the 0–10/dB pattern of current models.
+- `Tycoctavia Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Fuzz** and **Level** only, both **0.0–10.0** —
+  no Tone/Filter.
+- `Kinky Boost` is **confirmed** (`../docs/model-parameters.md`):
+  **Drive** 0.0–10.0 plus **Boost** and **Bright** Off/On toggles — no Level param; the output push comes from Drive.
 - `60s Bias Trem` is **confirmed** (`../docs/model-parameters.md`): **Speed** and **Intensity** 0–10,
   **Mode** Tremolo/Vibrato selector, **Level** dB (-60.0 to +6.0).
 
 ## Snapshots
 
 > [!TIP]
-> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
-> snapshot-controlled automatically, but **parameter values are not** — a value edited in one snapshot
-> changes in all of them by default. Before dialing, enable **Snapshot Control** on: each amp's **Level**
-> (level-matching all four lanes so none reads louder or quieter than the others is **the** critical step
-> in this preset), `Solid 100`'s **Channel**, `Who Watt 103`'s **Normal/Bright Drive**, and the
-> delay/reverb **Mix**.
-> Enable it by **press-and-turning** the parameter's knob, or tap the parameter → **Snapshot Ctrl** ON; a
-> controlled value shows **white / in brackets** `[ ]`. Keep **Discard Edits OFF** and **save the preset
-> once** when done.
+> **Snapshot Control setup — do this first, or snapshots clobber each other.**
+> Block on/off is snapshot-controlled automatically, but **parameter values are not** —
+> a value edited in one snapshot changes in all of them by default.
+> Before dialing, enable **Snapshot Control** on:
+> each amp's **Level** (level-matching all four lanes so none reads louder or quieter than the others is **the**
+> critical step in this preset), `Solid 100`'s **Channel**, `Who Watt 103`'s **Normal/Bright Drive**,
+> and the delay/reverb **Mix**.
+> Enable it by **press-and-turning** the parameter's knob, or tap the parameter → **Snapshot Ctrl** ON;
+> a controlled value shows **white / in brackets** `[ ]`.
+> Keep **Discard Edits OFF** and **save the preset once** when done.
 >
-> `Deranged Master` (Beano), `Tycoctavia Fuzz`, and `Script Mod Phase` are deliberately left as **Stomp
-> toggles** rather than snapshot states, so they layer onto any snapshot — matching how his pedalboard
-> sits in front of whichever module the RJM Mastermind has selected.
+> `Deranged Master` (Beano), `Tycoctavia Fuzz`,
+> and `Script Mod Phase` are deliberately left as **Stomp toggles** rather than snapshot states,
+> so they layer onto any snapshot — matching how his pedalboard sits in front of whichever module the RJM Mastermind has
+> selected.
 
 | # | Snapshot | Active amp | Details |
 |---|----------|-------------|---------|
@@ -219,8 +226,8 @@ Dashed = off by default. Heavy border = amp. Numbers match the table below.
 | 7 | Plexi Clean | `Brit Trem Jump` | `60s Bias Trem` **OFF** — Super Tremolo's non-modulated side |
 | 8 | Super Trem | `Brit Trem Jump` | `60s Bias Trem` **ON** |
 
-In every snapshot, the three amps not listed as **Active** are bypassed — only the active lane processes
-signal, per the series-with-one-unbypassed convention described in Routing above.
+In every snapshot, the three amps not listed as **Active** are bypassed — only the active lane processes signal,
+per the series-with-one-unbypassed convention described in Routing above.
 
 ### Snapshot matrix
 
@@ -242,8 +249,8 @@ One row per block or parameter that differs between snapshots; the table above s
 | `Transistor Tape` Mix | 12% | ~18% | 12% | up | 12% | 12% | 12% | 12% |
 | `Dynamic Plate` Mix | 10% | 10% | 10% | up | 10% | 10% | 10% | 10% |
 
-**ON** / off is the block's bypass state in that snapshot; opt is optional, your call.
-— means not in play: the block or its path is off.
+**ON** / off is the block's bypass state in that snapshot; opt is optional, your call. — means not in play:
+the block or its path is off.
 Parameter rows need Snapshot Control enabled.
 A cell that says only "up", "low", or "dry" has no number in this recipe — set it by ear.
 
@@ -259,8 +266,8 @@ A cell that says only "up", "low", or "dry" has no number in this recipe — set
 | Control D (EX2 #2 toe switch) | `Script Mod Phase` (PHASE 90) toggle |
 | FX Loop slot | Not used (all-internal rig) |
 
-EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
-`../docs/platform-reference.md`.
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In):
+see `../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
@@ -284,16 +291,18 @@ flowchart TB
     style s7 stroke:#16a34a,stroke-width:5px
 ```
 
-Ring color = the LED color in the table below (approximate swatch; dashed = Off). Left to right is Stomp-slot order.
+Ring color = the LED color in the table below (approximate swatch; dashed = Off).
+Left to right is Stomp-slot order.
 
 <!-- stomp-diagram:end -->
 
-LED colors approximate each real pedal's enclosure — the closest swatch in the Helix palette, not a claim
-of exact enclosure color. The XL Floor's 12 footswitches comfortably host all 8 snapshots plus these Stomp
-toggles across its footswitch modes (Snapshot mode for 1–8, Stomp mode for the pedals below).
-This is the preset where the EX2 toe switches matter most: all 8 snapshots occupy the onboard switches in
-Snapshot mode, so `Deranged Master` (BEANO) and `Script Mod Phase` (PHASE 90) are also duplicated onto the
-EX2 toe switches (Control B / Control D), keeping them reachable without leaving Snapshot mode.
+LED colors approximate each real pedal's enclosure — the closest swatch in the Helix palette,
+not a claim of exact enclosure color.
+The XL Floor's 12 footswitches comfortably host all 8 snapshots plus these Stomp toggles across its footswitch modes
+(Snapshot mode for 1–8, Stomp mode for the pedals below).
+This is the preset where the EX2 toe switches matter most: all 8 snapshots occupy the onboard switches in Snapshot mode,
+so `Deranged Master` (BEANO) and `Script Mod Phase` (PHASE 90) are also duplicated onto the EX2 toe switches (Control B
+/ Control D), keeping them reachable without leaving Snapshot mode.
 
 | Assign to | Block | Label (real pedal) | Scribble / short | LED color (approximate) |
 |-----------|-------|---------------------|-------------------|--------------------------|
@@ -309,28 +318,31 @@ EX2 toe switches (Control B / Control D), keeping them reachable without leaving
 
 ## Dial-in notes
 
-- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear — the Fender BC
-  signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
-  With true single-coils instead, add ~1.0 to whichever amp's **Drive** is active, or lean harder on
-  `Deranged Master`'s treble boost.
-- **Level-match the four lanes first.** With one shared cab and four amps in series, a lane that reads
-  louder or quieter than the others is the single most noticeable problem a listener will hear when you
-  switch snapshots — dial each amp's snapshot-controlled **Level** before anything else.
-- **The SLO-100 lane is speculative**, same as in the standalone preset — no documented modern-era Corgan
-  rig confirms a Soldano SLO-100 rack module. See `billy-corgan-modern-slo100.md` for the fuller
-  provenance note; treat SLO Crunch/SLO Lead here as the set's imagined lead voice, not a reproduction.
-- **The Selmer lane is intentionally not here** — see the Overview above for why, and
-  `billy-corgan-modern-clean-trem.md` for that voice (`Essex TB30CC`) if you want it back.
+- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear —
+  the Fender BC signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
+  With true single-coils instead, add ~1.0 to whichever amp's **Drive** is active,
+  or lean harder on `Deranged Master`'s treble boost.
+- **Level-match the four lanes first.**
+  With one shared cab and four amps in series,
+  a lane that reads louder or quieter than the others is the single most noticeable problem a listener will hear when
+  you switch snapshots — dial each amp's snapshot-controlled **Level** before anything else.
+- **The SLO-100 lane is speculative**, same as in the standalone preset —
+  no documented modern-era Corgan rig confirms a Soldano SLO-100 rack module.
+  See `billy-corgan-modern-slo100.md` for the fuller provenance note;
+  treat SLO Crunch/SLO Lead here as the set's imagined lead voice, not a reproduction.
+- **The Selmer lane is intentionally not here** — see the Overview above for why,
+  and `billy-corgan-modern-clean-trem.md` for that voice (`Essex TB30CC`) if you want it back.
 - **Per-amp character, one line each:**
-  - `Das Benzin Mega` (Diezel VH4 Mega) — dense, high-gain, unusually clear for the gain on tap; keep Mid
-    above 6.0 so it stays mid-forward, not *Siamese*-scooped.
+  - `Das Benzin Mega` (Diezel VH4 Mega) — dense, high-gain, unusually clear for the gain on tap;
+    keep Mid above 6.0 so it stays mid-forward, not *Siamese*-scooped.
   - `Solid 100` (Soldano SLO-100) — the set's hot-rodded lead lane; Overdrive channel sings with sustain,
     Normal is a tighter crunch.
-  - `Who Watt 103` (Hiwatt DR-103) — grinds loud and late; the Jumped channel plus a high Master (8.0)
-    puts breakup close to gig volume, don't compensate by cranking Drive past ~7.
-  - `Brit Trem Jump` (Marshall JTM-50, the tremolo-equipped plexi-era head, jumped channels) — covers
-    clean/crunch; the Normal channel alone reads dark/woolly, so the jumped blend is the usable voice
-    rhythm and the tremolo-equipped lane, not a dimed lead voicing.
+  - `Who Watt 103` (Hiwatt DR-103) — grinds loud and late;
+    the Jumped channel plus a high Master (8.0) puts breakup close to gig volume,
+    don't compensate by cranking Drive past ~7.
+  - `Brit Trem Jump` (Marshall JTM-50, the tremolo-equipped plexi-era head, jumped channels) — covers clean/crunch;
+    the Normal channel alone reads dark/woolly,
+    so the jumped blend is the usable voice rhythm and the tremolo-equipped lane, not a dimed lead voicing.
 
 ## Build checklist
 
@@ -387,37 +399,39 @@ EX2 toe switches (Control B / Control D), keeping them reachable without leaving
 
 ## DSP budget
 
-This preset flirts with Helix Stadium's DSP limits, so budget it deliberately
-(`reference/helix-stadium-manual/dynamic-dsp.md`).
+This preset flirts with Helix Stadium's DSP limits,
+so budget it deliberately (`reference/helix-stadium-manual/dynamic-dsp.md`).
 
-- **Hard caps:** a maximum of **four Amp/Preamp blocks per preset, two per path** — this preset spends
-  exactly that budget (2 on Path 1A, 2 on Path 2A). Up to **eight Cab blocks** are allowed per preset;
-  this preset uses just **one**.
-- **Amp and Reverb blocks are the most DSP-hungry block types**, and "some models may use more DSP than
-  others in the same category [...] especially true with Agoura Amp models" (`dynamic-dsp.md`). Two of
-  the four amps here (`Solid 100`, `Who Watt 103`) are Agoura models; `Das Benzin Mega` and
-  `Brit Trem Jump` are HX-era ("Guitar" tier). A bypassed block still reserves its DSP allocation — turning a
-  pedal or amp off in a snapshot doesn't free up horsepower for something else, so the budget above is
-  what the preset costs regardless of which snapshot is active.
-- **Observed limit (2026-07):** with three Agoura amps — `Solid 100`, `Who Watt 103`, and the Agoura
-  `Brit Plexi` — plus `Das Benzin Mega`, the unit refused the load; hence the Plexi lane runs the
-  non-Agoura `Brit Trem Jump` (Marshall JTM-50, jumped) instead. It's the cheapest demotion — this
-  preset only uses a low-drive clean/crunch voice, which the jumped JTM-50 covers — and an upgrade in
-  lineage: the Brit Trem family is Marshall's tremolo-equipped head, the Super Tremolo's closest
-  catalog relative.
-  (Demoting `Solid 100` would cost the Channel snapshot-switch; Legacy `Who Watt 100` is
-  Brilliant-channel-only and would cost the Jumped voice.)
-- **Mitigations already designed in:** every effect block is mono; all four amps share one Cab block
-  instead of four; and the serial Path 1 → Path 2A routing spreads the four amps two-per-DSP, which is the
-  manual's own recommended template approach for DSP-heavy multi-amp presets.
-- **Honest fallback ladder**, if the unit grays out a block or refuses to add one (exact DSP headroom
-  isn't published, so confirm on the unit):
+- **Hard caps:** a maximum of **four Amp/Preamp blocks per preset, two per path** —
+  this preset spends exactly that budget (2 on Path 1A, 2 on Path 2A).
+  Up to **eight Cab blocks** are allowed per preset; this preset uses just **one**.
+- **Amp and Reverb blocks are the most DSP-hungry block types**,
+  and "some models may use more DSP than others in the same category [...] especially true with Agoura Amp models"
+  (`dynamic-dsp.md`).
+  Two of the four amps here (`Solid 100`, `Who Watt 103`) are Agoura models;
+  `Das Benzin Mega` and `Brit Trem Jump` are HX-era ("Guitar" tier).
+  A bypassed block still reserves its DSP allocation —
+  turning a pedal or amp off in a snapshot doesn't free up horsepower for something else,
+  so the budget above is what the preset costs regardless of which snapshot is active.
+- **Observed limit (2026-07):** with three Agoura amps — `Solid 100`, `Who Watt 103`, and the Agoura `Brit Plexi` —
+  plus `Das Benzin Mega`, the unit refused the load;
+  hence the Plexi lane runs the non-Agoura `Brit Trem Jump` (Marshall JTM-50, jumped) instead.
+  It's the cheapest demotion — this preset only uses a low-drive clean/crunch voice, which the jumped JTM-50 covers —
+  and an upgrade in lineage: the Brit Trem family is Marshall's tremolo-equipped head,
+  the Super Tremolo's closest catalog relative.
+  (Demoting `Solid 100` would cost the Channel snapshot-switch;
+  Legacy `Who Watt 100` is Brilliant-channel-only and would cost the Jumped voice.)
+- **Mitigations already designed in:** every effect block is mono; all four amps share one Cab block instead of four;
+  and the serial Path 1 → Path 2A routing spreads the four amps two-per-DSP,
+  which is the manual's own recommended template approach for DSP-heavy multi-amp presets.
+- **Honest fallback ladder**, if the unit grays out a block or refuses to add one (exact DSP headroom isn't published,
+  so confirm on the unit):
   1. Drop `Dynamic Plate` to the Legacy `Plate` model.
   2. Drop `Tycoctavia Fuzz` (the least-used pedal in this preset).
-  3. Swap `Who Watt 103` for the Legacy `Who Watt 100` (Brilliant channel only — the Jumped voice is
-     lost; approximate with Drive/Presence up).
-  4. As a last resort, remove `Brit Trem Jump` and `60s Bias Trem` entirely and fall back to the
-     standalone `billy-corgan-modern-clean-trem.md` preset for that lane.
+  3. Swap `Who Watt 103` for the Legacy `Who Watt 100` (Brilliant channel only — the Jumped voice is lost;
+     approximate with Drive/Presence up).
+  4. As a last resort, remove `Brit Trem Jump` and `60s Bias Trem` entirely and fall back to the standalone
+     `billy-corgan-modern-clean-trem.md` preset for that lane.
 
 ## References / sources
 

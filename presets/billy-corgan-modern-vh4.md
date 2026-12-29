@@ -32,16 +32,17 @@ tags:
 The high-gain core of the modern-era set.
 Corgan's 2022 rack rundown documents a **Diezel VH4** module (Mega channel), used live since *Machina*,
 where it was blended in an isolated cabinet.
-It's also the closest Stadium stand-in for his current core high-gain amp, the **Carstens Grace** (a
-100W EL34 signature head with unusual note clarity for its gain level, launched to pedal form as the
-2026 **Laney Supergrace**) — no VH4-vs-Grace A/B exists, so treat the Mega channel here as covering both.
+It's also the closest Stadium stand-in for his current core high-gain amp,
+the **Carstens Grace** (a 100W EL34 signature head with unusual note clarity for its gain level,
+launched to pedal form as the 2026 **Laney Supergrace**) — no VH4-vs-Grace A/B exists,
+so treat the Mega channel here as covering both.
 Songs listed are **representative modern-era heavies**, not documented per-song rig notes.
 
 > [!NOTE]
-> `status: draft` — the amp/cab/pedal model names are verified against the local allowlist, but every
-> numeric value below is a starting-point estimate.
-> No knob settings for the rack VH4 or the Carstens Grace are published anywhere; dial to taste on the
-> unit and update this file with what you land on.
+> `status: draft` — the amp/cab/pedal model names are verified against the local allowlist,
+> but every numeric value below is a starting-point estimate.
+> No knob settings for the rack VH4 or the Carstens Grace are published anywhere;
+> dial to taste on the unit and update this file with what you land on.
 
 ## Signal chain
 
@@ -63,16 +64,18 @@ flowchart LR
     classDef off stroke-dasharray:6 4
 ```
 
-Dashed = off by default. Heavy border = amp. Numbers match the table below.
+Dashed = off by default.
+Heavy border = amp.
+Numbers match the table below.
 
 <!-- chain-diagram:end -->
 
 Single path (1A).
 
-Pre-amp boosts sit in front of the amp; time-based effects sit after Amp+Cab to simulate effects-loop
-placement entirely inside the unit (`../docs/signal-chain-conventions.md`).
-The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms) rather than a chain
-block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-collie.md`.
+Pre-amp boosts sit in front of the amp; time-based effects sit after Amp+Cab to simulate effects-loop placement entirely
+inside the unit (`../docs/signal-chain-conventions.md`).
+The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms) rather than a chain block,
+so it doesn't spend a slot — same approach as `billy-corgan-mellon-collie.md`.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
 |---|-------|-------|--------------------------|------|-------|
@@ -86,32 +89,35 @@ block, so it doesn't spend a slot — same approach as `billy-corgan-mellon-coll
 
 ### A note on units (so they match the Helix UI)
 
-- `Das Benzin Mega` (HX-era, **confirmed** — `../docs/model-parameters.md`): **Drive/Bass/Mid/Treble/
-  Presence/Master** plus **Level, Deep, Sag, Ripple, Bias, Bias X** are all **0.0–10.0** knobs — unlike
-  the Agoura amps, **Level is not dB** and Sag/Ripple are knobs, not Stock selectors. The 5.0 values above
-  are neutral starting points — confirm the model's actual defaults on the unit.
-- The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** — a different scale
-  from the reverb's Decay.
+- `Das Benzin Mega` (HX-era, **confirmed** — `../docs/model-parameters.md`):
+  **Drive/Bass/Mid/Treble/ Presence/Master** plus **Level, Deep, Sag, Ripple, Bias,
+  Bias X** are all **0.0–10.0** knobs — unlike the Agoura amps, **Level is not dB** and Sag/Ripple are knobs,
+  not Stock selectors.
+  The 5.0 values above are neutral starting points — confirm the model's actual defaults on the unit.
+- The **Input-block gate**'s **Threshold** is **dB** and **Decay** is **ms (0–1000)** —
+  a different scale from the reverb's Decay.
 - Delay **Time** is **ms** (or note values via the tap-tempo icon); **Feedback** and **Mix** are **%**;
   **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
 - Mod **Rate/Speed** knobs read on a **0–10** scale unless the model's manual entry says otherwise.
-- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
-  **Level** (dB, -60.0 to +6.0) — no Headroom param.
+- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%), **Level** (dB,
+  -60.0 to +6.0) — no Headroom param.
 - `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
   **Level** dB (-60.0 to +6.0).
-- `Jumbo Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Mid/Treble/Output**, all
-  **0–100%** — percent knobs and an **Output** control, not the 0–10/dB pattern of current models.
+- `Jumbo Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Mid/Treble/Output**, all **0–100%** —
+  percent knobs and an **Output** control, not the 0–10/dB pattern of current models.
 
 ## Snapshots
 
 > [!TIP]
-> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
-> snapshot-controlled automatically, but **parameter values are not** — a value edited in one snapshot
-> changes in all of them by default. Before dialing, enable **Snapshot Control** on the amp **Level** and
-> the delay/reverb **Mix** (both differ per snapshot below). Enable it by **press-and-turning** the
-> parameter's knob, or tap the parameter → **Snapshot Ctrl** ON; a controlled value shows **white / in
-> brackets** `[ ]`. Keep **Discard Edits OFF** and **save the preset once** when done.
+> **Snapshot Control setup — do this first, or snapshots clobber each other.**
+> Block on/off is snapshot-controlled automatically, but **parameter values are not** —
+> a value edited in one snapshot changes in all of them by default.
+> Before dialing, enable **Snapshot Control** on the amp **Level** and the delay/reverb **Mix** (both differ per
+> snapshot below).
+> Enable it by **press-and-turning** the parameter's knob, or tap the parameter → **Snapshot Ctrl** ON;
+> a controlled value shows **white / in brackets** `[ ]`.
+> Keep **Discard Edits OFF** and **save the preset once** when done.
 
 | Snapshot | What changes |
 |----------|--------------|
@@ -133,8 +139,8 @@ One row per block or parameter that differs between snapshots; the table above s
 | `Transistor Tape` Mix | 12% | 12% | ~18% | up |
 | `Dynamic Plate` Mix | 10% | 10% | 10% | up |
 
-**ON** / off is the block's bypass state in that snapshot; opt is optional, your call.
-— means not in play: the block or its path is off.
+**ON** / off is the block's bypass state in that snapshot; opt is optional, your call. — means not in play:
+the block or its path is off.
 Parameter rows need Snapshot Control enabled.
 A cell that says only "up", "low", or "dry" has no number in this recipe — set it by ear.
 
@@ -150,8 +156,8 @@ A cell that says only "up", "low", or "dry" has no number in this recipe — set
 | Control D (EX2 #2 toe switch) | `Deranged Master` toggle |
 | FX Loop slot | Not used (all-internal rig) |
 
-EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
-`../docs/platform-reference.md`.
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In):
+see `../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
@@ -169,13 +175,14 @@ flowchart TB
     style s4 stroke:#16a34a,stroke-width:5px
 ```
 
-Ring color = the LED color in the table below (approximate swatch; dashed = Off). Left to right is Stomp-slot order.
+Ring color = the LED color in the table below (approximate swatch; dashed = Off).
+Left to right is Stomp-slot order.
 
 <!-- stomp-diagram:end -->
 
-LED colors approximate each real pedal's enclosure — they are not exact enclosure-color matches, just the
-closest swatch in the Helix palette (White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark
-Blue, Purple, Pink, Off).
+LED colors approximate each real pedal's enclosure — they are not exact enclosure-color matches,
+just the closest swatch in the Helix palette (White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark Blue,
+Purple, Pink, Off).
 
 | Assign to | Block | Label (real pedal) | Scribble / short | LED color (approximate) |
 |-----------|-------|---------------------|-------------------|--------------------------|
@@ -188,18 +195,19 @@ Blue, Purple, Pink, Off).
 
 ## Dial-in notes
 
-- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear — the Fender BC
-  signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
-  With true single-coils instead, add ~1.0 to amp **Drive** or lean harder on `Deranged Master`'s treble
-  boost to get back into this amp's intended voicing.
-- For the VH4's **Lead** channel voice (rather than Mega), swap the amp block to `Das Benzin Lead` — a
-  separate model in the catalog. This preset doesn't add a second amp block for it; swap it in when you
-  want that channel's voicing instead of stacking a lead lane on top.
-- Mega channel is dense and high-gain with unusual note clarity for the gain on tap — keep Mid above 6.0 so
-  it reads mid-forward rather than scooped; this is deliberately **not** the *Siamese Dream* Muff-wall
-  sound.
-- The gate is set lighter than a full-mute noise gate — enough to tighten the high-gain front end without
-  choking sustain on long lead notes.
+- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear —
+  the Fender BC signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
+  With true single-coils instead, add ~1.0 to amp **Drive** or lean harder on `Deranged Master`'s treble boost to get
+  back into this amp's intended voicing.
+- For the VH4's **Lead** channel voice (rather than Mega), swap the amp block to `Das Benzin Lead` —
+  a separate model in the catalog.
+  This preset doesn't add a second amp block for it;
+  swap it in when you want that channel's voicing instead of stacking a lead lane on top.
+- Mega channel is dense and high-gain with unusual note clarity for the gain on tap —
+  keep Mid above 6.0 so it reads mid-forward rather than scooped;
+  this is deliberately **not** the *Siamese Dream* Muff-wall sound.
+- The gate is set lighter than a full-mute noise gate —
+  enough to tighten the high-gain front end without choking sustain on long lead notes.
 
 ## Build checklist
 

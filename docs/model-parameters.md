@@ -1,10 +1,10 @@
 # Model parameter index
 
-Helix Stadium **per-model parameter sets are not documented online** — Line 6 publishes model *names*
-but not each block's control labels, units, or ranges, and the manual's generic common-parameter table
-does **not** match every model.
-So this file is the running index of parameter sets **as we discover them on the unit** (via HX Edit
-screenshots — there is no USB readout), to avoid re-learning them per preset.
+Helix Stadium **per-model parameter sets are not documented online** —
+Line 6 publishes model *names* but not each block's control labels, units, or ranges,
+and the manual's generic common-parameter table does **not** match every model.
+So this file is the running index of parameter sets **as we discover them on the unit** (via HX Edit screenshots —
+there is no USB readout), to avoid re-learning them per preset.
 
 **Statuses:**
 
@@ -12,28 +12,30 @@ screenshots — there is no USB readout), to avoid re-learning them per preset.
 - 🟡 **Partial** — some labels/units verified, others inferred; confirm the rest before asserting.
 - ⚪ **Unverified** — used in recipes with "(confirm labels on unit)"; promote once dialed in.
 
-**Workflow:** when a recipe gets dialed in on the unit, record the actual label set here, move the model
-out of the Unverified queue, and remove the "(confirm labels on unit)" flag from recipes that used it.
+**Workflow:** when a recipe gets dialed in on the unit, record the actual label set here,
+move the model out of the Unverified queue, and remove the "(confirm labels on unit)" flag from recipes that used it.
 Recipes cite this file; `docs/platform-reference.md` points here.
 
 ## General unit rules (confirmed)
 
-- **Gate Decay is ms (0–1000); reverb Decay is seconds** — same word, different scales. Delay **Time**
-  is **ms** (press/tap the clock icon to toggle note values).
-- **Mix / Feedback / Depth** are **%**; **Level** and **Headroom** are **dB** (effect Level range is
-  typically **-60.0 to +6.0**); **Low/High Cut** are **Hz/kHz**.
-- **Vintage one-knob mod models** (Phase 90, MXR Flanger, etc.) read their sweep knob on a **0.0–10.0**
-  scale mirroring the original pedal — *not* Hz — despite the manual's generic Rate=Hz-or-note table.
+- **Gate Decay is ms (0–1000); reverb Decay is seconds** — same word, different scales.
+  Delay **Time** is **ms** (press/tap the clock icon to toggle note values).
+- **Mix / Feedback / Depth** are **%**; **Level** and **Headroom** are **dB** (effect Level range is typically **-60.0
+  to +6.0**); **Low/High Cut** are **Hz/kHz**.
+- **Vintage one-knob mod models** (Phase 90, MXR Flanger,
+  etc.) read their sweep knob on a **0.0–10.0** scale mirroring the original pedal — *not* Hz —
+  despite the manual's generic Rate=Hz-or-note table.
   Exception found so far: the Legacy `Dual Phaser`'s **Speed** *is* in Hz (0.0–15.0).
-- **HX-era power-supply params (Sag/Hum/Ripple/Bias/Bias X): keep the model's factory defaults** rather
-  than guessing "neutral" values — Line 6 tunes defaults per model, and wrong Bias/Bias X in particular
-  can make an amp sound cold or spitty. Insert a fresh block, note the defaults, record them here.
-- **Amp param sets vary per model — and by modeling era.** EQ knobs are 0.0–10.0 everywhere, but the
-  Agoura pattern (`Brit Plexi`: **Level in dB**, **Sag/Ripple as Stock selectors**, no Bias) differs from
-  the HX-era pattern (`Das Benzin Mega`: **Level as a 0–10 knob**, **Sag/Ripple/Bias/Bias X as 0–10
-  knobs**). Verify per amp; don't carry one pattern to the other.
-- Delay **Headroom** (dB): positive cleans up the grit a delay picks up after a high-gain amp; negative
-  adds grit.
+- **HX-era power-supply params (Sag/Hum/Ripple/Bias/Bias X):
+  keep the model's factory defaults** rather than guessing "neutral" values — Line 6 tunes defaults per model,
+  and wrong Bias/Bias X in particular can make an amp sound cold or spitty.
+  Insert a fresh block, note the defaults, record them here.
+- **Amp param sets vary per model — and by modeling era.**
+  EQ knobs are 0.0–10.0 everywhere, but the Agoura pattern (`Brit Plexi`: **Level in dB**,
+  **Sag/Ripple as Stock selectors**, no Bias) differs from the HX-era pattern (`Das Benzin Mega`:
+  **Level as a 0–10 knob**, **Sag/Ripple/Bias/Bias X as 0–10 knobs**).
+  Verify per amp; don't carry one pattern to the other.
+- Delay **Headroom** (dB): positive cleans up the grit a delay picks up after a high-gain amp; negative adds grit.
 
 ## Amps
 
@@ -105,11 +107,10 @@ Recipes cite this file; `docs/platform-reference.md` points here.
 
 ## Unverified queue
 
-Models currently used in recipes with "(confirm labels on unit)" — promote each to a table above once
-dialed in:
+Models currently used in recipes with "(confirm labels on unit)" — promote each to a table above once dialed in:
 
-- **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify),
-  `Essex TB30CC`, `US Tweedman`.
+- **Amps:** `Das Benzin Lead` (likely mirrors the confirmed `Das Benzin Mega` set — verify), `Essex TB30CC`,
+  `US Tweedman`.
 - **Drives:** `Pocket Fuzz`.
 - **Modulation:** `Optical Trem`.
 - **Pitch:** `Pitch Wham` (Position + Mix assumed).

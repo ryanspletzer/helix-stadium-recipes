@@ -23,7 +23,7 @@ Use the **`preset-authoring`** skill — it encodes the full workflow. In short:
 4. Copy `presets/_TEMPLATE.md`; fill every section; cite tone-research sources.
 5. Fill the `### Snapshot matrix` (blocks and parameters × snapshots) by hand; its columns must match the
    frontmatter `snapshots:` list.
-6. Run `python3 tools/render-recipe.py --apply` — it rebuilds everything between `<!-- …:start -->` /
+6. Run `uv run --script tools/render-recipe.py --apply` — it rebuilds everything between `<!-- …:start -->` /
    `<!-- …:end -->` markers (chain diagram, footswitch diagram, build checklist, README preset index)
    from the recipe's tables, so never edit those parts by hand.
 
@@ -46,8 +46,16 @@ out of the main thread).
   only for genuinely hard reasoning.
 - All Markdown must pass markdownlint-cli2 (`.markdownlint.yaml`, line length 120). Fix lint
   automatically.
-- Python in `tools/` follows the house baseline in `ruff.toml`, with a type hint on every function signature.
+- Python in `tools/` is standalone stdlib-only scripts with PEP 723 metadata; run them with
+  `uv run --script tools/<name>.py`, never bare `python3`.
+  They follow the house baseline in `ruff.toml`, with a type hint on every function signature.
   Lint: `uvx --exclude-newer "3 days" ruff@0.17.6 check .`.
   Format check: `uvx --exclude-newer "3 days" ruff@0.17.6 format --check .`.
 - Keep this file lean — platform detail lives in `docs/` and the `helix-stadium-reference` skill, loaded
   on demand.
+
+## House-rule exceptions
+
+- `.github/workflows/ci.yml` triggers on `workflow_dispatch` only, not on `pull_request` and `push` to `main`
+  (recorded 2026-12-29):
+  automatic CI is overkill for a personal preset-recipe repo, and the same checks run locally before each commit.

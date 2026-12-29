@@ -1,7 +1,8 @@
 name: CI
 
 # Manual-only: run from the Actions tab or `gh workflow run ci.yml`.
-# To re-enable automatic checks, restore:
+# Recorded as a house-rule exception in AGENTS.md. To re-enable automatic
+# checks, restore:
 #   push: {branches: [main]}
 #   pull_request:
 on:
@@ -15,22 +16,37 @@ env:
   UV_VERSION: "0.14.0"
 
 jobs:
-  validate:
+  recipes:
+    name: Validate recipes
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: ${{ env.UV_VERSION }}
+          # Nothing to key a cache on: the scripts are stdlib-only.
+          enable-cache: false
+
       # Recipes must use only real, catalogued Helix Stadium model names and
-      # obey the Powercab cab-block coupling. Stdlib-only, no deps to install.
+      # obey the Powercab cab-block coupling.
       - name: Validate preset recipes
-        run: python3 tools/check-preset.py
+        run: uv run --script tools/check-preset.py
 
       # Diagrams, build checklists, and the README preset index are generated
       # from the recipes' tables; fail when one no longer matches.
       - name: Check generated recipe parts
-        run: python3 tools/render-recipe.py --check
+        run: uv run --script tools/render-recipe.py --check
+
+  python:
+    name: Lint Python
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
@@ -39,17 +55,62 @@ jobs:
 
       # Config in ruff.toml. The version is pinned so a new ruff release cannot
       # change findings or formatting unasked.
-      - name: Lint Python
+      - name: Run ruff
         run: |
           uvx --exclude-newer "3 days" ruff@0.17.6 check .
           uvx --exclude-newer "3 days" ruff@0.17.6 format --check .
 
+  markdown:
+    name: Lint Markdown
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
       # Config in .markdownlint-cli2.yaml / .markdownlint.yaml; the vendored
       # manual mirror under reference/ is excluded there.
-      - name: Lint Markdown
+      - name: Run markdownlint-cli2
         run: |
           # .npmrc holds the dependency cool-down; fail if this npm is too
           # old to read it (min-release-age needs npm 11.10 or later).
           npm --version
           test "$(npm config get min-release-age)" = "3"
           npx --yes markdownlint-cli2@0.22.1 "**/*.md"
+
+  workflows:
+    name: Lint workflows
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Run actionlint
+        # Tag is documentation; the digest is what docker actually pulls.
+        # Refresh both together when bumping (Dependabot cannot see images
+        # inside run steps).
+        run: docker run --rm -v "$PWD:/repo" --workdir /repo rhysd/actionlint:1.7.7@sha256:887a259a5a534f3c4f36cb02dca341673c6089431057242cdc931e9f133147e9 -color
+
+  summary:
+    name: CI Summary
+    # One aggregate check, so jobs can be added or renamed without touching a
+    # ruleset that requires it.
+    runs-on: ubuntu-latest
+    needs: [recipes, python, markdown, workflows]
+    if: always()
+    steps:
+      - name: Check job results
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          for result in $RESULTS; do
+            case "$result" in
+              success | skipped) ;;
+              *)
+                echo "A required job ended with: $result"
+                exit 1
+                ;;
+            esac
+          done
+          echo "All required jobs passed."

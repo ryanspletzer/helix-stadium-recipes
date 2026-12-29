@@ -27,10 +27,10 @@ jobs:
       - name: Validate preset recipes
         run: python3 tools/check-preset.py
 
-      # Each recipe's Mermaid chain diagram is generated from its signal-chain
-      # table; fail when one no longer matches.
-      - name: Check chain diagrams
-        run: python3 tools/render-chain.py --check
+      # Diagrams, build checklists, and the README preset index are generated
+      # from the recipes' tables; fail when one no longer matches.
+      - name: Check generated recipe parts
+        run: python3 tools/render-recipe.py --check
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:

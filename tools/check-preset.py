@@ -133,9 +133,11 @@ def check_snapshot_matrix(text: str) -> tuple[list[str], list[str]]:
         errors.append(f"snapshot matrix columns {got} differ from frontmatter snapshots {want}")
     chain_models = set(re.findall(r"`([^`]+)`", section(text, "## Signal chain")))
     for row in rows[2:]:
-        for tok in re.findall(r"`([^`]+)`", row[0]):
-            if tok not in chain_models:
-                errors.append(f"snapshot matrix row `{tok}` is not a model in the signal chain")
+        errors.extend(
+            f"snapshot matrix row `{tok}` is not a model in the signal chain"
+            for tok in re.findall(r"`([^`]+)`", row[0])
+            if tok not in chain_models
+        )
         if re.fullmatch(r"`[^`]+`", row[0]):
             bad = [c for c in row[1:] if c.replace("*", "").lower() not in BYPASS_CELLS]
             if bad:
@@ -167,16 +169,20 @@ def check(path: Path, names: set[str]) -> tuple[list[str], list[str]]:
     warns: list[str] = []
 
     # 1. Model names in the body (backticked) must exist in the catalog.
-    for tok in dict.fromkeys(re.findall(r"`([^`]+)`", text)):  # de-dupe, keep order
-        if is_model_candidate(tok) and tok not in names:
-            errors.append(f"unknown model name `{tok}` — not in catalog (typo or invented?)")
+    errors.extend(
+        f"unknown model name `{tok}` — not in catalog (typo or invented?)"
+        for tok in dict.fromkeys(re.findall(r"`([^`]+)`", text))  # de-dupe, keep order
+        if is_model_candidate(tok) and tok not in names
+    )
 
     fm = parse_frontmatter(text)
 
     # 2. Required frontmatter keys.
-    for key in REQUIRED_FRONTMATTER:
-        if key not in fm or not fm[key]:
-            warns.append(f"missing frontmatter key: {key}")
+    warns.extend(
+        f"missing frontmatter key: {key}"
+        for key in REQUIRED_FRONTMATTER
+        if key not in fm or not fm[key]
+    )
 
     # 3. Frontmatter amp/cab should name a real model.
     for key in ("amp", "cab"):
@@ -200,9 +206,9 @@ def check(path: Path, names: set[str]) -> tuple[list[str], list[str]]:
 
     # 5. Required template sections.
     headings = set(re.findall(r"^##\s+(.+?)\s*$", text, re.M))
-    for section in REQUIRED_SECTIONS:
-        if section not in headings:
-            warns.append(f"missing section: ## {section}")
+    warns.extend(
+        f"missing section: ## {section}" for section in REQUIRED_SECTIONS if section not in headings
+    )
 
     # 6. Snapshot matrix agrees with the frontmatter and the signal chain.
     matrix_errors, matrix_warns = check_snapshot_matrix(text)

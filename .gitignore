@@ -19,6 +19,8 @@ node_modules/
 # Python (tooling under tools/)
 __pycache__/
 *.pyc
+.pytest_cache/
+.ruff_cache/
 
 # NOTE: exported Helix Stadium preset backups (.hsp/.hsf/.hss) under backups/
 # are intentionally tracked in plain git — do not ignore them.

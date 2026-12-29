@@ -31,17 +31,14 @@ jobs:
           enable-cache: false
 
       # Recipes must use only real, catalogued Helix Stadium model names and
-      # obey the Powercab cab-block coupling.
-      - name: Validate preset recipes
-        run: uv run --script tools/check-preset.py
-
-      # Diagrams, build checklists, and the README preset index are generated
-      # from the recipes' tables; fail when one no longer matches.
-      - name: Check generated recipe parts
-        run: uv run --script tools/render-recipe.py --check
+      # obey the Powercab cab-block coupling. Diagrams, build checklists, and the
+      # README preset index are generated from the recipes' tables; the second
+      # command fails when one no longer matches.
+      - name: Validate recipes and their generated parts
+        run: make recipes
 
   python:
-    name: Lint Python
+    name: Lint and test Python
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -53,12 +50,13 @@ jobs:
           version: ${{ env.UV_VERSION }}
           enable-cache: false
 
-      # Config in ruff.toml. The version is pinned so a new ruff release cannot
-      # change findings or formatting unasked.
-      - name: Run ruff
-        run: |
-          uvx --exclude-newer "3 days" ruff@0.17.6 check .
-          uvx --exclude-newer "3 days" ruff@0.17.6 format --check .
+      # The Makefile pins ruff and passes the dependency cool-down on every
+      # uv command.
+      - name: Lint Python
+        run: make lint
+
+      - name: Run tests
+        run: make test
 
   markdown:
     name: Lint Markdown
@@ -76,7 +74,7 @@ jobs:
           # old to read it (min-release-age needs npm 11.10 or later).
           npm --version
           test "$(npm config get min-release-age)" = "3"
-          npx --yes markdownlint-cli2@0.22.1 "**/*.md"
+          make docs
 
   workflows:
     name: Lint workflows

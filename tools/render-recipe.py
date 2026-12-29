@@ -62,11 +62,15 @@ STOMP_HEADING = "## Footswitch labels (Stomp mode)"
 BUILD_HEADING = "## Build checklist"
 POWERCAB_HEADING = "## Powercab setup"
 INDEX_HEADING = "## Presets"
-CHAIN_LEGEND = "Dashed = off by default. Heavy border = amp. Numbers match the table below."
-STOMP_LEGEND = (
-    "Ring color = the LED color in the table below (approximate swatch; dashed = Off). "
-    "Left to right is Stomp-slot order."
-)
+CHAIN_LEGEND = [
+    "Dashed = off by default.",
+    "Heavy border = amp.",
+    "Numbers match the table below.",
+]
+STOMP_LEGEND = [
+    "Ring color = the LED color in the table below (approximate swatch; dashed = Off).",
+    "Left to right is Stomp-slot order.",
+]
 OFF_RE = re.compile(r"\boff\W{0,4}by default", re.I)
 MIX = "mix"
 PRE_SPLIT = "pre-split"
@@ -434,8 +438,8 @@ def build_checklist(
     return out
 
 
-def fenced(diagram: list[str], legend: str) -> list[str]:
-    return ["```mermaid", *diagram, "```", "", legend]
+def fenced(diagram: list[str], legend: list[str]) -> list[str]:
+    return ["```mermaid", *diagram, "```", "", *legend]
 
 
 def place(

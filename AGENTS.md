@@ -59,9 +59,3 @@ thread).
 - Recipe validation and the generated-parts check: `make recipes`.
   `make check` runs all four targets.
 - Keep this file lean — platform detail lives in `docs/` and the `helix-stadium-reference` skill, loaded on demand.
-
-## House-rule exceptions
-
-- `.github/workflows/ci.yml` triggers on `workflow_dispatch` only,
-  not on `pull_request` and `push` to `main` (recorded 2026-12-29):
-  automatic CI is overkill for a personal preset-recipe repo, and the same checks run locally before each commit.

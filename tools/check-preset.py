@@ -9,9 +9,12 @@ that are easy to miss by eye:
       (reference/helix-stadium-models.json) — i.e. an invented or mistyped model
     - a Powercab double-cab violation: the Helix Cab block and the Powercab
       speaker/IR modeling must never both be on (and FRFR needs the Cab on)
+    - a Snapshot matrix whose columns differ from the frontmatter snapshots:
+      list, that names a model missing from the signal chain, or whose bypass
+      rows hold anything but ON / off / opt / —
 
   WARN (exit 0):
-    - a missing template section or required frontmatter key
+    - a missing template section, Snapshot matrix, or required frontmatter key
     - a frontmatter amp:/cab: value not found in the catalog
 
 Run on everything, or pass specific files:
@@ -38,6 +41,8 @@ REQUIRED_SECTIONS = [
     "Powercab setup",
     "References / sources",
 ]
+MATRIX_HEADING = "### Snapshot matrix"
+BYPASS_CELLS = {"on", "off", "opt", "—"}
 REQUIRED_FRONTMATTER = ["name", "amp", "cab", "powercab_mode", "helix_cab", "status"]
 # Backticked tokens shaped like model names but that are structural blocks or
 # routing primitives, not catalog models — never flag these as unknown.
@@ -85,6 +90,55 @@ def scalar_value(raw: str) -> str:
     return re.sub(r"(^|\s)#.*$", "", raw).strip()
 
 
+def frontmatter_list(text: str, key: str) -> list[str]:
+    """Items of a block-style YAML list in the frontmatter, e.g. snapshots:."""
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        return []
+    items: list[str] = []
+    inside = False
+    for line in m.group(1).splitlines():
+        if re.match(r"^[a-z_]+:", line):
+            inside = line.startswith(f"{key}:")
+        elif inside and line.strip().startswith("- "):
+            items.append(scalar_value(line.strip()[2:]))
+    return items
+
+
+def section(text: str, heading: str) -> str:
+    """Body of a Markdown section, up to the next heading of the same or higher level."""
+    level = len(heading) - len(heading.lstrip("#"))
+    m = re.search(rf"^{re.escape(heading)}\s*$(.*?)(?=^#{{1,{level}}} |\Z)", text, re.M | re.S)
+    return m.group(1) if m else ""
+
+
+def check_snapshot_matrix(text: str) -> tuple[list[str], list[str]]:
+    """The matrix must agree with the frontmatter snapshots and the signal chain."""
+    body = section(text, MATRIX_HEADING)
+    rows = [
+        [c.strip() for c in line.strip().strip("|").split("|")]
+        for line in body.splitlines()
+        if line.startswith("|")
+    ]
+    if len(rows) < 3:
+        return [], [f"missing section: {MATRIX_HEADING} (with a table)"]
+    errors: list[str] = []
+    want = [s.lower() for s in frontmatter_list(text, "snapshots")]
+    got = [c.lower() for c in rows[0][1:]]
+    if got != want:
+        errors.append(f"snapshot matrix columns {got} differ from frontmatter snapshots {want}")
+    chain_models = set(re.findall(r"`([^`]+)`", section(text, "## Signal chain")))
+    for row in rows[2:]:
+        for tok in re.findall(r"`([^`]+)`", row[0]):
+            if tok not in chain_models:
+                errors.append(f"snapshot matrix row `{tok}` is not a model in the signal chain")
+        if re.fullmatch(r"`[^`]+`", row[0]):
+            bad = [c for c in row[1:] if c.replace("*", "").lower() not in BYPASS_CELLS]
+            if bad:
+                errors.append(f"snapshot matrix bypass row {row[0]} has non-bypass cells: {bad}")
+    return errors, []
+
+
 def model_from_frontmatter(value: str) -> str:
     """Strip trailing notes from an amp:/cab: value to get the bare model name,
     e.g. '4x12 Greenback 25 (FRFR) — or OFF ...' -> '4x12 Greenback 25'."""
@@ -102,7 +156,9 @@ def is_model_candidate(tok: str) -> bool:
 
 
 def check(path: Path, names: set[str]) -> tuple[list[str], list[str]]:
-    text = path.read_text()
+    # Fenced blocks (the generated Mermaid diagrams) are dropped first: a ``` fence
+    # would otherwise unbalance the inline-backtick pairing for the rest of the file.
+    text = re.sub(r"^```.*?^```[^\n]*$", "", path.read_text(), flags=re.M | re.S)
     errors: list[str] = []
     warns: list[str] = []
 
@@ -143,6 +199,11 @@ def check(path: Path, names: set[str]) -> tuple[list[str], list[str]]:
     for section in REQUIRED_SECTIONS:
         if section not in headings:
             warns.append(f"missing section: ## {section}")
+
+    # 6. Snapshot matrix agrees with the frontmatter and the signal chain.
+    matrix_errors, matrix_warns = check_snapshot_matrix(text)
+    errors += matrix_errors
+    warns += matrix_warns
 
     return errors, warns
 

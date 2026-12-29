@@ -66,7 +66,18 @@ Read these (they hold the facts and rules so you don't have to re-research):
    bypasses or changes, rather than making separate presets.
 9. **Write the recipe.** Copy `presets/_TEMPLATE.md` to `presets/<artist-or-name-slug>.md`, fill every
    section, and cite tone-research sources.
-10. **Validate, then lint.** Run `python3 tools/check-preset.py presets/<file>.md` and fix every ERROR
+10. **Fill the Snapshot matrix.** Under `## Snapshots`, the `### Snapshot matrix` table has one column per
+    snapshot (same names and order as the frontmatter `snapshots:` list) and one row per block that any
+    snapshot toggles or parameter that differs. Bypass rows hold only `**ON**`, `off`, `opt`, or `—`;
+    parameter rows hold the value. Only put a number where the recipe states one.
+11. **Render the derived parts.** Run `python3 tools/render-recipe.py --apply` (no file arguments, so the
+    README preset index is rebuilt too).
+    It writes the chain diagram, the footswitch diagram, and the Build checklist between HTML-comment
+    markers, from the recipe's tables and frontmatter — never hand-edit between the markers.
+    The chain table's **Path** column sets the diagram's shape (`1A`/`2A`, `pre-split`, `Mix` — see the
+    template), and "off by default" in Key params draws a block dashed and lists it in the checklist.
+    Re-run it after any change to a table or the frontmatter.
+12. **Validate, then lint.** Run `python3 tools/check-preset.py presets/<file>.md` and fix every ERROR
     (unknown model names, Powercab double-cab); review the warnings. Then run markdownlint-cli2 (the
     `mdlinter` skill) and fix to zero issues.
 
@@ -79,6 +90,8 @@ Before calling a recipe done, confirm all of these — these are the mistakes th
       `Rate`/`Width`/`Manual`/`Regeneration`, not "rate/depth/regen"). Verify against the manual mirror
       (`reference/helix-stadium-manual/effect-blocks.md`) or the unit; look up known sets in
       `docs/model-parameters.md` first, and record newly confirmed sets there (not just in the recipe).
+- [ ] **Derived parts are current.** `python3 tools/render-recipe.py --check` exits 0.
+- [ ] **Snapshot matrix matches** the frontmatter `snapshots:` list and the chain table's models.
 - [ ] **No double-cab.** Powercab speaker-model/IR → Helix Cab block OFF; FRFR → Cab ON. Frontmatter
       `powercab_mode` and `helix_cab` agree.
 - [ ] **Chain order** follows the effects-loop simulation: pre-amp effects before Amp; time-based after

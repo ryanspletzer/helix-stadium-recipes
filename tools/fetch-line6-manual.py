@@ -1,4 +1,8 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = []
+# ///
 """Mirror a Line 6 online manual to local Markdown (incrementally).
 
 Line 6's manual site (manuals.line6.com) exposes two undocumented but stable
@@ -14,8 +18,8 @@ ends with a summary (firmware version, and which pages were added / changed /
 removed) so a wrapper agent can relay just the delta.
 
 Usage:
-    python3 tools/fetch-line6-manual.py
-    python3 tools/fetch-line6-manual.py \
+    uv run --script tools/fetch-line6-manual.py
+    uv run --script tools/fetch-line6-manual.py \
         --base https://manuals.line6.com/en/helix-stadium/live \
         --out reference/helix-stadium-manual
 

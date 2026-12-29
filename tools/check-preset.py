@@ -1,4 +1,8 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = []
+# ///
 """Validate Helix Stadium preset recipes against the model allowlist and conventions.
 
 Deterministic guardrail for recipes in presets/. It catches the failure modes
@@ -18,8 +22,8 @@ that are easy to miss by eye:
     - a frontmatter amp:/cab: value not found in the catalog
 
 Run on everything, or pass specific files:
-    python3 tools/check-preset.py
-    python3 tools/check-preset.py presets/eddie-van-halen-brown-sound.md
+    uv run --script tools/check-preset.py
+    uv run --script tools/check-preset.py presets/eddie-van-halen-brown-sound.md
 
 Regenerate the catalog with tools/fetch-line6-models.py. Stdlib only.
 """

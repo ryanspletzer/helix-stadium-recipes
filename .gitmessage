@@ -3,7 +3,7 @@
 #   imperative, lower case, no trailing period, 72 characters at most
 #
 # Types: feat fix docs chore ci test refactor perf style build revert
-# Scope: optional area, for example (deps), (ci), (docs)
+# Scope: optional area; most used here: (tools), (presets)
 # Breaking change: add ! before the colon and a BREAKING CHANGE: footer
 #
 # Body: why the change was made, wrapped at 72 characters.

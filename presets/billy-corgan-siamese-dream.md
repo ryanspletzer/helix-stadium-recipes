@@ -30,27 +30,30 @@ tags:
 
 # Corgan Siamese Dream
 
-The signature Pumpkins tone and the purest single-amp + fuzz patch in this repo. The JCM800 runs **nearly
-clean** — amp **Jack set to Low** (the padded low-gain input), Master cranked, Drive at its sweet spot —
-and the **Op-Amp Big Muff makes essentially all the distortion**.
+The signature Pumpkins tone and the purest single-amp + fuzz patch in this repo.
+The JCM800 runs **nearly clean** — amp **Jack set to Low** (the padded low-gain input), Master cranked,
+Drive at its sweet spot — and the **Op-Amp Big Muff makes essentially all the distortion**.
 Bypass the Muff and you get the chimey clean of "Today" / "Mayonaise"; kick it in and you get the wall.
 Clean↔dirt is just the fuzz on or off.
 
 > [!NOTE]
-> `status: draft` — verified model names, starting-point values. Honest substitution: Corgan's **Op-Amp** Big
-> Muff (scooped mids, heavy sustain) has no Helix model, so `Triangle Fuzz` is the closest real Big Muff. But
-> two pedals long assumed un-modeled actually have near-twins on the Stadium, and are now included:
-> **`Top Secret OD` (DOD OD-250) ≈ his MXR Distortion+** (Corgan: *"I used this to play leads… we'd run that
-> through a Big Muff"* — so Distortion+ goes **into** the Muff), and **`Pocket Fuzz` (Jordan Boss Tone) ≈ the
-> "Secret Weapon"** MSA pedal-steel fuzz Butch Vig used on the "Cherub Rock" solo. Fuzz/mod param labels not
-> yet confirmed on the unit are flagged "confirm on unit."
+> `status: draft` — verified model names, starting-point values.
+> Honest substitution: Corgan's **Op-Amp** Big Muff (scooped mids, heavy sustain) has no Helix model,
+> so `Triangle Fuzz` is the closest real Big Muff.
+> But two pedals long assumed un-modeled actually have near-twins on the Stadium, and are now included:
+> **`Top Secret OD` (DOD OD-250) ≈ his MXR Distortion+** (Corgan:
+> *"I used this to play leads… we'd run that through a Big Muff"* — so Distortion+ goes **into** the Muff),
+> and **`Pocket Fuzz` (Jordan Boss Tone) ≈ the "Secret Weapon"** MSA pedal-steel fuzz Butch Vig used on the "Cherub
+> Rock" solo.
+> Fuzz/mod param labels not yet confirmed on the unit are flagged "confirm on unit."
 
 ## The architecture (one near-clean amp, fuzz does the work)
 
-The magic is **amp Drive low, Master high** — a loud, clean-ish power-amp push that the fuzz slams into. The
-KT88 power tubes add grip and power-stage saturation **without** extra preamp clipping. Corgan stacked gain in
-*series* — Distortion+ → Big Muff → cranked power tubes — rather than using one high-gain channel. If the
-dirty tone is fizzy or thin, **lower the amp Drive further, not the fuzz.**
+The magic is **amp Drive low, Master high** — a loud, clean-ish power-amp push that the fuzz slams into.
+The KT88 power tubes add grip and power-stage saturation **without** extra preamp clipping.
+Corgan stacked gain in *series* — Distortion+ → Big Muff → cranked power tubes —
+rather than using one high-gain channel.
+If the dirty tone is fizzy or thin, **lower the amp Drive further, not the fuzz.**
 
 ## Signal chain
 
@@ -74,14 +77,17 @@ flowchart LR
     classDef off stroke-dasharray:6 4
 ```
 
-Dashed = off by default. Heavy border = amp. Numbers match the table below.
+Dashed = off by default.
+Heavy border = amp.
+Numbers match the table below.
 
 <!-- chain-diagram:end -->
 
-Deliberate deviation from the house order (`../docs/signal-chain-conventions.md`): Corgan's documented chain
-ran the drives and **modulation in front of the amp** (Distortion+ → Muff → Phase 90 → Electric Mistress →
-amp), so those are pre-amp here. The **Mu-Tron Bi-Phase and reverb sit post-Amp+Cab** — on the record the
-Bi-Phase was a studio-side insert ("we run everything through it"), so post-amp is the faithful spot.
+Deliberate deviation from the house order (`../docs/signal-chain-conventions.md`):
+Corgan's documented chain ran the drives and **modulation in front of the amp** (Distortion+ → Muff → Phase 90 →
+Electric Mistress → amp), so those are pre-amp here.
+The **Mu-Tron Bi-Phase and reverb sit post-Amp+Cab** —
+on the record the Bi-Phase was a studio-side insert ("we run everything through it"), so post-amp is the faithful spot.
 Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
@@ -97,51 +103,57 @@ Everything is **mono** — Corgan disliked stereo guitar and tracked mono.
 | 9 | Reverb | `Dynamic Plate` | Decay ~1.6 sec, Predelay ~12 ms, Damping ~8.0 kHz, Motion Rate 0.0, Motion Range 0.0 (static plate), Mix ~8%, Low Freq 200 Hz, Low Gain 0.0 dB, Low Cut 200 Hz, High Cut ~7.0 kHz, Level 0.0 dB, Trails Off | 1A | subtle plate glue — this record is dry by design; keep Mix low and the tail static/smooth so it sits behind the fuzz |
 
 **Noise gate:** the **Input 1 block's built-in gate** (Inst 1 Gate ON, Threshold ~-54 dB, Decay ~120 ms) —
-essential with a high-sustain fuzz. (Gate **Decay is ms, range 0–1000 ms**, not a 0–10 scale.) Kept in the
-Input block to save a chain slot and a footswitch.
+essential with a high-sustain fuzz.
+(Gate **Decay is ms, range 0–1000 ms**, not a 0–10 scale.)
+Kept in the Input block to save a chain slot and a footswitch.
 
 ### A note on units (so they match the Helix UI)
 
-- `Triangle Fuzz` (Big Muff) exposes **Sustain / Tone / Level**, all **0.0–10.0** (confirmed). Tone is a scoop
-  control — lower is darker/thicker, higher is brighter/more cut, with the mid-scoop notch near the middle. For
-  the darker **"Quiet"** wall, drop Tone toward **0.0**.
+- `Triangle Fuzz` (Big Muff) exposes **Sustain / Tone / Level**, all **0.0–10.0** (confirmed).
+  Tone is a scoop control — lower is darker/thicker, higher is brighter/more cut,
+  with the mid-scoop notch near the middle.
+  For the darker **"Quiet"** wall, drop Tone toward **0.0**.
 - The one-knob mod models read their sweep on **0.0–10.0**, not Hz: `Script Mod Phase` exposes **Rate** (0–10),
   **Mix** (%), **Level** (dB, range -60.0 to +6.0) — no Headroom.
 - `Courtesan Flange` (EHX Electric Mistress) params (confirmed on unit): **Rate**, **Range**, and **Color** —
-  all **0.0–10.0**, mirroring the Mistress's three knobs (**Color** = Filter-Matrix intensity / metallic
-  character) — plus a **Freeze LFO** toggle (Off/On; On holds the sweep for a static cocked-flange), **Mix**
-  (0–100%), **Level** (dB, -60.0 to +6.0), and **Headroom** (dB). Deepest flange sits near **Mix ~50%** (both
-  signals present for the comb filter); pushed toward 100% it thins toward vibrato.
+  all **0.0–10.0**, mirroring the Mistress's three knobs (**Color** = Filter-Matrix intensity / metallic character) —
+  plus a **Freeze LFO** toggle (Off/On; On holds the sweep for a static cocked-flange), **Mix** (0–100%), **Level** (dB,
+  -60.0 to +6.0), and **Headroom** (dB).
+  Deepest flange sits near **Mix ~50%** (both signals present for the comb filter);
+  pushed toward 100% it thins toward vibrato.
 - `Dual Phaser` (Mu-Tron Bi-Phase, **Legacy**) params (confirmed on unit): **Speed** in **Hz (0.0–15.0)** —
-  not a 0–10 knob — **Depth**, **Feedback**, and **Mix** all in **% (0–100)**, an **LFO Shape** toggle
-  (**Sine** / Square; Sine is the smooth studio sweep), and **Level** (dB, -60.0 to +6.0). This is the one
-  Legacy model in the chain — the Bi-Phase has no Agoura/current equivalent.
-- `Dynamic Plate` params (confirmed on unit): **Decay** in **seconds** (0.0–45.0 / Infinite) — the gate's
-  Decay is ms, same word, different scale — **Predelay** (0–100 ms), **Damping** (500 Hz–20.0 kHz),
-  **Motion Rate** and **Motion Range** (both 0.0–10.0 — the plate-modulation "dynamic" part; keep both **0.0**
-  for a static EMT-style plate), **Mix** (%), a low shelf via **Low Freq** (20–500 Hz) + **Low Gain**
-  (-15.0 to +3.0 dB), **Low Cut**
-  (Off / 20 Hz–1.0 kHz), **High Cut** (1.0 kHz–20.0 kHz / Off), **Level** (dB, -60.0 to +6.0), and **Trails**
-  (Off/On).
+  not a 0–10 knob — **Depth**, **Feedback**, and **Mix** all in **% (0–100)**,
+  an **LFO Shape** toggle (**Sine** / Square; Sine is the smooth studio sweep), and **Level** (dB, -60.0 to +6.0).
+  This is the one Legacy model in the chain — the Bi-Phase has no Agoura/current equivalent.
+- `Dynamic Plate` params (confirmed on unit): **Decay** in **seconds** (0.0–45.0 / Infinite) — the gate's Decay is ms,
+  same word, different scale — **Predelay** (0–100 ms), **Damping** (500 Hz–20.0 kHz),
+  **Motion Rate** and **Motion Range** (both 0.0–10.0 — the plate-modulation "dynamic" part;
+  keep both **0.0** for a static EMT-style plate), **Mix** (%),
+  a low shelf via **Low Freq** (20–500 Hz) + **Low Gain** (-15.0 to +3.0 dB), **Low Cut** (Off / 20 Hz–1.0 kHz),
+  **High Cut** (1.0 kHz–20.0 kHz / Off), **Level** (dB, -60.0 to +6.0), and **Trails** (Off/On).
 - `Top Secret OD` (confirmed on unit): **two** knobs only — **Gain** and **Level** (0.0–10.0), **no Tone** —
-  matching the real DOD 250 / MXR Distortion+. Its voicing is fixed, so brightness is shaped downstream.
-- `Pocket Fuzz` (confirmed on unit): **two** knobs — **Drive** and **Level** (0.0–10.0), no tone control, so
-  its narrow/bright voicing is fixed and shaped downstream.
-- `Brit 2203MV` (JCM800 2203) params (confirmed on unit): a **Jack** input selector (**Low** / High — Low is
-  the padded low-gain input, used here to keep the preamp clean); **Drive / Bass / Mid / Treble / Presence /
-  Master** all **0.0–10.0**; **Level** (dB, range **-40.0 to +10.0**); **Sag** (reads **Stock** at midpoint,
-  ±10.0 **dB**) and **Ripple** (Stock at midpoint, ±10.0); plus **Z PrePost** and **Hype**. No Bias param.
+  matching the real DOD 250 / MXR Distortion+.
+  Its voicing is fixed, so brightness is shaped downstream.
+- `Pocket Fuzz` (confirmed on unit): **two** knobs — **Drive** and **Level** (0.0–10.0), no tone control,
+  so its narrow/bright voicing is fixed and shaped downstream.
+- `Brit 2203MV` (JCM800 2203) params (confirmed on unit): a **Jack** input selector (**Low** / High —
+  Low is the padded low-gain input, used here to keep the preamp clean);
+  **Drive / Bass / Mid / Treble / Presence / Master** all **0.0–10.0**; **Level** (dB, range **-40.0 to +10.0**);
+  **Sag** (reads **Stock** at midpoint, ±10.0 **dB**) and **Ripple** (Stock at midpoint, ±10.0);
+  plus **Z PrePost** and **Hype**.
+  No Bias param.
 
 ## Snapshots
 
 > [!TIP]
-> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
-> snapshot-controlled automatically, but **parameter values are not** — a value edited in one snapshot changes
-> in all of them by default. Before dialing, enable **Snapshot Control** on the values that differ per snapshot
-> (here: the amp **Level**, the reverb **Mix**, and the `Triangle Fuzz` **Tone** if you want the "Quiet"
-> tone-off variant on its own snapshot). Enable by **press-and-turning** the knob, or tap the parameter →
-> **Snapshot Ctrl** ON; a controlled value shows **white / in brackets** `[ ]`. Keep **Discard Edits OFF** and
-> **Save the preset once** when done.
+> **Snapshot Control setup — do this first, or snapshots clobber each other.**
+> Block on/off is snapshot-controlled automatically, but **parameter values are not** —
+> a value edited in one snapshot changes in all of them by default.
+> Before dialing, enable **Snapshot Control** on the values that differ per snapshot (here: the amp **Level**,
+> the reverb **Mix**, and the `Triangle Fuzz` **Tone** if you want the "Quiet" tone-off variant on its own snapshot).
+> Enable by **press-and-turning** the knob, or tap the parameter → **Snapshot Ctrl** ON;
+> a controlled value shows **white / in brackets** `[ ]`.
+> Keep **Discard Edits OFF** and **Save the preset once** when done.
 
 | Snapshot | What changes |
 |----------|--------------|
@@ -164,8 +176,8 @@ One row per block or parameter that differs between snapshots; the table above s
 | `Dynamic Plate` Mix | dry | dry | up |
 | `Brit 2203MV` Level | unity | unity | +0.5 dB |
 
-**ON** / off is the block's bypass state in that snapshot; opt is optional, your call.
-— means not in play: the block or its path is off.
+**ON** / off is the block's bypass state in that snapshot; opt is optional, your call. — means not in play:
+the block or its path is off.
 Parameter rows need Snapshot Control enabled.
 A cell that says only "up", "low", or "dry" has no number in this recipe — set it by ear.
 
@@ -182,8 +194,8 @@ A cell that says only "up", "low", or "dry" has no number in this recipe — set
 | Snapshots | Block bypasses + amp Level + reverb Mix per the table above |
 | FX Loop slot | Not used (all-internal rig) |
 
-EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
-`../docs/platform-reference.md`.
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In):
+see `../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
@@ -205,12 +217,14 @@ flowchart TB
     style s6 stroke:#9333ea,stroke-width:5px
 ```
 
-Ring color = the LED color in the table below (approximate swatch; dashed = Off). Left to right is Stomp-slot order.
+Ring color = the LED color in the table below (approximate swatch; dashed = Off).
+Left to right is Stomp-slot order.
 
 <!-- stomp-diagram:end -->
 
-Set in **Helix Stadium Edit**: tap-hold a switch → **Label/Color**. Labels and LED colors store **per
-preset**; colors **mirror each real pedal's enclosure** (overriding the Helix **Auto** default).
+Set in **Helix Stadium Edit**: tap-hold a switch → **Label/Color**.
+Labels and LED colors store **per preset**;
+colors **mirror each real pedal's enclosure** (overriding the Helix **Auto** default).
 
 | Assign to | Block | Label (real pedal) | Scribble / short | LED color (mirrors pedal) |
 |-----------|-------|--------------------|------------------|---------------------------|
@@ -221,28 +235,30 @@ preset**; colors **mirror each real pedal's enclosure** (overriding the Helix **
 | Stomp 5 (opt) | `Pocket Fuzz` | MSA "Secret Weapon" | SECRET | **Pink** — distinct marker for the oddball box |
 | Stomp 6 (opt) | `Dual Phaser` | Mu-Tron Bi-Phase | BI-PHASE | **Purple** — Mu-Tron purple |
 
-- Palette (standard Helix): White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark Blue, Purple,
-  Pink, Off.
-- Assign each switch to the block's **Bypass**. `Dynamic Plate` stays always-on (no Stomp); the gate lives in
-  the Input block.
+- Palette (standard Helix): White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark Blue, Purple, Pink, Off.
+- Assign each switch to the block's **Bypass**.
+  `Dynamic Plate` stays always-on (no Stomp); the gate lives in the Input block.
 
 ## Dial-in notes
 
-- **Lower the amp Drive, not the fuzz, to fix fizz.** The amp is a clean-ish loud platform; all the saturation
-  is the Muff. Set the **Jack to Low** — the padded low input is what lets the Master run cranked (9.0, for
-  power-tube grip) while the preamp stays clean; keep Drive low (~2.5–3.0).
-- **The Op-Amp Muff is mid-scooped** — don't fight that with a mid-forward amp EQ; a slight scoop (Mid ~4.5) is
-  correct here, the opposite of the Gish patch's mid-forward crunch.
-- **Layering is the studio secret, not gain.** The album is 4–6 (sometimes 40+) overdubs per part, each EQ'd to
-  a different frequency window. One live guitar can't literally be that, so lean on the Muff's sustain and
-  scoop to *imply* the wall; for a recorded wall, double/quad-track rather than adding gain.
-- **"Cherub Rock" sweep is tape flanging**, not a pedal — Butch Vig manipulated two synced reels by hand. The
-  `Courtesan Flange` (slow, deep) is the closest live approximation; keep Mix moderate so it reads as movement,
+- **Lower the amp Drive, not the fuzz, to fix fizz.**
+  The amp is a clean-ish loud platform; all the saturation is the Muff.
+  Set the **Jack to Low** — the padded low input is what lets the Master run cranked (9.0,
+  for power-tube grip) while the preamp stays clean; keep Drive low (~2.5–3.0).
+- **The Op-Amp Muff is mid-scooped** — don't fight that with a mid-forward amp EQ;
+  a slight scoop (Mid ~4.5) is correct here, the opposite of the Gish patch's mid-forward crunch.
+- **Layering is the studio secret, not gain.**
+  The album is 4–6 (sometimes 40+) overdubs per part, each EQ'd to a different frequency window.
+  One live guitar can't literally be that, so lean on the Muff's sustain and scoop to *imply* the wall;
+  for a recorded wall, double/quad-track rather than adding gain.
+- **"Cherub Rock" sweep is tape flanging**, not a pedal — Butch Vig manipulated two synced reels by hand.
+  The `Courtesan Flange` (slow, deep) is the closest live approximation; keep Mix moderate so it reads as movement,
   not a jet.
-- **Phase 90 for leads:** *Rate all the way down* gives the "subtle movement / artificial doubling" Corgan
-  described — not classic '70s swoosh.
-- Lace-Sensor-style brightness (the '57-reissue "Bat Strat", Red bridge pickup for heavy parts) suits this; a
-  neck/middle position flatters the clean snapshot. "Soma" is in Eb, "Mayonaise" in open D5 — tune to taste.
+- **Phase 90 for leads:** *Rate all the way down* gives the "subtle movement / artificial doubling" Corgan described —
+  not classic '70s swoosh.
+- Lace-Sensor-style brightness (the '57-reissue "Bat Strat", Red bridge pickup for heavy parts) suits this;
+  a neck/middle position flatters the clean snapshot.
+  "Soma" is in Eb, "Mayonaise" in open D5 — tune to taste.
 
 ## Build checklist
 
@@ -282,8 +298,8 @@ preset**; colors **mirror each real pedal's enclosure** (overriding the Helix **
 ## Powercab setup
 
 - **Mode:** **Flat (FRFR)**, Helix Cab block **ON** (`4x12 1960 T75`) — the cab recalls with the preset.
-- **Speaker-model alternative:** Powercab **GREEN** (Greenback) with the Helix Cab block **OFF** — select by
-  hand on the cab (never double-cab).
+- **Speaker-model alternative:** Powercab **GREEN** (Greenback) with the Helix Cab block **OFF** —
+  select by hand on the cab (never double-cab).
 
 ## References / sources
 

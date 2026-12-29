@@ -38,10 +38,10 @@ Modulation, delay and reverb are not documented on the track, so the core snapsh
 
 > [!NOTE]
 > `status: draft` — verified model names, starting-point values.
-> Built on the unit on 2026-11-03 as **3B BC-JELLY** (blocks, values, gate, snapshots, Stomp bypasses,
-> Control A); not yet played and level-matched by ear.
-> No JMP-1 preamp or Mesa Strategy power amp is modeled, so the stand-in is a cranked, mid-scooped
-> `Brit 2203MV` (the JMP-1 is a JCM800-derived rack preamp) with `Deluxe Comp` in front as the Alesis 3630.
+> Built on the unit on 2026-11-03 as **3B BC-JELLY** (blocks, values, gate, snapshots, Stomp bypasses, Control A);
+> not yet played and level-matched by ear.
+> No JMP-1 preamp or Mesa Strategy power amp is modeled, so the stand-in is a cranked,
+> mid-scooped `Brit 2203MV` (the JMP-1 is a JCM800-derived rack preamp) with `Deluxe Comp` in front as the Alesis 3630.
 > The `Top Secret OD` / `Triangle Fuzz` lead stack is the *Siamese Dream* overdub recipe,
 > included only as an option for the lead snapshot.
 > Param labels not yet confirmed on the unit are flagged "confirm on unit".
@@ -66,12 +66,14 @@ flowchart LR
     classDef off stroke-dasharray:6 4
 ```
 
-Dashed = off by default. Heavy border = amp. Numbers match the table below.
+Dashed = off by default.
+Heavy border = amp.
+Numbers match the table below.
 
 <!-- chain-diagram:end -->
 
-One path (1A), mono. Pre-amp dynamics and drives first; the amp's "effects loop" position holds the
-volume pedal and the optional plate.
+One path (1A), mono.
+Pre-amp dynamics and drives first; the amp's "effects loop" position holds the volume pedal and the optional plate.
 See `../docs/signal-chain-conventions.md`.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
@@ -88,8 +90,8 @@ See `../docs/signal-chain-conventions.md`.
 ### Units (so they match the Helix UI)
 
 - Gate **Decay** is ms; reverb **Decay** is seconds; **Mix** is %; amp and effect **Level** are dB.
-- `Brit 2203MV` (confirmed on unit): **Jack** Low/High; Drive / Bass / Mid / Treble / Presence / Master
-  0.0–10.0; Level dB (-40.0 to +10.0); Sag and Ripple read **Stock** at midpoint (±10.0); Z PrePost; Hype.
+- `Brit 2203MV` (confirmed on unit): **Jack** Low/High; Drive / Bass / Mid / Treble / Presence / Master 0.0–10.0;
+  Level dB (-40.0 to +10.0); Sag and Ripple read **Stock** at midpoint (±10.0); Z PrePost; Hype.
 - `Deluxe Comp` (confirmed on unit): Sidechain; Threshold dB; Ratio as buttons 2:1 / 3:1 / 4:1 / 6:1 / 10:1 / 20:1;
   Attack ms; Release ms; Mix %; Level dB; Knee dB.
 - The app lists the cab as "4x12 1960A T75" and the volume block as "Volume Pedal";
@@ -98,9 +100,8 @@ See `../docs/signal-chain-conventions.md`.
 ## Snapshots
 
 > [!TIP]
-> Enable **Snapshot Control** on the amp **Level** and the reverb **Mix** before dialing
-> (press-and-turn the knob, or tap the parameter → Snapshot Ctrl ON),
-> otherwise a value edited in one snapshot changes in all of them.
+> Enable **Snapshot Control** on the amp **Level** and the reverb **Mix** before dialing (press-and-turn the knob,
+> or tap the parameter → Snapshot Ctrl ON), otherwise a value edited in one snapshot changes in all of them.
 
 | Snapshot | What changes |
 |----------|--------------|
@@ -121,8 +122,8 @@ One row per block or parameter that differs between snapshots; the table above s
 | `Brit 2203MV` Level | -8.0 dB | -6.0 dB | -5.0 dB |
 | `Dynamic Plate` Mix | 8% | 8% | 8% |
 
-**ON** / off is the block's bypass state in that snapshot; opt is optional, your call.
-— means not in play: the block or its path is off.
+**ON** / off is the block's bypass state in that snapshot; opt is optional, your call. — means not in play:
+the block or its path is off.
 Parameter rows need Snapshot Control enabled.
 A cell that says only "up", "low", or "dry" has no number in this recipe — set it by ear.
 
@@ -138,8 +139,8 @@ A cell that says only "up", "low", or "dry" has no number in this recipe — set
 | Control D (EX2 #2 toe switch) | `Top Secret OD` bypass toggle (planned; not yet assigned on the unit) |
 | FX Loop slot | Not used (all-internal rig) |
 
-EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
-`../docs/platform-reference.md`.
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In):
+see `../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
@@ -155,7 +156,8 @@ flowchart TB
     style s3 stroke:#14b8a6,stroke-width:5px
 ```
 
-Ring color = the LED color in the table below (approximate swatch; dashed = Off). Left to right is Stomp-slot order.
+Ring color = the LED color in the table below (approximate swatch; dashed = Off).
+Left to right is Stomp-slot order.
 
 <!-- stomp-diagram:end -->
 
@@ -173,18 +175,20 @@ labels and LED colors still need setting in Command Center.
 
 - **Tuning:** the album is a half step down (Eb standard).
   For "the chunka-chunka thrash numbers like Jellybelly" Corgan cited the "grunge tuning",
-  which Iha described as dropping only the low string;
-  fan tabs read that as Db Ab Db Gb Bb Eb. Treat the dropped low string as likely but unconfirmed.
+  which Iha described as dropping only the low string; fan tabs read that as Db Ab Db Gb Bb Eb.
+  Treat the dropped low string as likely but unconfirmed.
 - **Guitar:** Corgan's main *Mellon Collie* guitar was a '57 reissue Strat;
-  start on the bridge single-coil and pick hard. A humbucker gets closer to Iha's doubled parts.
-- **The gain is the amp, not a pedal.** If the riff sounds fizzy, lower Drive toward 6.5 and raise Master,
-  not the other way round: the half-power Mesa's sag is the "fat" in the fat rhythm sound.
-- **The compressor is doing the 3630's job.** The real unit sat between the JMP-1 and the power amp.
-  Helix's amp block bundles preamp and power amp,
-  so the comp goes in front and drives the amp harder.
+  start on the bridge single-coil and pick hard.
+  A humbucker gets closer to Iha's doubled parts.
+- **The gain is the amp, not a pedal.**
+  If the riff sounds fizzy, lower Drive toward 6.5 and raise Master, not the other way round:
+  the half-power Mesa's sag is the "fat" in the fat rhythm sound.
+- **The compressor is doing the 3630's job.**
+  The real unit sat between the JMP-1 and the power amp.
+  Helix's amp block bundles preamp and power amp, so the comp goes in front and drives the amp harder.
   If it feels too spongy on palm mutes, raise its Threshold (less compression) before touching the amp.
-- **Mids:** keep the amp Mid scooped (3.5) and let Bass/Treble carry the width; the record's wall is many
-  tracks of this, so one live guitar wants a touch more Mid (4.0) to not vanish in a band mix.
+- **Mids:** keep the amp Mid scooped (3.5) and let Bass/Treble carry the width;
+  the record's wall is many tracks of this, so one live guitar wants a touch more Mid (4.0) to not vanish in a band mix.
 - **Level normalization:** -8.0 dB is the starting trim per `../docs/signal-chain-conventions.md`;
   A/B against the VH4 preset's "Grace Rhythm" snapshot and keep peaks green/amber on the Powercab.
 
@@ -221,16 +225,15 @@ labels and LED colors still need setting in Command Center.
 
 ### Build notes
 
-Built on 2026-11-03 via the desktop app, following the checklist above:
-preset slot **3B**, named **BC-JELLY**.
+Built on 2026-11-03 via the desktop app, following the checklist above: preset slot **3B**, named **BC-JELLY**.
 In the app's model picker the `Volume` block sits under Volume/Pan and shows as "Volume Pedal".
 
 ## Powercab setup
 
 - **Mode:** **Flat (FRFR)**, Helix Cab block **ON** (`4x12 1960 T75`).
 - **Powercab preset to select:** Flat (FRFR), by hand — no L6 LINK yet.
-- **Speaker-model alternative:** Powercab **Vintage** (Celestion Vintage 30 voicing, closest stock model to a
-  Marshall 4x12) with the Helix Cab block **OFF** — never both.
+- **Speaker-model alternative:** Powercab **Vintage** (Celestion Vintage 30 voicing,
+  closest stock model to a Marshall 4x12) with the Helix Cab block **OFF** — never both.
 
 ## References / sources
 

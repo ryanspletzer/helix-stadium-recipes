@@ -1,5 +1,7 @@
 {
   "recommendations": [
+    "anthropic.claude-code",
+    "github.copilot-chat",
     "editorconfig.editorconfig",
     "oderwat.indent-rainbow",
     "streetsidesoftware.code-spell-checker",
@@ -7,6 +9,8 @@
     "charliermarsh.ruff",
     "eamodio.gitlens",
     "davidanson.vscode-markdownlint",
-    "redhat.vscode-yaml"
+    "redhat.vscode-yaml",
+    "ms-python.python",
+    "bierner.markdown-mermaid"
   ]
 }

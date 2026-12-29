@@ -1,4 +1,8 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = []
+# ///
 """Regenerate the derived parts of each preset recipe from its own tables.
 
 The recipe's tables and frontmatter are the source of truth. Everything this
@@ -30,9 +34,9 @@ How the signal-chain table maps to the chain diagram:
   - Amp blocks get a heavy border.
 
 Modes (one named outcome per file: current, stale, updated):
-    python3 tools/render-recipe.py            dry run: report, change nothing
-    python3 tools/render-recipe.py --apply    rewrite stale files
-    python3 tools/render-recipe.py --check    exit 1 if any file is stale
+    uv run --script tools/render-recipe.py            dry run: report, change nothing
+    uv run --script tools/render-recipe.py --apply    rewrite stale files
+    uv run --script tools/render-recipe.py --check    exit 1 if any file is stale
 
 Pass specific preset files to limit the run (README.md is then left alone).
 _TEMPLATE.md gets the per-recipe parts but is left out of the index.
@@ -58,11 +62,15 @@ STOMP_HEADING = "## Footswitch labels (Stomp mode)"
 BUILD_HEADING = "## Build checklist"
 POWERCAB_HEADING = "## Powercab setup"
 INDEX_HEADING = "## Presets"
-CHAIN_LEGEND = "Dashed = off by default. Heavy border = amp. Numbers match the table below."
-STOMP_LEGEND = (
-    "Ring color = the LED color in the table below (approximate swatch; dashed = Off). "
-    "Left to right is Stomp-slot order."
-)
+CHAIN_LEGEND = [
+    "Dashed = off by default.",
+    "Heavy border = amp.",
+    "Numbers match the table below.",
+]
+STOMP_LEGEND = [
+    "Ring color = the LED color in the table below (approximate swatch; dashed = Off).",
+    "Left to right is Stomp-slot order.",
+]
 OFF_RE = re.compile(r"\boff\W{0,4}by default", re.I)
 MIX = "mix"
 PRE_SPLIT = "pre-split"
@@ -430,8 +438,8 @@ def build_checklist(
     return out
 
 
-def fenced(diagram: list[str], legend: str) -> list[str]:
-    return ["```mermaid", *diagram, "```", "", legend]
+def fenced(diagram: list[str], legend: list[str]) -> list[str]:
+    return ["```mermaid", *diagram, "```", "", *legend]
 
 
 def place(
@@ -534,7 +542,7 @@ def main() -> int:
         print(f"{outcome:8} {shown}")
 
     if stale and not args.apply:
-        print(f"\n{stale} file(s) stale — run: python3 tools/render-recipe.py --apply")
+        print(f"\n{stale} file(s) stale — run: uv run --script tools/render-recipe.py --apply")
     return 1 if (stale and args.check) else 0
 
 

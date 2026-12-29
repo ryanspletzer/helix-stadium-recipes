@@ -45,23 +45,27 @@ flowchart LR
     classDef off stroke-dasharray:6 4
 ```
 
-Dashed = off by default. Heavy border = amp. Numbers match the table below.
+Dashed = off by default.
+Heavy border = amp.
+Numbers match the table below.
 
 <!-- chain-diagram:end -->
 
-Blocks in order. Pre-amp effects before the Amp; time-based effects after Amp+Cab to simulate the
-amp's effects loop entirely inside the unit. See `../docs/signal-chain-conventions.md`.
+Blocks in order.
+Pre-amp effects before the Amp; time-based effects after Amp+Cab to simulate the amp's effects loop entirely inside the
+unit.
+See `../docs/signal-chain-conventions.md`.
 
 The diagram above is **generated from the table below** by `tools/render-recipe.py` — edit the table,
-then run `python3 tools/render-recipe.py --apply`.
+then run `uv run --script tools/render-recipe.py --apply`.
 The same run rebuilds the footswitch diagram, the Build checklist, and the README preset index.
 The **Path** column drives its shape: `1A` / `2A` for the path a block sits on,
 `pre-split` for blocks shared ahead of two parallel paths,
 and `Mix` for blocks shared after the Mixer (any `Mix` row makes the paths render in parallel).
 Write "off by default" in Key params for a block that starts bypassed; it renders dashed.
 
-Spell out **every parameter the block exposes**, including ones left at default — check
-`../docs/model-parameters.md` for known full sets, and flag unknowns "(confirm on unit)".
+Spell out **every parameter the block exposes**, including ones left at default —
+check `../docs/model-parameters.md` for known full sets, and flag unknowns "(confirm on unit)".
 
 | # | Block | Model | Key params | Path | Notes |
 |---|-------|-------|-----------|------|-------|
@@ -91,8 +95,8 @@ Columns must match the frontmatter `snapshots:` list, in order (`tools/check-pre
 | Amp Drive | … | … | … |
 | Delay Mix | … | … | … |
 
-**ON** / off is the block's bypass state in that snapshot; opt is optional, your call.
-— means not in play: the block or its path is off.
+**ON** / off is the block's bypass state in that snapshot; opt is optional, your call. — means not in play:
+the block or its path is off.
 Parameter rows need Snapshot Control enabled.
 A cell that says only "up", "low", or "dry" has no number in this recipe — set it by ear.
 
@@ -108,8 +112,8 @@ A cell that says only "up", "low", or "dry" has no number in this recipe — set
 | Control D (EX2 #2 toe switch) | Extra stomp toggle |
 | FX Loop slot | Reserved for future ISP Decimator II 2-stage gate (omit if unused) |
 
-EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
-`../docs/platform-reference.md`.
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In):
+see `../docs/platform-reference.md`.
 
 ## Dial-in notes
 

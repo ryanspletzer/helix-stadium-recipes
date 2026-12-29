@@ -30,38 +30,43 @@ tags:
 
 # Corgan Mellon Collie
 
-The widest-ranging Corgan era — pristine cleans ("Tonight, Tonight", "1979") **and** brutal distortion
-("Jellybelly", "Bullet", "Zero") that one amp can't cover. This is the repo's **dual-amp example**: a dirty
-Marshall path and a clean Vox path in parallel, switched by snapshot.
+The widest-ranging Corgan era — pristine cleans ("Tonight, Tonight", "1979") **and** brutal distortion ("Jellybelly",
+"Bullet", "Zero") that one amp can't cover.
+This is the repo's **dual-amp example**: a dirty Marshall path and a clean Vox path in parallel, switched by snapshot.
 
-**The heavy tone is preamp/power-amp distortion, not fuzz.** Corgan's documented rhythm core (April 1996
-interview) was the **Marshall JMP-1 rack preamp (OD1) → Alesis 3630 compressor → Mesa/Boogie Strategy 500 run
-at half power → Marshall 4x12** — he named *"Jellybelly is a good example of the Marshall rack and Alesis
-compressor sound, the basic fat rhythm sound."* The Big Muff that defined *Siamese Dream* was **not** the MCIS
-rhythm engine; it carried forward only as a **lead/overdub** color into the JCM800. So the dirty path here is
-amp gain + a power-squashing compressor, with the Muff/Distortion+ available as an optional lead stack.
+**The heavy tone is preamp/power-amp distortion, not fuzz.**
+Corgan's documented rhythm core (April 1996 interview) was the **Marshall JMP-1 rack preamp (OD1) → Alesis 3630
+compressor → Mesa/Boogie Strategy 500 run at half power → Marshall 4x12** —
+he named *"Jellybelly is a good example of the Marshall rack and Alesis compressor sound, the basic fat rhythm sound."*
+The Big Muff that defined *Siamese Dream* was **not** the MCIS rhythm engine;
+it carried forward only as a **lead/overdub** color into the JCM800.
+So the dirty path here is amp gain + a power-squashing compressor,
+with the Muff/Distortion+ available as an optional lead stack.
 
 > [!NOTE]
-> `status: draft` — verified model names, starting-point values. No JMP-1 preamp or Mesa power amp is modeled,
-> so a **cranked, mid-scooped `Brit 2203MV`** with a **`Deluxe Comp` in front (the Alesis 3630 stand-in)**
-> reproduces that squashed "rack into a cabinet" character. `Tycoctavia Fuzz` covers the **Fender Blender**
-> octave splat on "Bullet" (Corgan, 1995). Because two amps + two cabs run in parallel, this preset **must** be
-> FRFR — both Helix cabs stay ON. Param labels not yet confirmed on the unit are flagged "confirm on unit."
+> `status: draft` — verified model names, starting-point values.
+> No JMP-1 preamp or Mesa power amp is modeled, so a **cranked,
+> mid-scooped `Brit 2203MV`** with a **`Deluxe Comp` in front (the Alesis 3630 stand-in)** reproduces that squashed
+> "rack into a cabinet" character.
+> `Tycoctavia Fuzz` covers the **Fender Blender** octave splat on "Bullet" (Corgan, 1995).
+> Because two amps + two cabs run in parallel, this preset **must** be FRFR — both Helix cabs stay ON.
+> Param labels not yet confirmed on the unit are flagged "confirm on unit."
 
 ## Routing
 
 Two parallel amp paths summed to a **mono** output (Corgan disliked stereo guitar), switched per snapshot.
 Spread them across both DSPs:
 
-- **Path 1 (dirty):** `Pitch Wham` → `Deluxe Comp` (3630) → `Tycoctavia Fuzz` (opt) → `Brit 2203MV`
-  (cranked, scooped) → `4x12 1960 T75`
+- **Path 1 (dirty):** `Pitch Wham` → `Deluxe Comp` (3630) → `Tycoctavia Fuzz` (opt) → `Brit 2203MV` (cranked,
+  scooped) → `4x12 1960 T75`
 - **Path 2 (clean):** `Essex TB30CC` (AC30 Top Boost) → `2x12 Silver Bell`
 - **Shared post (after Merge → Mixer):** clean digital delay → `Dynamic Plate` → Output
 
-Set Path 2's input to the guitar in parallel with Path 1 so both amps see the dry signal; snapshots mute the
-path you're not using at the Mixer. The noise gate lives in the **Input 1 block** (Inst 1 Gate ON, Threshold
-~-54 dB, Decay ~120 ms — Decay is **ms, 0–1000**), tightening the high-gain path without spending a chain
-slot. (Corgan ran a Boss NS-2 live for exactly this.)
+Set Path 2's input to the guitar in parallel with Path 1 so both amps see the dry signal;
+snapshots mute the path you're not using at the Mixer.
+The noise gate lives in the **Input 1 block** (Inst 1 Gate ON, Threshold ~-54 dB, Decay ~120 ms — Decay is **ms,
+0–1000**), tightening the high-gain path without spending a chain slot.
+(Corgan ran a Boss NS-2 live for exactly this.)
 
 ## Signal chain
 
@@ -103,7 +108,9 @@ flowchart LR
     classDef off stroke-dasharray:6 4
 ```
 
-Dashed = off by default. Heavy border = amp. Numbers match the table below.
+Dashed = off by default.
+Heavy border = amp.
+Numbers match the table below.
 
 <!-- chain-diagram:end -->
 
@@ -121,26 +128,30 @@ Dashed = off by default. Heavy border = amp. Numbers match the table below.
 
 ### A note on units (so they match the Helix UI)
 
-- **Gate Decay** is **ms (0–1000)**; **Reverb Decay** is **seconds**; **Delay Time** is **ms** (press the knob
-  to toggle note values) — three different scales, so don't carry one over to another.
-- **Mix / Feedback** are **%**; **Headroom** is **dB** (positive cleans up the grit a delay picks up after a
-  high-gain amp; set +4.0 since this delay sits post-merge after the dirty amp).
-- `Brit 2203MV` EQ knobs are **0.0–10.0**; **Level** is **dB**; **Sag/Ripple** are selectors defaulting to
-  **Stock**. `Essex TB30CC` (Top Boost) labels (Drive/Bass/Treble/**Cut**/Master) and the comp/fuzz param sets
-  aren't yet confirmed on the unit — dial by ear and record what you keep.
-- `Pitch Wham` is swept by **EXP 1 (onboard)** — its Position parameter auto-assigns there: heel = unity
-  pitch, toe = +1 octave (or set a dive); **Mix** 100%. The onboard toe switch toggles bypass.
+- **Gate Decay** is **ms (0–1000)**; **Reverb Decay** is **seconds**;
+  **Delay Time** is **ms** (press the knob to toggle note values) — three different scales,
+  so don't carry one over to another.
+- **Mix / Feedback** are **%**; **Headroom** is **dB** (positive cleans up the grit a delay picks up after a high-gain
+  amp; set +4.0 since this delay sits post-merge after the dirty amp).
+- `Brit 2203MV` EQ knobs are **0.0–10.0**; **Level** is **dB**; **Sag/Ripple** are selectors defaulting to **Stock**.
+  `Essex TB30CC` (Top Boost) labels (Drive/Bass/Treble/**Cut**/Master) and the comp/fuzz param sets aren't yet confirmed
+  on the unit — dial by ear and record what you keep.
+- `Pitch Wham` is swept by **EXP 1 (onboard)** — its Position parameter auto-assigns there: heel = unity pitch,
+  toe = +1 octave (or set a dive); **Mix** 100%.
+  The onboard toe switch toggles bypass.
 
 ## Snapshots
 
 > [!TIP]
-> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
-> snapshot-controlled automatically, but **parameter values are not** — by default a value edited in one
-> snapshot changes in all of them. Before dialing, enable **Snapshot Control** on every value that differs per
-> snapshot — here the **Mixer channel levels** (the heart of muting/balancing the two paths), the delay/reverb
-> **Mix**, and any amp **Level**. Enable by **press-and-turning** the knob, or tap the parameter → **Snapshot
-> Ctrl** ON; a controlled value shows **white / in brackets** `[ ]`. Keep **Discard Edits OFF** and **Save the
-> preset once** when done.
+> **Snapshot Control setup — do this first, or snapshots clobber each other.**
+> Block on/off is snapshot-controlled automatically, but **parameter values are not** —
+> by default a value edited in one snapshot changes in all of them.
+> Before dialing, enable **Snapshot Control** on every value that differs per snapshot —
+> here the **Mixer channel levels** (the heart of muting/balancing the two paths), the delay/reverb **Mix**,
+> and any amp **Level**.
+> Enable by **press-and-turning** the knob, or tap the parameter → **Snapshot Ctrl** ON;
+> a controlled value shows **white / in brackets** `[ ]`.
+> Keep **Discard Edits OFF** and **Save the preset once** when done.
 
 | Snapshot | What changes |
 |----------|--------------|
@@ -162,8 +173,8 @@ One row per block or parameter that differs between snapshots; the table above s
 | `Dynamic Plate` Mix | low | up | up |
 | `Brit 2203MV` Level | unity | — | up |
 
-**ON** / off is the block's bypass state in that snapshot; opt is optional, your call.
-— means not in play: the block or its path is off.
+**ON** / off is the block's bypass state in that snapshot; opt is optional, your call. — means not in play:
+the block or its path is off.
 Parameter rows need Snapshot Control enabled.
 A cell that says only "up", "low", or "dry" has no number in this recipe — set it by ear.
 
@@ -180,8 +191,8 @@ A cell that says only "up", "low", or "dry" has no number in this recipe — set
 | Snapshots | Mixer path mute/balance + delay/reverb Mix per the table above |
 | FX Loop slot | Not used (all-internal rig) |
 
-EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
-`../docs/platform-reference.md`.
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In):
+see `../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
@@ -199,13 +210,14 @@ flowchart TB
     style s4 stroke:#dc2626,stroke-width:5px
 ```
 
-Ring color = the LED color in the table below (approximate swatch; dashed = Off). Left to right is Stomp-slot order.
+Ring color = the LED color in the table below (approximate swatch; dashed = Off).
+Left to right is Stomp-slot order.
 
 <!-- stomp-diagram:end -->
 
-Set in **Helix Stadium Edit**: tap-hold a switch → **Label/Color**. Labels and LED colors store **per
-preset**; colors **mirror each real pedal's enclosure**. Most channel changes here are **snapshots**, so only
-the spot-color pedals need Stomp switches.
+Set in **Helix Stadium Edit**: tap-hold a switch → **Label/Color**.
+Labels and LED colors store **per preset**; colors **mirror each real pedal's enclosure**.
+Most channel changes here are **snapshots**, so only the spot-color pedals need Stomp switches.
 
 | Assign to | Block | Label (real pedal) | Scribble / short | LED color (mirrors pedal) |
 |-----------|-------|--------------------|------------------|---------------------------|
@@ -214,28 +226,33 @@ the spot-color pedals need Stomp switches.
 | Stomp 3 (opt) | `Triangle Fuzz` | EHX Big Muff Pi | BIG MUFF | **Red** — lead/overdub color |
 | EXP 1 (onboard) | `Pitch Wham` | DigiTech Whammy | WHAMMY | **Red** — the Whammy's red chassis |
 
-- Palette (standard Helix): White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark Blue, Purple,
-  Pink, Off. `Deluxe Comp` (3630 stand-in) and `Dynamic Plate` stay always-on — no Stomp.
+- Palette (standard Helix): White, Red, Dark Red, Amber, Yellow, Green, Turquoise, Blue, Dark Blue, Purple, Pink, Off.
+  `Deluxe Comp` (3630 stand-in) and `Dynamic Plate` stay always-on — no Stomp.
 
 ## Dial-in notes
 
-- **The heavy tone is amp gain + power-squash, mids scooped** (think *Ride the Lightning*) — not fuzz. The
-  `Deluxe Comp` in front is doing the Alesis 3630's job: it compresses *into* the amp to drive the
-  power-section saturation. If it sounds boxy, scoop the dirty amp's Mid further (toward 3.0) and lift
-  Bass/Treble; don't reach for a fuzz to fix it.
-- **Level-match the two paths** so "Tonight Clean" isn't quieter than "Bullet Heavy" — use the Mixer channel
-  levels per snapshot. This is the single most important step in a dual-amp preset.
+- **The heavy tone is amp gain + power-squash, mids scooped** (think *Ride the Lightning*) — not fuzz.
+  The `Deluxe Comp` in front is doing the Alesis 3630's job:
+  it compresses *into* the amp to drive the power-section saturation.
+  If it sounds boxy, scoop the dirty amp's Mid further (toward 3.0) and lift Bass/Treble;
+  don't reach for a fuzz to fix it.
+- **Level-match the two paths** so "Tonight Clean" isn't quieter than "Bullet Heavy" —
+  use the Mixer channel levels per snapshot.
+  This is the single most important step in a dual-amp preset.
 - **Cleans want headroom:** keep the AC30 Top Boost below breakup and let the **Cut** control tame the top end;
-  "1979"/"Thirty-Three" jangle leaned on a **Fender Twin** clean (James Iha's) — for that, swap Path 2 to
-  `US Double Black` (Vibrato channel) + `2x12 Double C12N`. "To Forgive" was a *malfunctioning* silver-face
-  Bassman Corgan kicked — not reproducible, but `US Tweedman` (the Agoura tweed Bassman, Bright/Jumped channel)
-  gets the ballpark if you want it.
+  "1979"/"Thirty-Three" jangle leaned on a **Fender Twin** clean (James Iha's) — for that,
+  swap Path 2 to `US Double Black` (Vibrato channel) + `2x12 Double C12N`.
+  "To Forgive" was a *malfunctioning* silver-face Bassman Corgan kicked — not reproducible,
+  but `US Tweedman` (the Agoura tweed Bassman, Bright/Jumped channel) gets the ballpark if you want it.
 - **For "Bullet"'s bridge**, kick in `Tycoctavia Fuzz` on top of the dirty amp for the broken-speaker splat.
-- **"Zero"'s filter sweep was a studio effect, not a pedal:** it's a *kick-drum-triggered envelope filter*
-  applied at the desk (sidechain), so a live rig can't reproduce it faithfully. Closest live substitute is a
-  `Mutant Filter` (Mu-Tron III) set to a slow envelope — but treat it as an impression, not the record.
-- **Mic trick (studio):** Strat parts used an **SM57** on the bottom-right speaker; Les Paul / humbucker parts
-  a **Sennheiser MD421** — the dirty cab's mic is `57 Dynamic` to match the Strat-heavy rhythm.
+- **"Zero"'s filter sweep was a studio effect, not a pedal:**
+  it's a *kick-drum-triggered envelope filter* applied at the desk (sidechain),
+  so a live rig can't reproduce it faithfully.
+  Closest live substitute is a `Mutant Filter` (Mu-Tron III) set to a slow envelope — but treat it as an impression,
+  not the record.
+- **Mic trick (studio):** Strat parts used an **SM57** on the bottom-right speaker;
+  Les Paul / humbucker parts a **Sennheiser MD421** —
+  the dirty cab's mic is `57 Dynamic` to match the Strat-heavy rhythm.
 
 ## Build checklist
 
@@ -273,8 +290,9 @@ the spot-color pedals need Stomp switches.
 
 ## Powercab setup
 
-- **Mode:** **Flat (FRFR)**, **both** Helix Cab blocks **ON**. Required — two parallel cabs can't be served by
-  one Powercab speaker model, and FRFR lets both cabs recall with the preset (no L6 LINK).
+- **Mode:** **Flat (FRFR)**, **both** Helix Cab blocks **ON**.
+  Required — two parallel cabs can't be served by one Powercab speaker model,
+  and FRFR lets both cabs recall with the preset (no L6 LINK).
 - **No speaker-model alternative** for this preset (it's inherently two-cab).
 
 ## References / sources

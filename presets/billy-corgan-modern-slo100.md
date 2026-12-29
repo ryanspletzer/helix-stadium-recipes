@@ -32,11 +32,11 @@ The **speculative "what if" lead voice** of the modern-era set.
 > [!NOTE]
 > **Provenance callout — read this before dialing.**
 > The Soldano SLO-100 is **not confirmed** in any documented modern-era Corgan rig.
-> The 2022 Premier Guitar Rig Rundown's eight rack preamp modules (Diezel VH4, Reeves Custom Jimmy, '69
-> Marshall Super Tremolo, '60s Selmer, "Soul" Marshall 2203, Marshall 1959RR Super Lead, VamPower w/ fuzz
-> mod) **don't include an SLO-100** in any form.
-> This preset surfaced from the tone-research conversation behind this recipe set, not from a rig
-> rundown, and fits the rack's "hot-rodded Marshall lead lane" archetype by inference only.
+> The 2022 Premier Guitar Rig Rundown's eight rack preamp modules (Diezel VH4, Reeves Custom Jimmy,
+> '69 Marshall Super Tremolo, '60s Selmer, "Soul" Marshall 2203, Marshall 1959RR Super Lead,
+> VamPower w/ fuzz mod) **don't include an SLO-100** in any form.
+> This preset surfaced from the tone-research conversation behind this recipe set, not from a rig rundown,
+> and fits the rack's "hot-rodded Marshall lead lane" archetype by inference only.
 > Treat it as the set's imagined lead voice, not a reproduction of anything Corgan is documented playing.
 
 ## Signal chain
@@ -60,14 +60,17 @@ flowchart LR
     classDef off stroke-dasharray:6 4
 ```
 
-Dashed = off by default. Heavy border = amp. Numbers match the table below.
+Dashed = off by default.
+Heavy border = amp.
+Numbers match the table below.
 
 <!-- chain-diagram:end -->
 
 Single path (1A).
 
-Pre-amp boosts/fuzz sit in front of the amp; time-based effects sit after Amp+Cab to simulate
-effects-loop placement entirely inside the unit (`../docs/signal-chain-conventions.md`).
+Pre-amp boosts/fuzz sit in front of the amp;
+time-based effects sit after Amp+Cab to simulate effects-loop placement entirely inside the unit
+(`../docs/signal-chain-conventions.md`).
 The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms), not a chain block.
 
 | # | Block | Model | Key params (Helix units) | Path | Notes |
@@ -81,37 +84,39 @@ The noise gate lives in the **Input 1 block** (Threshold ~-54 dB, Decay ~120 ms)
 | 7 | Delay | `Transistor Tape` | Time 350 ms, Feedback 20%, Wow/Flutter 3.0, Mix 14%, Level 0.0 dB, Headroom +4.0 dB, Trails Off | 1A | post-amp = "in the loop"; fixed ms so repeats don't depend on preset/global BPM — flip to 1/4 + tap for tempo-synced songs |
 | 8 | Reverb | `Dynamic Plate` | Decay 2.2 sec, Predelay 15 ms, Damping 8.0 kHz, Motion Rate 0.0, Motion Range 0.0, Mix 12%, Low Freq 100 Hz, Low Gain 0.0 dB, Low Cut 100 Hz, High Cut 10.0 kHz, Level 0.0 dB, Trails Off | 1A | unconfirmed estimate — reverb isn't documented in his rig |
 
-**Cab alternative:** `4x12 SoloLead EM` (the matching Soldano cab, Eminence 12-5875) is the period-correct
-partner for the SLO-100 if you'd rather voice this preset on its own terms instead of matching the rest of
-the rack's Celestion-loaded 4x12s.
+**Cab alternative:** `4x12 SoloLead EM` (the matching Soldano cab,
+Eminence 12-5875) is the period-correct partner for the SLO-100 if you'd rather voice this preset on its own terms
+instead of matching the rest of the rack's Celestion-loaded 4x12s.
 
 ### A note on units (so they match the Helix UI)
 
-- `Solid 100` is **confirmed** (`../docs/model-parameters.md`): Channel Normal/Overdrive, **Normal Mode**
-  Clean/Crunch, **Normal Bright** Off/On, EQ/Drive/Master 0–10, **Level** dB (-60.0 to +6.0), Sag/Ripple
-  **Stock ±10.0**, Z PrePost and Hype 0–10. Channel and Normal Mode are snapshot-controllable.
+- `Solid 100` is **confirmed** (`../docs/model-parameters.md`): Channel Normal/Overdrive, **Normal Mode** Clean/Crunch,
+  **Normal Bright** Off/On, EQ/Drive/Master 0–10, **Level** dB (-60.0 to +6.0), Sag/Ripple **Stock ±10.0**,
+  Z PrePost and Hype 0–10.
+  Channel and Normal Mode are snapshot-controllable.
 - The **Input-block gate**'s **Threshold** is **dB**, **Decay** is **ms (0–1000)**.
 - Delay **Time** is **ms** (or note values); **Feedback**/**Mix** are **%**; **Headroom** is **dB**.
 - Reverb **Decay** is **seconds**; **Predelay** is **ms**; **Mix** is **%**.
 - Mod **Rate/Speed** read on a **0–10** scale unless noted otherwise.
-- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%),
-  **Level** (dB) — no Headroom param.
+- `Script Mod Phase` is **confirmed** (`../docs/model-parameters.md`): **Rate** (0–10), **Mix** (%), **Level** (dB) —
+  no Headroom param.
 - `Deranged Master` is **confirmed** (`../docs/model-parameters.md`): **Drive/Bass/Treble** 0–10,
   **Level** dB (-60.0 to +6.0).
-- `Tycoctavia Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Fuzz** and **Level** only, both
-  **0.0–10.0** — no Tone/Filter.
-- `Kinky Boost` is **confirmed** (`../docs/model-parameters.md`): **Drive** 0.0–10.0 plus **Boost** and
-  **Bright** Off/On toggles — no Level param; the output push comes from Drive.
+- `Tycoctavia Fuzz` is **confirmed** (`../docs/model-parameters.md`): **Fuzz** and **Level** only, both **0.0–10.0** —
+  no Tone/Filter.
+- `Kinky Boost` is **confirmed** (`../docs/model-parameters.md`):
+  **Drive** 0.0–10.0 plus **Boost** and **Bright** Off/On toggles — no Level param; the output push comes from Drive.
 
 ## Snapshots
 
 > [!TIP]
-> **Snapshot Control setup — do this first, or snapshots clobber each other.** Block on/off is
-> snapshot-controlled automatically, but **parameter values are not**.
-> Enable **Snapshot Control** on the amp **Channel** and **Drive**, and on the delay/reverb **Mix** — all
-> three differ per snapshot below. Enable it by **press-and-turning** the parameter's knob, or tap the
-> parameter → **Snapshot Ctrl** ON; a controlled value shows **white / in brackets** `[ ]`. Keep **Discard
-> Edits OFF** and save the preset once when done.
+> **Snapshot Control setup — do this first, or snapshots clobber each other.**
+> Block on/off is snapshot-controlled automatically, but **parameter values are not**.
+> Enable **Snapshot Control** on the amp **Channel** and **Drive**, and on the delay/reverb **Mix** —
+> all three differ per snapshot below.
+> Enable it by **press-and-turning** the parameter's knob, or tap the parameter → **Snapshot Ctrl** ON;
+> a controlled value shows **white / in brackets** `[ ]`.
+> Keep **Discard Edits OFF** and save the preset once when done.
 
 | Snapshot | What changes |
 |----------|--------------|
@@ -135,8 +140,8 @@ One row per block or parameter that differs between snapshots; the table above s
 | `Transistor Tape` Mix | 14% | 14% | up | 14% |
 | `Dynamic Plate` Mix | 12% | 12% | up | 12% |
 
-**ON** / off is the block's bypass state in that snapshot; opt is optional, your call.
-— means not in play: the block or its path is off.
+**ON** / off is the block's bypass state in that snapshot; opt is optional, your call. — means not in play:
+the block or its path is off.
 Parameter rows need Snapshot Control enabled.
 A cell that says only "up", "low", or "dry" has no number in this recipe — set it by ear.
 
@@ -152,8 +157,8 @@ A cell that says only "up", "low", or "dry" has no number in this recipe — set
 | Control D (EX2 #2 toe switch) | `Deranged Master` toggle |
 | FX Loop slot | Not used (all-internal rig) |
 
-EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In): see
-`../docs/platform-reference.md`.
+EX2 wiring and Global Settings (Control A/C Tip = EXP In, Control B/D Ring = Footswitch In):
+see `../docs/platform-reference.md`.
 
 ## Footswitch labels (Stomp mode)
 
@@ -171,12 +176,13 @@ flowchart TB
     style s4 stroke:#f59e0b,stroke-width:5px
 ```
 
-Ring color = the LED color in the table below (approximate swatch; dashed = Off). Left to right is Stomp-slot order.
+Ring color = the LED color in the table below (approximate swatch; dashed = Off).
+Left to right is Stomp-slot order.
 
 <!-- stomp-diagram:end -->
 
-LED colors approximate each real pedal's enclosure — the closest swatch in the Helix palette, not a claim
-of exact enclosure color.
+LED colors approximate each real pedal's enclosure — the closest swatch in the Helix palette,
+not a claim of exact enclosure color.
 
 | Assign to | Block | Label (real pedal) | Scribble / short | LED color (approximate) |
 |-----------|-------|---------------------|-------------------|--------------------------|
@@ -189,15 +195,14 @@ of exact enclosure color.
 
 ## Dial-in notes
 
-- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear — the Fender BC
-  signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
-  With true single-coils instead, add ~1.0 to amp **Drive** or lean harder on `Deranged Master`'s treble
-  boost.
-- Because the SLO-100 isn't documented in his modern rig, dial this one **by ear against the SLO-Lead
-  archetype** (tight low end, aggressive upper-mid presence, singing sustain on Overdrive) rather than
-  trying to match a specific recording — there isn't one to match.
-- `Tycoctavia Fuzz` before the amp is deliberately extreme — it's a "break glass in case of solo" splat
-  color, not a rhythm tone; keep it off outside the Octavia Solo snapshot.
+- **Guitar / gain-staging:** Corgan's modern guitars are humbucker-output but bright/clear —
+  the Fender BC signature Strat with DiMarzio BC humbuckers, or the Reverend Z-One with Railhammer "Humcutter" pickups.
+  With true single-coils instead, add ~1.0 to amp **Drive** or lean harder on `Deranged Master`'s treble boost.
+- Because the SLO-100 isn't documented in his modern rig,
+  dial this one **by ear against the SLO-Lead archetype** (tight low end, aggressive upper-mid presence,
+  singing sustain on Overdrive) rather than trying to match a specific recording — there isn't one to match.
+- `Tycoctavia Fuzz` before the amp is deliberately extreme — it's a "break glass in case of solo" splat color,
+  not a rhythm tone; keep it off outside the Octavia Solo snapshot.
 
 ## Build checklist
 

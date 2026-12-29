@@ -42,7 +42,8 @@ reference/      Verified model catalog (JSON + Markdown). A local, git-ignored m
                 also lives here once you run `tools/fetch-line6-manual.py`.
 tools/          Stdlib-only Python, run with `uv run --script`: the recipe validator, the recipe renderer
                 (diagrams, checklist, index), the Markdown reflow, and the catalog/manual fetchers.
-tests/          pytest suite for the tools. `make check` runs lint, tests, Markdown lint, and recipe checks.
+tests/          pytest suite for the tools. `make check` runs lint, tests, Markdown lint, recipe checks,
+                the zizmor workflow audit, typos, and a betterleaks scan of the git history.
 .claude/        Project Claude config: skills, the tone-research agent, Sonnet default.
 ```
 

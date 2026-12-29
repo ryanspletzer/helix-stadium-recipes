@@ -57,5 +57,8 @@ thread).
   Lint and format check: `make lint`.
   Tests (pytest, in `tests/`): `make test`.
 - Recipe validation and the generated-parts check: `make recipes`.
-  `make check` runs all four targets.
+- Workflow audit: `make audit` (zizmor, config in `.github/zizmor.yml`).
+- Spelling: `make spell` (typos, config in `.typos.toml`).
+- Secret scan of the git history: `make secrets` (betterleaks).
+- `make check` runs all of these targets.
 - Keep this file lean — platform detail lives in `docs/` and the `helix-stadium-reference` skill, loaded on demand.

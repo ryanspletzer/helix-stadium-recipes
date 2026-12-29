@@ -42,6 +42,7 @@ out of the main thread).
 - All Markdown must pass markdownlint-cli2 (`.markdownlint.yaml`, line length 120). Fix lint
   automatically.
 - Python in `tools/` follows the house baseline in `ruff.toml`, with a type hint on every function signature.
-  Lint: `uvx --exclude-newer "3 days" ruff@0.17.6 check .`; format check: `uvx --exclude-newer "3 days" ruff@0.17.6 format --check .`.
+  Lint: `uvx --exclude-newer "3 days" ruff@0.17.6 check .`.
+  Format check: `uvx --exclude-newer "3 days" ruff@0.17.6 format --check .`.
 - Keep this file lean — platform detail lives in `docs/` and the `helix-stadium-reference` skill, loaded
   on demand.

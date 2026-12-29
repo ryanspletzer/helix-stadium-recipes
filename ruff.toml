@@ -28,3 +28,7 @@ ignore = [
     "S105", # tests use hardcoded demo credentials, not real secrets
     "S106", # same as above, for keyword-argument-passed credentials
 ]
+"tools/fetch-line6-*.py" = [
+    # The URL is Line 6's own site by default, or one the operator passes.
+    "S310", # urlopen without a scheme allowlist
+]

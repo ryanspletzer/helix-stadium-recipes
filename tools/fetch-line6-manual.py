@@ -15,7 +15,9 @@ removed) so a wrapper agent can relay just the delta.
 
 Usage:
     python3 tools/fetch-line6-manual.py
-    python3 tools/fetch-line6-manual.py --base https://manuals.line6.com/en/helix-stadium/live --out reference/helix-stadium-manual
+    python3 tools/fetch-line6-manual.py \
+        --base https://manuals.line6.com/en/helix-stadium/live \
+        --out reference/helix-stadium-manual
 
 Exit code 0 on success (whether or not anything changed); 1 if any page failed
 to fetch. Stdlib only — no pip install required.
@@ -137,7 +139,7 @@ def main() -> int:
     new_version: str | None = None
     keep = {"README.md"}
 
-    for i, (title, path) in enumerate(pages, 1):
+    for i, (_title, path) in enumerate(pages, 1):
         slug = slug_of(path)
         dest = out / f"{slug}.md"
         keep.add(dest.name)

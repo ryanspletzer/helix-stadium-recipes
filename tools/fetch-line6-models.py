@@ -17,6 +17,7 @@ Usage:
 
 Stdlib only — no pip install required.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -36,10 +37,10 @@ UA = "Mozilla/5.0 (model-catalog; +https://line6.com/helix-stadium-models/)"
 
 CATEGORY_RE = re.compile(r"<h3>([^<]*?MODELS)</h3>(.*?)(?=<h3>|</body>|$)", re.S)
 MODEL_RE = re.compile(
-    r"<img[^>]*>\s*</td>\s*<td>\s*<p>(?P<name>[^<]+)</p>"          # name cell (anchored by the model image)
+    r"<img[^>]*>\s*</td>\s*<td>\s*<p>(?P<name>[^<]+)</p>"  # name cell (anchored by the model image)
     r".*?</table>\s*</td>\s*<td>\s*<p>(?P<sub>[^<]*)</p>\s*</td>"  # subcategory
-    r"\s*<td>\s*<p>(?P<based>.*?)</p>\s*</td>"                     # based on
-    r"\s*<td>\s*<p>(?P<since>[^<]*)</p>",                          # initial appearance (firmware)
+    r"\s*<td>\s*<p>(?P<based>.*?)</p>\s*</td>"  # based on
+    r"\s*<td>\s*<p>(?P<since>[^<]*)</p>",  # initial appearance (firmware)
     re.S,
 )
 
@@ -123,10 +124,16 @@ def write_if_changed(path: Path, data: str) -> bool:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("--url", default=DEFAULT_URL, help="models page URL (default: %(default)s)")
-    ap.add_argument("--json", dest="json_out", default=DEFAULT_JSON, help="JSON output (default: %(default)s)")
-    ap.add_argument("--md", dest="md_out", default=DEFAULT_MD, help="Markdown output (default: %(default)s)")
+    ap.add_argument(
+        "--json", dest="json_out", default=DEFAULT_JSON, help="JSON output (default: %(default)s)"
+    )
+    ap.add_argument(
+        "--md", dest="md_out", default=DEFAULT_MD, help="Markdown output (default: %(default)s)"
+    )
     args = ap.parse_args()
 
     json_path, md_path = Path(args.json_out), Path(args.md_out)

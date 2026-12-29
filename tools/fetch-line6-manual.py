@@ -20,6 +20,7 @@ Usage:
 Exit code 0 on success (whether or not anything changed); 1 if any page failed
 to fetch. Stdlib only — no pip install required.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -105,10 +106,14 @@ def write_if_changed(path: Path, data: bytes) -> bool:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("--base", default=DEFAULT_BASE, help="manual base URL (default: %(default)s)")
     ap.add_argument("--out", default=DEFAULT_OUT, help="output directory (default: %(default)s)")
-    ap.add_argument("--delay", type=float, default=0.3, help="seconds between requests (default: %(default)s)")
+    ap.add_argument(
+        "--delay", type=float, default=0.3, help="seconds between requests (default: %(default)s)"
+    )
     args = ap.parse_args()
 
     base = args.base.rstrip("/")

@@ -20,6 +20,7 @@ Run on everything, or pass specific files:
 
 Regenerate the catalog with tools/fetch-line6-models.py. Stdlib only.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -41,8 +42,16 @@ REQUIRED_FRONTMATTER = ["name", "amp", "cab", "powercab_mode", "helix_cab", "sta
 # Backticked tokens shaped like model names but that are structural blocks or
 # routing primitives, not catalog models — never flag these as unknown.
 NON_MODEL_BLOCKS = {
-    "Split", "Merge", "Mixer", "Send", "Return", "Send/Return",
-    "Input", "Output", "FX Loop", "Loop",
+    "Split",
+    "Merge",
+    "Mixer",
+    "Send",
+    "Return",
+    "Send/Return",
+    "Input",
+    "Output",
+    "FX Loop",
+    "Loop",
 }
 
 
@@ -123,7 +132,9 @@ def check(path: Path, names: set[str]) -> tuple[list[str], list[str]]:
         wants_cab_off = "speaker" in mode or "ir" in mode
         wants_cab_on = "frfr" in mode or "flat" in mode
         if wants_cab_off and cab != "off":
-            errors.append(f"double-cab: powercab_mode '{mode}' needs helix_cab off, but it is '{cab}'")
+            errors.append(
+                f"double-cab: powercab_mode '{mode}' needs helix_cab off, but it is '{cab}'"
+            )
         if wants_cab_on and cab != "on":
             errors.append(f"powercab_mode '{mode}' (FRFR) needs helix_cab on, but it is '{cab}'")
 
@@ -137,15 +148,25 @@ def check(path: Path, names: set[str]) -> tuple[list[str], list[str]]:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("files", nargs="*",
-                    help="preset files (default: all presets/*.md; _TEMPLATE.md is always skipped)")
-    ap.add_argument("--catalog", default=CATALOG, help="model allowlist JSON (default: %(default)s)")
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
+    ap.add_argument(
+        "files",
+        nargs="*",
+        help="preset files (default: all presets/*.md; _TEMPLATE.md is always skipped)",
+    )
+    ap.add_argument(
+        "--catalog", default=CATALOG, help="model allowlist JSON (default: %(default)s)"
+    )
     args = ap.parse_args()
 
     catalog_path = Path(args.catalog)
     if not catalog_path.exists():
-        print(f"ERROR: catalog not found at {catalog_path} — run tools/fetch-line6-models.py", file=sys.stderr)
+        print(
+            f"ERROR: catalog not found at {catalog_path} — run tools/fetch-line6-models.py",
+            file=sys.stderr,
+        )
         return 2
     names = load_catalog(catalog_path)
 

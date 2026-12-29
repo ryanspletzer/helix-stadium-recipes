@@ -66,7 +66,12 @@ Read these (they hold the facts and rules so you don't have to re-research):
    bypasses or changes, rather than making separate presets.
 9. **Write the recipe.** Copy `presets/_TEMPLATE.md` to `presets/<artist-or-name-slug>.md`, fill every
    section, and cite tone-research sources.
-10. **Validate, then lint.** Run `python3 tools/check-preset.py presets/<file>.md` and fix every ERROR
+10. **Render the chain diagram.** Run `python3 tools/render-chain.py --apply presets/<file>.md`.
+    It draws the Mermaid flowchart under `## Signal chain` from the table — never hand-edit the diagram.
+    The table's **Path** column sets the shape (`1A`/`2A`, `pre-split`, `Mix` — see the template),
+    and "off by default" in Key params draws a block dashed.
+    Re-run it after any change to the table's blocks, models, order, or paths.
+11. **Validate, then lint.** Run `python3 tools/check-preset.py presets/<file>.md` and fix every ERROR
     (unknown model names, Powercab double-cab); review the warnings. Then run markdownlint-cli2 (the
     `mdlinter` skill) and fix to zero issues.
 
@@ -79,6 +84,7 @@ Before calling a recipe done, confirm all of these — these are the mistakes th
       `Rate`/`Width`/`Manual`/`Regeneration`, not "rate/depth/regen"). Verify against the manual mirror
       (`reference/helix-stadium-manual/effect-blocks.md`) or the unit; look up known sets in
       `docs/model-parameters.md` first, and record newly confirmed sets there (not just in the recipe).
+- [ ] **Chain diagram is current.** `python3 tools/render-chain.py --check` exits 0.
 - [ ] **No double-cab.** Powercab speaker-model/IR → Helix Cab block OFF; FRFR → Cab ON. Frontmatter
       `powercab_mode` and `helix_cab` agree.
 - [ ] **Chain order** follows the effects-loop simulation: pre-amp effects before Amp; time-based after

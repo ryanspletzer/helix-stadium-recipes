@@ -21,6 +21,8 @@ Use the **`preset-authoring`** skill — it encodes the full workflow. In short:
 3. Set the Powercab output correctly (`docs/powercab-212-plus.md`): FRFR → Helix Cab block ON;
    speaker-model/IR → Helix Cab block OFF (never double-cab). No L6 LINK yet, so name the Powercab preset.
 4. Copy `presets/_TEMPLATE.md`; fill every section; cite tone-research sources.
+5. Regenerate the chain diagram with `python3 tools/render-chain.py --apply` —
+   the Mermaid flowchart under `## Signal chain` is built from the table, so never edit it by hand.
 
 For artist tones, delegate gear research to the **`artist-tone-research`** subagent (keeps bulky pages
 out of the main thread).

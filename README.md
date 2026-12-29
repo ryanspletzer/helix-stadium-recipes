@@ -23,8 +23,11 @@ ones with correct effect ordering and effects-loop placement.
    every model name must exist in the verified catalog (`reference/helix-stadium-models.json`),
    and the Helix Cab block and Powercab speaker modeling must never both be on.
    CI runs the same check on every push and PR.
-4. You dial it into the Helix Stadium app, tweak to taste, and update the recipe with what you changed.
-5. Export the preset from the Stadium Librarian into `backups/` as a backup.
+4. `python3 tools/render-chain.py --apply` draws each recipe's signal chain as a Mermaid flowchart,
+   generated from the recipe's own table, for a quick visual reference while building the preset in the app.
+   `--check` fails when a diagram no longer matches its table.
+5. You dial it into the Helix Stadium app, tweak to taste, and update the recipe with what you changed.
+6. Export the preset from the Stadium Librarian into `backups/` as a backup.
 
 ## Layout
 
@@ -33,7 +36,7 @@ presets/        Preset recipes (Markdown + YAML frontmatter). _TEMPLATE.md is th
 backups/        Exported binary preset backups (.hsp-family), tracked in plain git.
 docs/           Reference: platform facts, signal-chain conventions, Powercab guidance.
 reference/      Verified model catalog (JSON + Markdown) and a mirrored copy of the Line 6 manual.
-tools/          Stdlib-only Python: the recipe validator and the catalog/manual fetchers.
+tools/          Stdlib-only Python: the recipe validator, the chain-diagram renderer, and the catalog/manual fetchers.
 .claude/        Project Claude config: skills, the tone-research agent, Sonnet default.
 ```
 

@@ -94,7 +94,8 @@ Read these (they hold the facts and rules so you don't have to re-research):
 12. **Validate, then lint.**
     Run `uv run --script tools/check-preset.py presets/<file>.md` and fix every ERROR (unknown model names,
     Powercab double-cab); review the warnings.
-    Then run markdownlint-cli2 (the `mdlinter` skill) and fix to zero issues.
+    Then run `uv run --script tools/reflow-markdown.py --apply presets/<file>.md` (semantic line breaks) and `make docs`
+    (markdownlint-cli2), and fix to zero issues.
 
 ## Pre-finalize checklist
 

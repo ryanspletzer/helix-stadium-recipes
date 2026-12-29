@@ -37,7 +37,9 @@ presets/        Preset recipes (Markdown + YAML frontmatter). _TEMPLATE.md is th
 backups/        Exported binary preset backups (.hsp-family), tracked in plain git.
 docs/           Reference: platform facts, signal-chain conventions, Powercab guidance.
 reference/      Verified model catalog (JSON + Markdown) and a mirrored copy of the Line 6 manual.
-tools/          Stdlib-only Python, run with `uv run --script`: the recipe validator, the recipe renderer (diagrams, checklist, index), and the catalog/manual fetchers.
+tools/          Stdlib-only Python, run with `uv run --script`: the recipe validator, the recipe renderer
+                (diagrams, checklist, index), the Markdown reflow, and the catalog/manual fetchers.
+tests/          pytest suite for the tools. `make check` runs lint, tests, Markdown lint, and recipe checks.
 .claude/        Project Claude config: skills, the tone-research agent, Sonnet default.
 ```
 

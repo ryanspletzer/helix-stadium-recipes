@@ -47,13 +47,17 @@ thread).
 
 - This project defaults to **Sonnet** (`.claude/settings.json`);
   escalate per-session with `/model opus` only for genuinely hard reasoning.
-- All Markdown must pass markdownlint-cli2 (`.markdownlint.yaml`, line length 120).
+- All Markdown must pass markdownlint-cli2 (`.markdownlint.yaml`, line length 120): `make docs`.
   Fix lint automatically.
+- Markdown prose uses semantic line breaks (one sentence per line).
+  `uv run --script tools/reflow-markdown.py --apply` re-wraps prose that way without changing how it renders.
 - Python in `tools/` is standalone stdlib-only scripts with PEP 723 metadata;
   run them with `uv run --script tools/<name>.py`, never bare `python3`.
   They follow the house baseline in `ruff.toml`, with a type hint on every function signature.
-  Lint: `uvx --exclude-newer "3 days" ruff@0.17.6 check .`.
-  Format check: `uvx --exclude-newer "3 days" ruff@0.17.6 format --check .`.
+  Lint and format check: `make lint`.
+  Tests (pytest, in `tests/`): `make test`.
+- Recipe validation and the generated-parts check: `make recipes`.
+  `make check` runs all four targets.
 - Keep this file lean — platform detail lives in `docs/` and the `helix-stadium-reference` skill, loaded on demand.
 
 ## House-rule exceptions

@@ -36,7 +36,8 @@ and lets you ask Claude to design new ones with correct effect ordering and effe
 presets/        Preset recipes (Markdown + YAML frontmatter). _TEMPLATE.md is the format.
 backups/        Exported binary preset backups (.hsp-family), tracked in plain git.
 docs/           Reference: platform facts, signal-chain conventions, Powercab guidance.
-reference/      Verified model catalog (JSON + Markdown) and a mirrored copy of the Line 6 manual.
+reference/      Verified model catalog (JSON + Markdown). A local, git-ignored mirror of the Line 6 manual
+                also lives here once you run `tools/fetch-line6-manual.py`.
 tools/          Stdlib-only Python, run with `uv run --script`: the recipe validator, the recipe renderer
                 (diagrams, checklist, index), the Markdown reflow, and the catalog/manual fetchers.
 tests/          pytest suite for the tools. `make check` runs lint, tests, Markdown lint, and recipe checks.

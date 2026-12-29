@@ -8,7 +8,8 @@ Sourced from the official manual (<https://manuals.line6.com/en/helix-stadium/li
 > The full official manual is mirrored locally as Markdown under
 > [`../reference/helix-stadium-manual/`](../reference/helix-stadium-manual/README.md) —
 > **read it first** before guessing any platform fact.
-> Refresh it (e.g. after a firmware revision) with `uv run --script tools/fetch-line6-manual.py`.
+> The mirror is git-ignored (it is Line 6's copyrighted text), so a fresh clone has none:
+> create or refresh it (e.g. after a firmware revision) with `uv run --script tools/fetch-line6-manual.py`.
 > Parameter meanings (`Headroom`, `Regeneration`, etc.) are defined in `effect-blocks.md`;
 > exact per-model knob sets are confirmed on the unit.
 

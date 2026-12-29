@@ -18,7 +18,7 @@ manual is ~1.1 MB across 46 pages — never echo page content back; your caller 
 1. Run the incremental fetcher from the repo root:
 
    ```bash
-   python3 tools/fetch-line6-manual.py
+   uv run --script tools/fetch-line6-manual.py
    ```
 
    It re-writes only pages whose content actually changed and prints a `=== Manual refresh summary ===`

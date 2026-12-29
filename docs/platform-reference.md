@@ -8,7 +8,7 @@ Verified facts for authoring recipes. Sourced from the official manual
 > The full official manual is mirrored locally as Markdown under
 > [`../reference/helix-stadium-manual/`](../reference/helix-stadium-manual/README.md) — **read it
 > first** before guessing any platform fact. Refresh it (e.g. after a firmware revision) with
-> `python3 tools/fetch-line6-manual.py`. Parameter meanings (`Headroom`, `Regeneration`, etc.) are
+> `uv run --script tools/fetch-line6-manual.py`. Parameter meanings (`Headroom`, `Regeneration`, etc.) are
 > defined in `effect-blocks.md`; exact per-model knob sets are confirmed on the unit.
 
 ## Preset format

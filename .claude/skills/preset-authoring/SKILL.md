@@ -70,14 +70,14 @@ Read these (they hold the facts and rules so you don't have to re-research):
     snapshot (same names and order as the frontmatter `snapshots:` list) and one row per block that any
     snapshot toggles or parameter that differs. Bypass rows hold only `**ON**`, `off`, `opt`, or `—`;
     parameter rows hold the value. Only put a number where the recipe states one.
-11. **Render the derived parts.** Run `python3 tools/render-recipe.py --apply` (no file arguments, so the
+11. **Render the derived parts.** Run `uv run --script tools/render-recipe.py --apply` (no file arguments, so the
     README preset index is rebuilt too).
     It writes the chain diagram, the footswitch diagram, and the Build checklist between HTML-comment
     markers, from the recipe's tables and frontmatter — never hand-edit between the markers.
     The chain table's **Path** column sets the diagram's shape (`1A`/`2A`, `pre-split`, `Mix` — see the
     template), and "off by default" in Key params draws a block dashed and lists it in the checklist.
     Re-run it after any change to a table or the frontmatter.
-12. **Validate, then lint.** Run `python3 tools/check-preset.py presets/<file>.md` and fix every ERROR
+12. **Validate, then lint.** Run `uv run --script tools/check-preset.py presets/<file>.md` and fix every ERROR
     (unknown model names, Powercab double-cab); review the warnings. Then run markdownlint-cli2 (the
     `mdlinter` skill) and fix to zero issues.
 
@@ -90,7 +90,7 @@ Before calling a recipe done, confirm all of these — these are the mistakes th
       `Rate`/`Width`/`Manual`/`Regeneration`, not "rate/depth/regen"). Verify against the manual mirror
       (`reference/helix-stadium-manual/effect-blocks.md`) or the unit; look up known sets in
       `docs/model-parameters.md` first, and record newly confirmed sets there (not just in the recipe).
-- [ ] **Derived parts are current.** `python3 tools/render-recipe.py --check` exits 0.
+- [ ] **Derived parts are current.** `uv run --script tools/render-recipe.py --check` exits 0.
 - [ ] **Snapshot matrix matches** the frontmatter `snapshots:` list and the chain table's models.
 - [ ] **No double-cab.** Powercab speaker-model/IR → Helix Cab block OFF; FRFR → Cab ON. Frontmatter
       `powercab_mode` and `helix_cab` agree.

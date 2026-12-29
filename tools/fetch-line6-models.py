@@ -1,4 +1,8 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = []
+# ///
 """Scrape the Line 6 Helix Stadium model catalog into a local allowlist.
 
 The official models page (line6.com/helix-stadium-models) is server-rendered
@@ -13,7 +17,7 @@ Re-run after a firmware revision adds models. It prints an added/removed
 summary so a wrapper can relay just the delta.
 
 Usage:
-    python3 tools/fetch-line6-models.py
+    uv run --script tools/fetch-line6-models.py
 
 Stdlib only — no pip install required.
 """

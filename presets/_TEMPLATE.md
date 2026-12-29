@@ -53,7 +53,7 @@ Blocks in order. Pre-amp effects before the Amp; time-based effects after Amp+Ca
 amp's effects loop entirely inside the unit. See `../docs/signal-chain-conventions.md`.
 
 The diagram above is **generated from the table below** by `tools/render-recipe.py` — edit the table,
-then run `python3 tools/render-recipe.py --apply`.
+then run `uv run --script tools/render-recipe.py --apply`.
 The same run rebuilds the footswitch diagram, the Build checklist, and the README preset index.
 The **Path** column drives its shape: `1A` / `2A` for the path a block sits on,
 `pre-split` for blocks shared ahead of two parallel paths,

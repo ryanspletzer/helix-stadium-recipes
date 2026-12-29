@@ -1,7 +1,7 @@
 # markdownlint-cli2 options. Lint rules live in .markdownlint.yaml and are
 # auto-merged with this file.
 #
-# The vendor manual mirror under reference/ is fetched verbatim from Line 6
+# The vendor manual mirror under reference/ (local, git-ignored) is fetched verbatim from Line 6
 # (tools/fetch-line6-manual.py). It is reference material, not authored prose —
 # never lint or reformat it, or we lose fidelity with the source.
 ignores:

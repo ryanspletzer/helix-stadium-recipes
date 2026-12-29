@@ -24,3 +24,7 @@ __pycache__/
 
 # NOTE: exported Helix Stadium preset backups (.hsp/.hsf/.hss) under backups/
 # are intentionally tracked in plain git — do not ignore them.
+
+# The Line 6 manual mirror is Line 6's copyrighted text: keep it local, never
+# commit it. Fetch it with tools/fetch-line6-manual.py.
+/reference/helix-stadium-manual/

@@ -39,7 +39,7 @@ Return a terse report, nothing else:
 - **Version:** the firmware line from the summary (e.g. `Rev D_v1.3 (unchanged)` or `Rev D_v1.3 -> Rev E`).
 - **Changes:** the added / changed / removed page lists, verbatim from the summary.
   If none, say "No content changes."
-- **Committed?:** state that you did NOT commit (your caller handles git).
+- **Committed?:** state that you did NOT commit (the mirror is git-ignored and is never committed).
   If pages changed, list the changed file paths under `reference/helix-stadium-manual/` so the caller can stage them.
 
 Do not interpret or summarize the manual's contents.

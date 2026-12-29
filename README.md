@@ -1,5 +1,7 @@
 # Line 6 Helix Stadium XL Floor — presets
 
+[![CI](https://github.com/ryanspletzer/helix-stadium-recipes/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanspletzer/helix-stadium-recipes/actions/workflows/ci.yml)
+
 A personal workspace to **store, design, and iterate on guitar presets** for a Line 6 Helix Stadium XL Floor,
 monitored through a Line 6 Powercab 212 Plus — with help from Claude.
 

@@ -111,8 +111,9 @@ def render_md(url: str, catalog: dict[str, list[dict]]) -> str:
         lines.append("")
         lines.append("| Model | Subcategory | Based on | Since |")
         lines.append("|-------|-------------|----------|-------|")
-        for m in models:
-            lines.append(f"| {m['name']} | {m['subcategory']} | {m['based_on']} | {m['since']} |")
+        lines.extend(
+            f"| {m['name']} | {m['subcategory']} | {m['based_on']} | {m['since']} |" for m in models
+        )
         lines.append("")
     return "\n".join(lines)
 

@@ -22,7 +22,7 @@ and lets you ask Claude to design new ones with correct effect ordering and effe
 3. `uv run --script tools/check-preset.py` validates the recipe —
    every model name must exist in the verified catalog (`reference/helix-stadium-models.json`),
    and the Helix Cab block and Powercab speaker modeling must never both be on.
-   The CI workflow runs the same check when started by hand.
+   CI runs the same check on every push and pull request.
 4. `uv run --script tools/render-recipe.py --apply` rebuilds the parts of each recipe that are derived from its tables:
    a Mermaid flowchart of the signal chain, a diagram of the Stomp switches in their LED colors,
    a build checklist to tick through in the app, and the preset index below.
@@ -84,3 +84,20 @@ and third parties have already demonstrated reading/writing parameters programma
 If that matures (or Line 6 ships the **Expand D10** box that enables L6 LINK for the Stadium),
 the structured recipes here could one day be **pushed to the device automatically**.
 The repo is intentionally structured to make that feasible later — but today, recipes are dialed in by hand.
+
+## Contributing
+
+This repository is public for reference only.
+Outside issues are closed automatically, and pull request creation is limited to collaborators.
+Feel free to fork it.
+
+## License
+
+The recipes, docs, and tools are released under [the Unlicense](LICENSE).
+The model catalog in `reference/` is a list of product and model names taken from Line 6's public models page;
+those names and descriptions remain Line 6's.
+
+This project is not affiliated with or endorsed by Line 6 or Yamaha Guitar Group.
+Line 6, Helix, and Powercab are trademarks of their owner, and the amp, pedal,
+and artist names in the recipes belong to their respective owners;
+they are used only to describe the gear each tone is modeled on.

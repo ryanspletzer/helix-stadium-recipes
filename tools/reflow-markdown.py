@@ -40,7 +40,9 @@ ROOT = Path(__file__).resolve().parent.parent
 WIDTH = 120
 SPACE = "\x00"  # stands in for a space that must not become a line break
 
-QUOTE_RE = re.compile(r"^((?:[ \t]*>[ \t]?)*)(.*)$")
+# Only the last `>` may take a trailing space, so there is one way to match a run of
+# quote marks: an optional space after each one made the pattern backtrack exponentially.
+QUOTE_RE = re.compile(r"^((?:(?:[ \t]*>)+[ \t]?)?)(.*)$")
 MARKER_RE = re.compile(r"^([-*+]|\d+[.)])([ \t]+)(\[[ xX]\][ \t]+)?(?=\S)")
 # A line that starts a block of its own, so it can neither join the paragraph
 # above it nor be produced as the start of a wrapped line.

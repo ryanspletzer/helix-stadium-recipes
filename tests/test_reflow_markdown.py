@@ -46,6 +46,20 @@ def test_block_quotes_keep_their_marks(reflow_markdown: ModuleType) -> None:
     assert reflow_markdown.reflow(text) == "> [!NOTE]\n> One.\n> Two three.\n"
 
 
+def test_quote_prefix_splits_the_same_way_for_every_spacing(reflow_markdown: ModuleType) -> None:
+    assert reflow_markdown.split_prefix("> > text") == ("> > ", "", "text")
+    assert reflow_markdown.split_prefix(">\t>text") == (">\t>", "", "text")
+    assert reflow_markdown.split_prefix(">  text") == ("> ", " ", "text")
+    assert reflow_markdown.split_prefix("  text") == ("", "  ", "text")
+    assert reflow_markdown.split_prefix(" > - item") == (" > ", "- ", "item")
+
+
+def test_quote_prefix_does_not_backtrack_exponentially(reflow_markdown: ModuleType) -> None:
+    # Took minutes with the old pattern; the embedded newline is what forces backtracking.
+    line = ">" + "\t>" * 40 + "\nx"
+    assert reflow_markdown.QUOTE_RE.match(line) is None
+
+
 def test_no_line_may_start_like_a_list_or_heading(reflow_markdown: ModuleType) -> None:
     text = "The count is high. 1. is not a list here. - neither is this. # nor this.\n"
     out = reflow_markdown.reflow(text)

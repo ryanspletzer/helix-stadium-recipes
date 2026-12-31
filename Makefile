@@ -11,7 +11,7 @@
 
 PYTEST = uv run --no-project --exclude-newer "3 days" --with pytest pytest
 # Pinned so a new ruff release cannot change findings or formatting unasked.
-RUFF = uvx --exclude-newer "3 days" ruff@0.17.6
+RUFF = uvx --exclude-newer "3 days" ruff@0.17.8
 # Pinned like ruff; each is installed from PyPI under the cool-down.
 ZIZMOR = uvx --exclude-newer "3 days" zizmor@1.33.1
 TYPOS = uvx --exclude-newer "3 days" typos@1.53.0
@@ -30,7 +30,7 @@ test:
 
 # .npmrc holds the cool-down that npx applies.
 docs:
-	npx --yes markdownlint-cli2@0.22.1 "**/*.md"
+	npx --yes markdownlint-cli2@0.25.0 "**/*.md"
 
 # Config is .github/zizmor.yml.
 audit:
